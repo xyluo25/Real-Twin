@@ -6,6 +6,29 @@ ORNL’s Real-Twin project is a streamlined scenario generation tool that automa
 
 ## Change Log
 
+### 2026-12-16
+
+#### Trace scenario generation, movement matching and calibration
+
+* Added a 25-page black-and-white [draw.io flowchart](docs/realtwin_scenario_flow.drawio).
+  Page 11 describes the existing concrete scenario outputs. Pages 20–25 show a
+  proposed unified concrete scenario and map the network, demand and signal
+  fields to SUMO, Aimsun and Vissim. No package code or datasets changed.
+* Documented the network, GridSmart and Synchro joins, the concrete scenario
+  and preparation steps for each simulator, and where to find the models and
+  calibration results. The charts include all 38 SUMO movements in `example2`
+  and the corresponding field names and sample rows from separate Vissim and
+  Aimsun workbooks.
+* Verified the workbook mappings, diagram structure, rendered PDF pages, 469
+  internal links and embedded PNG data. Checked the entry count, turn probability
+  and phase 3 timing in the generated SUMO files and the timing conversion in
+  Vissim's Python controller writer. All 281 focused tests passed. SUMO
+  1.21.0 ran through 09:00 on a temporary copy of `example2`. Each calibration
+  stage used two Bayesian optimization evaluations and a rerun of the best
+  candidate to check file generation. This did not establish calibration quality.
+  Vissim and Aimsun were checked against code, tests and saved workbooks
+  without running the native simulators.
+
 ### 2026-12-02
 
 #### Preserve supplied SUMO networks during OpenDRIVE export
