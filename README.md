@@ -66,6 +66,287 @@ to use in [Aimsun Next](tutorials/tutorial_realtwin.md#aimsun-next) or
 [PTV Vissim](tutorials/tutorial_realtwin.md#ptv-vissim). You can also follow
 [the notebooks](tutorials/tutorial_realtwin.md#use-a-notebook) one step at a time.
 
+### Save the matched scenario and prepare SUMO
+
+`RealTwinSUMO.generate_abstract_scenario()` reads the reviewed movement
+workbook, GridSmart sheets and enabled Synchro tables. With interactive review
+enabled it reads the workbook again after confirmation. Run this step again
+after changing the source data. `generate_concrete_scenario()` resolves the
+movement IDs, calculates demand, builds signal plans and automatically saves
+`<output_dir>/ConcreteScenario/` by default. The tutorials use
+`twin.generate_concrete_scenario(save=False)` and continue with
+`twin.concrete_scenario`. Call `twin.save_concrete_scenario()` at any
+point to save it. `twin.prepare_simulation()` works either way.
+
+Copy the entire `ConcreteScenario` directory to another project or machine.
+To generate SUMO files from that directory alone, install SUMO with
+`jtrrouter` on your PATH and run the following Python code.
+
+```python
+import realtwin as rt
+
+scenario = rt.ConcreteScenario.load("ConcreteScenario", output_dir="replay")
+rt.SimPrep().create_sumo_sim(scenario, start_time=28800, end_time=32400, seed=812)
+```
+
+The result is in `replay/SUMO/`. It includes the network, flows, turn
+probabilities, routes, `.sumocfg` and `network_mapping.csv`. This route needs
+no project YAML, matchup workbook, `Traffic/`, `Control/` or staging
+`OpenDrive/` directory. If you already have a configured `RealTwinSUMO`
+instance, use `twin.load_concrete_scenario("ConcreteScenario")` followed by
+`twin.prepare_simulation()`. Use `twin.save_concrete_scenario("another_copy")`
+to save a second copy.
+
+| Saved files | Contents |
+| --- | --- |
+| `README.md` | Beginner guide with file descriptions, column names, row counts, a worked example when counts are positive, and replay commands. Keep personal notes outside the generated section. |
+| `scenario.json`, `validation_report.json` | Schema version, units, time window, coordinates, relative paths, network checksums, validation and row counts |
+| `Network/` | Node, link, lane, movement and lane connection CSVs, the native SUMO network and available OpenDRIVE files |
+| `Demand/` | Turn observations, approach totals, boundary inflows and turning fractions |
+| `Signal/` | Signal plans, active phases, movement permissions and detector geometry |
+
+`MovementID` joins a junction and its directed link pair to demand and signal
+records. Signed link IDs and original workbook IDs are both preserved. SUMO
+uses the bundled network for native geometry, lane connectivity and existing
+signal programs. The converter uses the saved movement-to-lane mapping to build
+the replacement NEMA programs. `network_mapping.csv` records the source and
+exported link indices. Unified SUMO flows use `departLane="best"` so a
+road-level count can use the lanes that serve each route. This can change
+entry queues even when demand, routes and departure times stay fixed.
+
+When a network omits internal lanes and the exported signals allow turns
+after stopping on red, RealTwin uses SUMO `netconvert` to rebuild the paths
+inside junctions. This lets vehicles yield inside the intersection. Road
+geometry, signal programs and the original bundle stay intact. Check the
+export warnings if `netconvert` is unavailable.
+
+GridSmart counts cover 900-second intervals. Times are seconds after midnight.
+The saved demand covers complete intervals inside the configured
+`Calibration.scenario_config.sim_start_time` and `sim_end_time` bounds, or
+the survey period when those bounds are absent. Choose export times within
+that coverage. A zero approach count leaves the observed split undefined.
+Unmeasured entry candidates marked `Y` have zero vehicles until calibrated.
+All three adapters select the same complete, contiguous survey intervals.
+They check that each hourly entry rate equals the interval count times
+3,600 divided by the interval duration in seconds.
+
+When the network changes, run `generate_inputs(incl_sumo_net=...)` on its
+SUMO file. Fill the generated `MatchupTable.xlsx` and save your review as
+`MatchupTable_updated.xlsx` in the same input directory. Keep the original
+junction and signed road IDs. RealTwin checks each reviewed junction and
+directed road pair before reading surveys or replacing the new template.
+The first mismatch reports the workbook and row. Older tables that omit
+the leading minus sign still work when the network resolves that ID.
+
+Within a junction, RealTwin suggests turns by position only for a completely
+blank turn column. Once you enter any GridSmart or Synchro codes, blanks in
+that column stay unassigned. Flag partial survey coverage for calibration.
+Along an unbranched path, the first observed approach supplies the boundary
+count for each interval. Measurements after a split on separate branches
+add together when no upstream observation covers the interval. A measured
+zero counts as an observation.
+
+For GridSmart workbooks a bare filename can refer to either `.xls` or
+`.xlsx`. Specify the extension if both exist. Some matchup tables repeat
+the junction ID at calibration-only sites with no observations or turns.
+When the corresponding file or UTDF site is absent, RealTwin treats just
+these references as unassigned. Explicit missing sources still fail.
+
+When UTDF leaves a timing blank, RealTwin can fill it from the bundled
+NEMA program only if the controller ID, cycle and phase set match uniquely.
+Supplied values, including zeros, take precedence. A missing detector phase
+uses the movement's sole protected phase or, when there is no protected
+phase, its sole permitted phase. Ambiguous calls remain unassigned.
+For a matched U-turn with no UTDF permission, the same NEMA check can
+supply a single protected phase if every lane agrees and all other phases
+are red. RealTwin logs the movement and phase when this happens.
+
+The saved signal plan keeps the source offset and reference event. For a
+coordinated UTDF first-red reference (`ReferencedTo=2`), the adapters
+subtract the longest coordinated green plus its yellow and wrap by the
+cycle length. The coordinated phases must reach red together. For example,
+a red start of 68 s after a 32 s green and 4 s yellow gives a scheduled
+green start of 32 s. All-red follows this event and is excluded.
+
+### Prepare Aimsun and Vissim from the same directory
+
+Use the same loaded object for all three simulators. The following example
+uses the 08:00–09:00 window in `datasets/example1`. It assumes matching has
+already produced `ConcreteScenario/`. Only the files inside that directory
+are needed from the original project.
+
+```python
+import realtwin as rt
+
+scenario = rt.ConcreteScenario.load("ConcreteScenario", output_dir="replay")
+prep = rt.SimPrep()
+window = dict(start_time=28800, end_time=32400, seed=812)
+
+prep.create_sumo_sim(scenario, **window)
+job = prep.create_aimsun_sim(scenario, run_native=False, **window)
+inpx = prep.create_vissim_sim(scenario, **window)
+```
+
+Aimsun and Vissim require the bundled `Network/source.xodr`. Both write an
+import copy with numeric road IDs and a `road_mapping.csv` linking the original
+signed IDs to the new IDs. They verify the saved movements against the network
+and use complete, contiguous demand intervals within the requested window.
+The first seed is used if a list is supplied.
+
+Each simulator folder has a `README.md` identifying the file to open,
+the purpose of the other files, the export interval and requested demand.
+For a portable Aimsun job it includes the import command. Add your notes
+outside the RealTwin comment markers so they survive the next export.
+
+| Saved data | Aimsun | Vissim |
+| --- | --- | --- |
+| Link and movement IDs | Resolve imported sections and turnings by road tag and endpoint pair | Resolve imported links and connector paths to each exit |
+| Entry `FlowRate` in vehicles/hour | Traffic state entrance flows | Time-dependent vehicle inputs |
+| `TurnRatio` and `ApproachCount` | Turning percentages per state | Relative route flows scaled by approach count. Single-exit approaches need no decision |
+| Signal plans, phases, permissions and detectors | Control groups, ring and barrier schedule, interphases, detector calls and master control plan | Ring-barrier controllers, lane heads, detectors, conflict areas and right turns on red |
+
+For an approach without an observed split, the adapters divide demand equally
+among ordinary turns and give U-turns zero weight when another exit exists.
+These fallback shares are assumptions. Vissim limits choices at some short
+unmeasured approaches as described below. Saved observations are unchanged.
+SUMO now writes the same assumed shares explicitly in `.turn.xml`. For
+example1, 320 measured splits plus 96 unmeasured movement-intervals give
+416 exported rows. Compare Vissim relative weights after summing parallel
+paths by exit and normalizing by approach. A single exit has share one.
+All three adapters preserve a zero vehicle extension. Vissim disables the
+extension call for that group. A missing detector length recorded as zero
+uses 15.24 m. Aimsun and Vissim shorten detectors to fit the available
+section. SUMO NEMA uses controller-level detector lengths.
+
+For a saved detector on a permissive-only lane of a multilane approach,
+SUMO NEMA may skip the phase when traffic waits on that lane alone. The
+SUMO adapter requests minimum recall on the corresponding phase when the
+saved recall is zero and the movement cannot turn right on red. The signal
+retains its yield indication and original timing limits. This changes when
+the phase receives a call. See the [SUMO NEMA reference](https://sumo.dlr.de/docs/Simulation/NEMA.html).
+
+**Aimsun.** `run_native=False` returns `replay/AIMSUN/scenario.json`. Keep
+the job, `.xodr`, `road_mapping.csv` and `import_scenario.py` together.
+The optional `continuation_lanes` list records lane ranges at connections
+outside the surveyed movements, including merges and added turn lanes.
+The importer corrects single native turnings without assigning additional
+demand or signal phases. Older jobs without this list remain usable.
+The default `prep.create_aimsun_sim(scenario, **window)` also invokes a
+licensed Aimsun Console. It looks for `aconsole` on PATH or under the Windows
+Aimsun Next installation and uses its empty `templates/Aimsun Template.ang`.
+Supply `aconsole=` and `template=` to override those paths. A successful
+import creates the `.ang` model and `network_mapping.json`. A failed console
+run retains the job and `console.log`. On a licensed machine the package can
+also be run from its own directory without installing RealTwin.
+
+```text
+aconsole -script import_scenario.py scenario.json "path/to/empty-template.ang" sample.ang
+```
+
+The template must contain a vehicle type named `Car`. The importer assigns
+that type to each traffic state. With the Next 23 template, the experiment
+uses exponential arrivals. Entry rates are in vehicles per hour, so the
+realized count can vary from the requested volume.
+
+The job stores each movement's turn type and inclusive lane ranges. Aimsun
+numbers lanes from the left. A single native turning needs a continuous
+destination range. When saved destination lanes have gaps, RealTwin warns
+and uses the smallest range spanning those lanes. Check the original pairs
+in `Network/lane_connection.csv`. Disconnected origin ranges still raise
+an error to prevent departures from an unassigned lane.
+RealTwin recognizes both RT tags and Next 23
+OpenDRIVE section IDs. It restores an omitted U-turn only when the saved
+lanes connect two sections at the same native node. For coordinated control,
+it calculates force-offs and permissive periods after building both rings.
+Creating the `.ang` prepares a replication. Running it is a separate step.
+
+An active exit can require vehicles to cross lanes immediately after a turn.
+RealTwin checks each incoming turn separately. When its arrival lanes
+do not overlap a required exit, the importer allows three seconds per
+minimum required lane change by limiting the entry turn speed.
+The cap is the native section length in metres times
+3.6 divided by that time in seconds. It applies only to a single native
+turning and never raises the imported speed. Check `turn_speed_limits` in
+`network_mapping.json` for the original and applied speeds in km/h. This
+is a simulation assumption. The saved speed limits remain unchanged.
+
+Aimsun's critical look-ahead tells drivers when lane changes become urgent.
+For consistent lane selection across short sections, RealTwin uses the
+largest distance needed by an active turn on each imported road type.
+It allows three seconds per lane at the section speed, for up to two
+urgent changes. Increases are capped at half the ordinary look-ahead.
+Longer existing critical distances and individual turning overrides are
+retained. Inspect `lane_change_distances` in `network_mapping.json` for
+the original and applied values in metres. The waiting time before
+missing a turn stays unchanged.
+
+**Vissim.** Native export requires Windows, a licensed Vissim COM installation
+and the existing Python COM support. Close Vissim first so RealTwin can start
+a private session. Use `progid=` to select an installed version. The result in
+`replay/VISSIM/` is `<network>_demand_signals.inpx` with the controller
+`.prbc` files beside it, or `<network>_demand.inpx` without saved signal
+plans. The folder includes the base model, ID mappings and `scenario.json`
+with the export settings, routing assumptions and placement warnings.
+Text and repeated intersection IDs receive distinct numeric controller
+numbers. The original IDs remain in the controller notes and the job.
+If Vissim omits a short U-turn during import, RealTwin uses the saved lane
+pairs to create a direct connector. A right turn allowed only after stopping
+with no assigned green phase gets a mandatory stop on its connector.
+On very short links, RealTwin places the route endpoint inside the link.
+It checks each saved route for a connecting path before adding signals.
+If movements sharing one approach lane need different signal groups,
+RealTwin places heads on their outgoing connectors and checks coverage
+on each path. Check `meta.notes` for decisions closer to the first connector
+than a vehicle can travel in one step at the maximum desired speed. Use
+the run's `.err` file and `links.csv` to locate missed connections.
+
+Vissim divides a movement's relative weight equally across its parallel
+internal paths in every interval. Sum those routes by exit when comparing
+with a saved turn. For approaches longer than 200 m, the adapter allows
+lane selection from the start of the approach if the imported lane-change
+distance is shorter. Existing decision and input APIs still work.
+
+A routing decision can sit upstream of a lane addition. Vissim's shortest
+path can put the driver in a turn lane even when the route continues
+straight. If the path arrives in none of the lanes serving the next turn,
+RealTwin checks for another internal road between the same two links that
+reaches a serving lane. The alternative must accept every lane used by the
+original approach. If the previous path reaches a lane with a detector,
+the alternative must reach a detected lane serving the next turn. This
+keeps drivers from bypassing a sensor needed to request green. RealTwin
+preserves the external roads, final turn and route weights. After an earlier
+connector has constrained incoming traffic, every receiving lane on the
+alternative must serve the next turn. The exporter checks the path saved by Vissim and records
+the revised sequences by decision and route in `meta.lane_aligned_routes`.
+
+On unmeasured approaches where the last opportunity to stop for a lane
+change is behind the routing decision for every ordinary exit, Vissim
+uses a formula to choose equally among exits reachable from the current
+lane. Parallel paths to one exit share its weight. Every lane must have
+a way out and every ordinary exit must be represented. Observations
+(including zeros) and calibrated shares take precedence. For these
+decisions, `meta.lane_choice_formulas` in `scenario.json` records the
+applied rule. The realized split depends on arrival lanes.
+
+Vissim assigns the entry lane before the route. For active multilane
+entrances, RealTwin allows one second to receive the route and three
+seconds per possible lane crossing at the saved speed. When space is
+insufficient, it adds the missing distance upstream, with a minimum of
+three seconds of travel on the extra link. The link preserves the lane
+count and starting elevation. Missing widths come from the native import.
+A one-metre connector joins the new link to the original approach.
+The input and decision move to this upstream link.
+Check `meta.entry_links` and `meta.parallel_paths` in `scenario.json`.
+These extra links affect network-wide trip distances and times. Compare
+travel times between the original matched links for calibration.
+
+Configured `RealTwinAimsun` and `RealTwinVISSIM` instances also accept
+`twin.load_concrete_scenario("ConcreteScenario")` followed by
+`twin.prepare_simulation()`. For Aimsun, pass `run_native=False` to prepare
+only the import package. Calling the original project stages still runs the
+workbook workflow. Calibration and Vissim's `compare_counts=True` option
+still require the original project inputs.
+
 For SUMO, disable external signal loading in the YAML configuration with:
 
 ```yaml
@@ -75,8 +356,8 @@ SUMO:
 
 Control CSVs are then optional; abstract generation
 skips Synchro loading and signal ID reassignment, and simulation preparation
-keeps the source network's existing signal logic. Traffic data and
-`MatchupTable.xlsx` are still required. Omitting the flag preserves signal
+keeps the source network's existing signal logic. Initial matching still requires traffic data and
+`MatchupTable.xlsx`. Omitting the flag preserves signal
 loading. `generate_inputs()` sets it to false when the Control folder is missing
 or empty; set `twin.input_config["SUMO"]["is_control_data"] = True` before generating
 the abstract scenario if you subsequently add control data.
@@ -444,12 +725,12 @@ physical end of a link. Defaults are zero on the start link and the full end-lin
 length. The summary records the actual marker positions.
 It also preserves an optional `reference_source` mapping, so simulated tutorial
 references can be distinguished from field observations.
-The Vissim tutorial selects the westbound route from link 9 to link 15, with
+The optional Vissim calibration example in the tutorial YAML uses links 9 to 15, with
 markers at 0.0 and 0.5 metres respectively. Its 39.198670-second target is a
 Vissim baseline mean for 162 completed vehicles during 08:00–09:00, seed 42;
 it is a simulated example reference, not a measured field travel time. The
-reference record is saved under the generated VISSIM `behavior_reference`
-folder with network/signal checksums. Replace the route target and its
+reference record is [bundled with the original model](datasets/example1/output/VISSIM/behavior_reference/Shallowford_WB_baseline.json).
+Verify the native IDs in a new export and replace the route target and its
 `reference_source` metadata with field observations for real calibration.
 
 For standalone validation use

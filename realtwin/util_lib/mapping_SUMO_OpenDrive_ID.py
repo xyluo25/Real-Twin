@@ -191,7 +191,7 @@ def match_SUMO_to_OpenDrive(xodr_file: str) -> bool:
         return False
 
 
-def parse_SUMO_TLS_ID(path_matchup_table: str, path_net_file: str) -> bool:
+def parse_SUMO_TLS_ID(path_matchup_table: str | pd.DataFrame, path_net_file: str) -> bool:
     """Parse the SUMO network file to extract traffic light system IDs and update the net file.
 
     Args:
@@ -202,11 +202,11 @@ def parse_SUMO_TLS_ID(path_matchup_table: str, path_net_file: str) -> bool:
         bool: True if the parsing and updating were successful, False otherwise.
     """
     try:
-        # Read the matcup table
-        MatchupTable_UserInput = pd.read_excel(path_matchup_table, skiprows=1, dtype=str)
-        merged_columns = ["JunctionID_OpenDrive", "File_GridSmart", "Date_GridSmart",
-                          "IntersectionName_GridSmart", "File_Synchro", "IntersectionID_Synchro", "Need calibration?"]
-        MatchupTable_UserInput[merged_columns] = MatchupTable_UserInput[merged_columns].ffill()
+        if isinstance(path_matchup_table, pd.DataFrame):
+            MatchupTable_UserInput = path_matchup_table.copy()
+        else:
+            MatchupTable_UserInput = pd.read_excel(path_matchup_table, skiprows=1, dtype=str)
+        MatchupTable_UserInput["JunctionID_OpenDrive"] = MatchupTable_UserInput["JunctionID_OpenDrive"].ffill()
 
         signalized_junction = MatchupTable_UserInput[MatchupTable_UserInput['Turn_Synchro'].notna()]['JunctionID_OpenDrive'].unique()
         root = etree.parse(path_net_file).getroot()

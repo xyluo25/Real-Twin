@@ -34,7 +34,7 @@ def twin(monkeypatch, tmp_path):
 
     def launch(command, **kwargs):
         commands.append(command)
-        return SimpleNamespace(communicate=lambda: (
+        return SimpleNamespace(returncode=0, communicate=lambda: (
             "Matchup table saved to: MatchupTable.xlsx\n", None))
 
     monkeypatch.setattr(aimsun.subprocess, "Popen", launch)
@@ -131,6 +131,8 @@ def test_prepare_simulation_passes_control_flag_to_scenario_stage(twin, enabled)
 
     model.prepare_simulation()
 
+    path = Path(model.input_config["AIMSUN"]["model_fname"])
+    assert path.name in (path.parent / "README.md").read_text(encoding="utf-8")
     assert [command[2] for command in commands] == [
         model.aimsun_file["step5.1"], model.aimsun_file["step5.2"]]
     assert json.loads(commands[0][-1])["AIMSUN"]["is_control_data"] is enabled

@@ -200,6 +200,8 @@ def run_jtrrouter_to_create_rou_xml(network_name: str, path_net: str,
         flow.set('number', str(int(InflowData['Count'])))
         # flow.set('number', str(int(int(InflowData['Count'])/CablibrationInterval*DemandInterval)))
         flow.set('type', 'car')
+        if 'EntryLinkID' in InflowData:
+            flow.set('departLane', 'best')
 
     # <flow begin="0.0" end="3600.0" from="" id="" number="" type="car"/>
     TreeInflow = ET.ElementTree(routes)
@@ -566,6 +568,13 @@ def generate_inflow(path_net: str,
     Count = Count.dropna(subset=['OpenDriveFromID'])
     Count = Count.astype({'Count': int})
 
+    return inflows_from_counts(path_net, MatchupTable_UserInput, Count, sim_begin, sim_end)
+
+
+def inflows_from_counts(path_net: str, MatchupTable_UserInput: pd.DataFrame,
+                        Count: pd.DataFrame, sim_begin: int, sim_end: int):
+    """Trace already aggregated approach counts to boundary edges for SUMO and calibration."""
+    Count = Count.copy()
     tree = ET.parse(path_net)
     root = tree.getroot()
     edge_ids = {edge.get("id") for edge in root.findall("edge")}
@@ -625,7 +634,9 @@ def generate_inflow(path_net: str,
         if edge_from in DeadEndJunction and edge_to in DeadEndJunction:
             SingleRoad.append(edge_id)
     FromRoadID_Sumo = MatchupTable_UserInput["FromRoadID_OpenDrive"].dropna().unique()
-    Lookup_InflowEdge = pd.DataFrame(columns=["FromRoadID_Sumo", "InflowID_Sumo"])
+    entry_by_approach = {}
+    upstream_sensors = {}
+    measured = set(Count["OpenDriveFromID"])
     edges = {edge.get("id"): edge for edge in root.findall("edge")}
     junctions = {junc.get("id"): junc for junc in root.findall("junction")}
     for from_id in FromRoadID_Sumo:
@@ -640,8 +651,8 @@ def generate_inflow(path_net: str,
                 break
             # if junction.get("type") == "dead_end":
             if junction.get("id") in DeadEndJunction:
-                Lookup_InflowEdge.loc[len(Lookup_InflowEdge)] = [
-                    from_id, current_id]
+                entry_by_approach[from_id] = current_id
+                upstream_sensors[from_id] = (visited & measured) - {from_id}
                 break
             incLanes = junction.get("incLanes")
             if not incLanes:
@@ -656,34 +667,26 @@ def generate_inflow(path_net: str,
                 break
             current_id = next_id
 
-    Count = Count.merge(
-        Lookup_InflowEdge,
-        left_on="OpenDriveFromID",
-        right_on="FromRoadID_Sumo",
-        how="left"
-    )
-    InflowCount = Count[Count["InflowID_Sumo"].isin(InflowRoad)].copy()
-    InflowCount.loc[InflowCount["InflowID_Sumo"].notna(),
-                    "OpenDriveFromID"] = InflowCount["InflowID_Sumo"]
-    InflowCount.drop(columns=["InflowID_Sumo",
-                              "FromRoadID_Sumo"],
-                     inplace=True)
-    Count.drop(columns=["InflowID_Sumo",
-                        "FromRoadID_Sumo"],
-               inplace=True)
-
-    # create InflowDf_Calibration for turn and inflow purpose
-    InflowDf_Calibration = InflowCount[(InflowCount["IntervalStart"] >= sim_begin) &
-                                       (InflowCount["IntervalEnd"] <= sim_end)].copy()
-    InflowDf_Calibration["OpenDriveFromID"] = InflowDf_Calibration["OpenDriveFromID"].astype(str)
-    InflowDf_Calibration["Count"] = InflowDf_Calibration["Count"].astype(int)
-    intervals = InflowDf_Calibration[["IntervalStart", "IntervalEnd"]].drop_duplicates()
-
-    # Inflow edges to calibrate
-    MissingInflow = [
-        road for road in InflowRoad
-        if road not in Count['OpenDriveFromID'].unique() and road not in SingleRoad
+    # Count each vehicle at the first observed approach on its path from the
+    # boundary. A downstream sensor may still cover a missing upstream interval.
+    window = Count[(Count["IntervalStart"] >= sim_begin) & (Count["IntervalEnd"] <= sim_end)]
+    intervals = window[["IntervalStart", "IntervalEnd"]].drop_duplicates()
+    entries = window[window["OpenDriveFromID"].isin(entry_by_approach)].copy()
+    keys = ["IntervalStart", "IntervalEnd", "OpenDriveFromID"]
+    observations = set(entries[keys].itertuples(index=False, name=None))
+    first_observation = [
+        not any((start, end, edge) in observations for edge in upstream_sensors[approach])
+        for start, end, approach in entries[keys].itertuples(index=False, name=None)
     ]
+    entries = entries.loc[first_observation].copy()
+    entries["OpenDriveFromID"] = entries["OpenDriveFromID"].map(entry_by_approach)
+    entries["Count"] = entries["Count"].astype(int)
+    # Separate branches downstream of an unmeasured split contribute distinct traffic.
+    entries["Count"] = entries.groupby(keys)["Count"].transform("sum")
+    InflowDf_Calibration = entries.drop_duplicates(keys)
+
+    # Test coverage on resolved boundary IDs, including observations on split links.
+    MissingInflow = set(InflowRoad) - set(InflowDf_Calibration["OpenDriveFromID"]) - set(SingleRoad)
     filtered_missing_inflow = MatchupTable_UserInput[
         (MatchupTable_UserInput["FromRoadID_OpenDrive"].isin(MissingInflow)) &
         (MatchupTable_UserInput["Need calibration?"] == "Y")

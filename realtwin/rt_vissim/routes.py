@@ -96,6 +96,10 @@ def route_end_position(link_length: float, gap: float) -> float:
     """
     decision_cap = max(0.0, link_length / 2.0)
     marker_gap = min(MIN_MARKER_GAP, gap)
+    # On a stub link the normal gap would put the endpoint at zero,
+    # upstream of the connector. Reserve the first quarter for the join.
+    if decision_cap < 2 * marker_gap:
+        return decision_cap / 2
     return round(min(ROUTE_END_OFFSET,
                      max(0.0, decision_cap - marker_gap)), 2)
 
@@ -125,13 +129,11 @@ def decision_position(link_length: float, gap: float) -> tuple[float, list[str]]
     # Too short to hold the route end and the full gap ahead of mid-link.  Keep
     # the ordering (after the route end) and give up gap instead, since a route
     # with no path is worse than a decision some vehicles miss.
-    available_gap = max(0.0, link_length - route_end)
-    position = min(link_length,
-                   max(route_end + min(MIN_MARKER_GAP, available_gap), cap))
-    return round(position, 2), [
-        (f"approach is only {link_length:.1f} m: decision at {position:.1f} m "
-        f"after a route end at {route_end:.1f} m leaves "
-        f"{position - route_end:.1f} m of gap, under the "
+    position = cap if cap < 2 * MIN_MARKER_GAP else round(cap, 2)
+    return position, [
+        (f"approach is only {link_length:.3g} m: decision at {position:.3g} m "
+        f"after a route end at {route_end:.3g} m leaves "
+        f"{position - route_end:.3g} m of gap, under the "
         f"{gap:.1f} m one time step needs, so some vehicles may miss it")]
 
 

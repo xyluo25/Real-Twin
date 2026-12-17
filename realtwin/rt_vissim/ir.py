@@ -186,7 +186,7 @@ class LaneControl:
 
     Attributes:
         sc_no: Signal controller number.
-        sg_no: Signal group the lane runs on.
+        sg_no: Signal group, or None for a stop-only right turn without a green phase.
         junction_id: Derived junction ID (matches ``JunctionID_OpenDrive``).
         link_no: VISSIM link number of the approach.
         lane: Lane number on that approach, counted as VISSIM counts it.
@@ -204,7 +204,7 @@ class LaneControl:
     """
 
     sc_no: int
-    sg_no: int
+    sg_no: int | None
     junction_id: str | int
     link_no: int
     lane: int

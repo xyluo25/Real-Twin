@@ -9,29 +9,244 @@
 # Contributors: ORNL Real-Twin Team                                          #
 # Contact: realtwin@ornl.gov                                                 #
 ##############################################################################
-'''
-class to host demand element of Concrete scenario
-'''
+"""Convert the matched UTDF tables to simulator-independent signal records."""
+
+import logging
+import xml.etree.ElementTree as ET
+
+import pandas as pd
+
+from ._schema import table
+
+
+def _records(signal: dict, section: str, intid: str) -> pd.DataFrame:
+    """Select one UTDF intersection, preserving phase and intersection codes as text."""
+    if section not in signal:
+        raise ValueError(f"Missing UTDF section {section} for intersection {intid}")
+    rows = signal[section]
+    selected = rows.loc[rows.INTID.astype(str) == intid]
+    if selected.empty:
+        raise ValueError(f"No UTDF {section} records for intersection {intid}")
+    return selected.set_index("RECORDNAME").fillna("")
 
 
 class TrafficControl:
-    '''The demand class to host the demand element of Concrete scenario
-    '''
+    """Common signal plans, timing, movement permissions and detector geometry."""
+
     def __init__(self):
         self.Signal = {}
 
     def is_empty(self):
         """Check if the TrafficControl object is empty."""
-        return
+        return not self.Signal
 
-    def generate_control(self, AbsScn):
-        """Generate control data from the abstract scenario."""
-        # =================================
-        # load class from AbstractScenario
-        # =================================
-        # SignalDict = AbsScn.dataObjDict['Control']['Signal'].Signal
-        # # Read this for now
-        # IDRef = pd.read_csv('Synchro_lookuptable.csv')
-        # MergedDf3 = pd.merge(SignalDict ,IDRef, on=['INTID'], how='left')
+    def generate_control(self, AbsScn, movements: pd.DataFrame | None = None) -> None:
+        """Associate active phases with matched physical movements, including shared lanes."""
+        if movements is None:
+            return
+        plans, phases, controls, detectors = [], [], [], []
+        enabled = AbsScn.input_config.get("SUMO", {}).get("is_control_data", True)
+        matched = movements[movements.IntersectionID_Synchro.ne("") & enabled]
+        files = getattr(AbsScn.Control, "SignalFiles", {})
+        for junction, group in matched.groupby("JunctionID", sort=False):
+            if len(group[["File_Synchro", "IntersectionID_Synchro"]].drop_duplicates()) != 1:
+                raise ValueError(f"Multiple UTDF plans for junction {junction}")
+            intid = group.IntersectionID_Synchro.iloc[0]
+            signal = files.get(group.File_Synchro.iloc[0], AbsScn.Control.Signal)
+            plan = _records(signal, "Timeplans", intid).DATA
+            timings = _records(signal, "Phases", intid)
+            lanes = _records(signal, "Lanes", intid)
+            # Use the network junction as the plan key. UTDF INTIDs are local to a file.
+            plans.append(
+                (
+                    junction,
+                    junction,
+                    intid,
+                    plan["Control Type"],
+                    plan["Cycle Length"],
+                    plan.get("Offset") or "0",
+                    plan.get("Reference Phase"),
+                    plan.get("Referenced To"),
+                )
+            )
+            active = set()
+            for column in timings.columns:
+                if not column.startswith("D") or not column[1:].isdigit():
+                    continue
+                values = timings[column]
+                brp = values.get("BRP", "")
+                if not brp or (
+                    float(values.get("MinGreen") or 0) == 0 and float(values.get("MaxGreen") or 0) == 0
+                ):
+                    continue
+                if len(brp) != 3 or not brp.isdigit():
+                    raise ValueError(f"Invalid BRP {brp!r} at UTDF intersection {intid}, {column}")
+                phase = column[1:]
+                active.add(phase)
+                phases.append(
+                    (
+                        junction,
+                        phase,
+                        *brp,
+                        values.get("MinGreen"),
+                        values.get("MaxGreen"),
+                        values.get("Yellow"),
+                        values.get("AllRed"),
+                        values.get("VehExt"),
+                        values.get("Recall"),
+                        values.get("InhibitMax"),
+                        values.get("MinGap"),
+                        values.get("TimeBeforeReduce"),
+                        values.get("TimeToReduce"),
+                    )
+                )
+            if not active:
+                raise ValueError(f"No active phases at UTDF intersection {intid}")
 
-        return
+            for move in group.itertuples():
+                turn = move.Turn_Synchro
+                if not turn:
+                    continue
+                # Synchro represents U-turns in the corresponding left-turn lane group.
+                code = turn[:-1] + "L" if turn.endswith("U") else turn
+                if code not in lanes:
+                    raise ValueError(f"Unknown UTDF turn {turn} at intersection {intid}")
+                lane = lanes[code]
+                through = lanes.get(code[:-1] + "T", {})
+                shared = through.get("Shared") or "0"
+                rtor = "1" if code.endswith("R") and lane.get("Allow RTOR") == "1" else "0"
+                protected = {lane.get(f"Phase{i}") for i in range(1, 5)} - {None, "", "0"}
+                permitted = {lane.get(f"PermPhase{i}") for i in range(1, 5)} - {None, "", "0"}
+                if not protected and not permitted and through.get("Phase1"):
+                    if code.endswith("R") and shared in {"2", "3"}:
+                        protected.add(through["Phase1"])
+                    if code.endswith("L") and shared in {"1", "3"}:
+                        permitted.add(through["Phase1"])
+                for mode, assigned in (("protected", protected), ("permitted", permitted - protected)):
+                    for phase in sorted(assigned):
+                        controls.append((junction, move.MovementID, phase, mode, shared, rtor))
+                if rtor == "1" and not (protected or permitted):
+                    controls.append((junction, move.MovementID, "", "rtor", shared, rtor))
+
+                # A U-turn reuses the left-turn detector. UTDF dimensions are in feet.
+                if turn.endswith("U"):
+                    continue
+                detector_count = int(lane.get("numDetects") or (1 if lane.get("DetectSize1") else 0))
+                for index in range(1, detector_count + 1):
+                    length = lane.get(f"DetectSize{index}")
+                    if not length:
+                        continue
+                    position = float(lane.get(f"DetectPos{index}") or 0)
+                    phase = lane.get(f"DetectPhase{index}") or ""
+                    # Some UTDF exports specify the detector size but omit the calling group.
+                    candidates = protected or permitted
+                    if not phase and len(candidates) == 1:
+                        phase = next(iter(candidates))
+                    detectors.append(
+                        (
+                            f"{move.MovementID}/{index}",
+                            junction,
+                            move.MovementID,
+                            "" if phase == "0" else phase,
+                            float(length) * 0.3048,
+                            position * 0.3048,
+                        )
+                    )
+
+        self.SignalPlan = table("TrafficControl.SignalPlan", plans)
+        self.Phase = table("TrafficControl.Phase", phases)
+        self.MovementControl = table("TrafficControl.MovementControl", controls)
+        self.Detector = table("TrafficControl.Detector", detectors)
+
+    def complete_timings(self, supply) -> None:
+        """Fill missing timings and U-turn indications only from a matching NEMA program."""
+        fields = {
+            "MinGreen": "minDur",
+            "MaxGreen": "maxDur",
+            "Yellow": "yellow",
+            "AllRed": "red",
+            "VehExt": "vehext",
+        }
+        missing = self.Phase[list(fields)].isna()
+        moves = supply.Movement
+        unassigned = moves.loc[
+            moves.Turn_Synchro.str.endswith("U") & ~moves.MovementID.isin(self.MovementControl.MovementID),
+            "MovementID",
+        ]
+        if self.SignalPlan.empty or (not missing.any().any() and unassigned.empty):
+            return
+
+        programs = ET.parse(supply.SumoNetwork).findall("tlLogic")
+        lanes = supply.LaneConnection.merge(
+            supply.Movement[["MovementID", "JunctionID"]], on="MovementID", validate="many_to_one"
+        )
+        for plan in self.SignalPlan.itertuples():
+            ids = set(lanes.loc[lanes.JunctionID == plan.JunctionID, "TLSID"]) - {""}
+            matches = [p for p in programs if p.get("id") in ids and p.get("type") == "NEMA"]
+            if len(ids) != 1 or len(matches) != 1:
+                continue
+            program = matches[0]
+            cycle = program.find("param[@key='total-cycle-length']")
+            if cycle is None or not cycle.get("value") or float(cycle.get("value")) != plan.CycleLength:
+                continue
+            phases = self.Phase.loc[self.Phase.SignalID == plan.SignalID]
+            source = program.findall("phase")
+            by_name = {phase.get("name"): phase for phase in source}
+            if len(source) != len(by_name) or set(phases.PhaseID) != by_name.keys():
+                continue
+            # A three-leg junction may have a U-turn but no UTDF left-turn group.
+            # Use only one protected phase confirmed by every controlled lane.
+            pending = lanes[(lanes.JunctionID == plan.JunctionID) & lanes.MovementID.isin(unassigned)]
+            for movement, group in pending.groupby("MovementID"):
+                if group.LinkIndex.isna().any() or not group.TLSID.eq(program.get("id")).all():
+                    continue
+                indices = set(group.LinkIndex.astype(int))
+                states = {key: phase.get("state", "") for key, phase in by_name.items()}
+                if min(indices) < 0 or any(max(indices) >= len(state) for state in states.values()):
+                    continue
+                greens = [key for key, state in states.items() if all(state[i] == "G" for i in indices)]
+                if len(greens) == 1 and all(
+                    state[i] == "r" for key, state in states.items() if key != greens[0] for i in indices
+                ):
+                    self.MovementControl.loc[len(self.MovementControl)] = [
+                        plan.SignalID,
+                        movement,
+                        greens[0],
+                        "protected",
+                        "",
+                        "0",
+                    ]
+                    logging.getLogger(__name__).warning(
+                        "No UTDF U-turn phase for %s. Using matching NEMA phase %s.", movement, greens[0]
+                    )
+
+            for row in phases.itertuples():
+                native = by_name[row.PhaseID]
+                for field, attribute in fields.items():
+                    if missing.at[row.Index, field] and native.get(attribute):
+                        self.Phase.at[row.Index, field] = float(native.get(attribute))
+
+    def validate(self, moves: pd.DataFrame) -> None:
+        """Ensure each permission and detector refers to its junction and active phase."""
+        phase_keys = ["SignalID", "PhaseID"]
+        if self.Phase.duplicated(phase_keys).any():
+            raise ValueError("Duplicate phase for the same signal.")
+        phase_ids = pd.MultiIndex.from_frame(self.Phase[phase_keys])
+        for frame in (self.MovementControl, self.Detector):
+            assigned = frame.loc[frame.PhaseID.ne(""), phase_keys]
+            if not pd.MultiIndex.from_frame(assigned).isin(phase_ids).all():
+                raise ValueError("Unknown signal phase in movement control or detector.")
+        if not self.MovementControl.ControlMode.isin(["protected", "permitted", "rtor"]).all():
+            raise ValueError("Unknown movement control mode.")
+        if (self.SignalPlan.CycleLength.fillna(0) <= 0).any():
+            raise ValueError("Signal cycle length must be positive.")
+        if not set(self.SignalPlan.SignalID).issubset(self.Phase.SignalID):
+            raise ValueError("A signal plan has no phases.")
+        junctions = self.SignalPlan.set_index("SignalID").JunctionID
+        for frame in (self.MovementControl, self.Detector):
+            if not frame.MovementID.map(moves.JunctionID).eq(frame.SignalID.map(junctions)).all():
+                raise ValueError("Signal movement and plan must belong to the same junction.")
+        if (self.Phase[["MinGreen", "MaxGreen", "Yellow", "AllRed", "VehExt"]] < 0).any().any():
+            raise ValueError("Signal timing values cannot be negative.")
+        if (self.Phase.MaxGreen < self.Phase.MinGreen).any():
+            raise ValueError("Maximum green is shorter than minimum green.")

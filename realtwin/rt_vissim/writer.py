@@ -29,6 +29,7 @@ from __future__ import annotations
 
 from .ir import RoutingDecision, VehicleInput
 from .network import _opt_int
+from .rbc import controller_file_ids
 from .routes import (FALLBACK_MAX_SPEED_KMH, ROUTE_END_OFFSET, minimum_gap,
                      plan_decision_positions, route_end_position)
 
@@ -75,7 +76,8 @@ def build_time_intervals(session, intervals: list[tuple[float, float]],
 
 
 def write_vehicle_inputs(session, inputs: list[VehicleInput],
-                         sim_start_time: float) -> tuple[int, list[str]]:
+                         sim_start_time: float, *,
+                         entry_links: dict[int, int] | None = None) -> tuple[int, list[str]]:
     """Create one Vissim vehicle input per origin link, with per-interval volumes.
 
     An input is created once on its link and then given a volume for every
@@ -86,6 +88,7 @@ def write_vehicle_inputs(session, inputs: list[VehicleInput],
     Args:
         session: A started :class:`~rt_vissim.com.VissimSession`.
         inputs: The vehicle inputs to write.
+        entry_links: Optional upstream links for short network entries.
         sim_start_time: Scenario start in seconds after midnight.
 
     Returns:
@@ -105,7 +108,8 @@ def write_vehicle_inputs(session, inputs: list[VehicleInput],
     created = 0
     for link_no, per_interval in sorted(by_link.items()):
         try:
-            link = session.net.Links.ItemByKey(link_no)
+            source = (entry_links or {}).get(link_no, link_no)
+            link = session.net.Links.ItemByKey(source)
         except Exception:
             warnings.append(f"Link {link_no} not found; skipped its vehicle input.")
             continue
@@ -171,9 +175,11 @@ def write_routing_decisions(session, decisions: list[RoutingDecision],
                             sim_start_time: float, links: dict,
                             sim_resolution: int = 10,
                             combine: bool = True, *,
-                            demand_approaches: set[int] | None = None
+                            demand_approaches: set[int] | None = None,
+                            entry_links: dict[int, int] | None = None,
+                            lane_paths: dict[tuple[int, int], list[int]] | None = None,
                             ) -> tuple[int, int, list[str]]:
-    """Create one static routing decision per approach, with a route per exit.
+    """Create one static routing decision per approach, with paths grouped by exit.
 
     All of an approach's intervals share one decision object: Vissim indexes the
     relative flows by time interval, so the decision is created once and each
@@ -191,6 +197,8 @@ def write_routing_decisions(session, decisions: list[RoutingDecision],
             start changing lanes for it.
         demand_approaches: Every approach in the movement table, used to
             identify entries that serve a single approach.
+        entry_links: Map an entry to its upstream lane selection link.
+        lane_paths: Internal links for movements with parallel lane paths.
 
     Returns:
         ``(decisions created, routes created, warnings)``.
@@ -216,11 +224,26 @@ def write_routing_decisions(session, decisions: list[RoutingDecision],
         list(by_approach), links, destinations, gap, demand_approaches)
     warnings.extend(place_warnings)
 
+    # At a merge, the decision cannot always move upstream. The first
+    # connector can leave before the end of the imported link.
+    first_exit = {}
+    for connector in links.values():
+        if connector.is_connector and connector.from_link is not None and connector.from_pos is not None:
+            origin = connector.from_link
+            first_exit[origin] = min(first_exit.get(origin, connector.from_pos), connector.from_pos)
+
     made_decisions = made_routes = 0
     shortened_route_ends: set[int] = set()
     for (junction_id, from_link), group in sorted(
             by_approach.items(), key=lambda kv: (str(kv[0][0]), kv[0][1])):
         anchor, position = placements.get((junction_id, from_link), (from_link, gap))
+        if entry_links and anchor in entry_links:
+            anchor, position = entry_links[anchor], gap
+        if anchor in first_exit and first_exit[anchor] - position < gap:
+            warnings.append(
+                f"Junction {junction_id}, link {anchor}: {first_exit[anchor] - position:.2f} m "
+                f"from routing decision to first connector, below the {gap:.2f} m one-step gap. "
+                "Check the simulation log for missed connections.")
         try:
             link = session.net.Links.ItemByKey(anchor)
         except Exception:
@@ -253,14 +276,21 @@ def write_routing_decisions(session, decisions: list[RoutingDecision],
                         and exit_link not in shortened_route_ends):
                     warnings.append(
                         f"Exit link {exit_link} is only {links[exit_link].length:.1f} m; "
-                        f"route endpoint shortened to {end_position:.1f} m.")
+                        f"route endpoint shortened to {end_position:.3g} m.")
                     shortened_route_ends.add(exit_link)
-            route = vrd.VehRoutSta.AddVehicleRouteStatic(0, dest, end_position)
-            made_routes += 1
-            for decision in group:
-                number = numbering[(decision.interval_start, decision.interval_end)]
-                route.SetAttValue(f"RelFlow({number})",
-                                  float(decision.routes.get(exit_link, 0.0)))
+            # Vissim chooses only one shortest path by default. Use a waypoint
+            # on each parallel path and conserve the exit weight every interval.
+            paths = (lane_paths or {}).get((from_link, exit_link)) or [None]
+            for via in paths:
+                route = vrd.VehRoutSta.AddVehicleRouteStatic(0, dest, end_position)
+                if via is not None:
+                    waypoint = session.net.Links.ItemByKey(via)
+                    route.UpdateLinkSequence([waypoint, links[via].length / 2])
+                made_routes += 1
+                for decision in group:
+                    number = numbering[(decision.interval_start, decision.interval_end)]
+                    weight = float(decision.routes.get(exit_link, 0.0))
+                    route.SetAttValue(f"RelFlow({number})", weight / len(paths))
 
     if combine:
         changed = enable_route_lookahead(session)
@@ -374,6 +404,7 @@ def write_signal_controllers(session, plans, prbc_dir) -> tuple[int, list[str]]:
     warnings: list[str] = []
     created = 0
     prbc_dir = Path(prbc_dir).resolve()
+    file_ids = controller_file_ids(plans)
 
     for plan in plans:
         try:
@@ -390,7 +421,7 @@ def write_signal_controllers(session, plans, prbc_dir) -> tuple[int, list[str]]:
             warnings.append(f"Signal controller {plan.sc_no}: this Vissim has no "
                             "Ring Barrier Controller; left as fixed time.")
 
-        supply = prbc_dir / f"rbc_timings_{plan.synchro_intid}.prbc"
+        supply = prbc_dir / f"rbc_timings_{file_ids[plan.sc_no]}.prbc"
         if supply.exists():
             controller.SetAttValue("SupplyFile1", str(supply))
         else:
@@ -609,7 +640,7 @@ def write_rtor_stop_signs(session, controls, allowed: dict) -> tuple[int, list[s
         ``(stop signs created, warnings)``.
     """
     warnings: list[str] = []
-    created = skipped = 0
+    created = skipped = mandatory = 0
     done: set[int] = set()
 
     # A right turn made from two lanes appears once per lane but is one
@@ -628,11 +659,22 @@ def write_rtor_stop_signs(session, controls, allowed: dict) -> tuple[int, list[s
                 connector = session.net.Links.ItemByKey(connector_no)
                 lanes = list(connector.Lanes)
             except Exception:
+                if control.sg_no is None:
+                    raise
                 warnings.append(f"Connector {connector_no} not found; no stop "
                                 f"sign for {movement}.")
                 continue
 
+            if not lanes and control.sg_no is None:
+                raise ValueError(f"No lanes for mandatory stop on connector {connector_no}.")
             for lane in lanes:
+                if control.sg_no is None:
+                    # Without a green phase the stop applies at all times.
+                    sign = session.net.StopSigns.AddStopSign(0, lane, 0.0)
+                    sign.SetAttValue("Name", f"Stop {movement} (J{control.junction_id})")
+                    warnings.append(f"Mandatory stop for {movement} on connector {connector_no}.")
+                    mandatory += 1
+                    continue
                 try:
                     sign = session.net.StopSigns.AddStopSign(0, lane, 0.0)
                 except Exception as exc:
@@ -666,4 +708,4 @@ def write_rtor_stop_signs(session, controls, allowed: dict) -> tuple[int, list[s
     if skipped:
         warnings.append(f"{skipped} right turns are not allowed on red in Synchro "
                         "and got no stop sign.")
-    return created, warnings
+    return created + mandatory, warnings

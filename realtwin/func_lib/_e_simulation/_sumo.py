@@ -24,13 +24,17 @@ import io
 import numpy as np
 import pyufunc as pf
 from realtwin.util_lib.mapping_SUMO_OpenDrive_ID import resolve_sumo_edge_id
-pd.options.mode.chained_assignment = None
-warnings.simplefilter(action='ignore', category=FutureWarning)
-
+from ._native import turning_fractions
+from ._scenario_readme import write_scenario_readme
+from ._sumo_scenario import map_connections, restore_junction_paths, signal_programs
 from realtwin.func_lib._f_calibration.algo_sumo.util_cali_turn_inflow import (read_MatchupTable,
                                                                               generate_turn_demand_cali,
                                                                               generate_inflow,
                                                                               generate_turn_summary)
+
+
+pd.options.mode.chained_assignment = None
+warnings.simplefilter(action='ignore', category=FutureWarning)
 
 
 class SUMOPrep:
@@ -56,17 +60,13 @@ class SUMOPrep:
         path_output = ConcreteScn.input_config.get('output_dir')
 
         self.SUMOPath = pf.path2linux(os.path.join(path_output, 'SUMO'))
-        if os.path.exists(self.SUMOPath):
-            shutil.rmtree(self.SUMOPath)
-        os.mkdir(self.SUMOPath)
-
-        # Keep the source SUMO network as the authoritative simulation input.
-        path_open_drive_net = pf.path2linux(os.path.join(path_output, f'OpenDrive/{NetworkName}.net.xml'))
-        path_sumo_net = pf.path2linux(os.path.join(path_output, f'SUMO/{NetworkName}.net.xml'))
-
-        self.Network = path_sumo_net
-        # Copy the source net file from the shared network folder.
-        shutil.copy(path_open_drive_net, path_sumo_net)
+        Path(self.SUMOPath).mkdir(parents=True, exist_ok=True)
+        if getattr(ConcreteScn, "is_unified", False):
+            source = ConcreteScn.Supply.SumoNetwork
+        else:
+            source = Path(path_output) / "OpenDrive" / f"{NetworkName}.net.xml"
+        self.Network = pf.path2linux(Path(self.SUMOPath) / f"{NetworkName}.net.xml")
+        shutil.copyfile(source, self.Network)
 
         # Load the XML file
         tree = ET.parse(self.Network)
@@ -74,35 +74,19 @@ class SUMOPrep:
         # Find all junctions
         junctions = root.findall('junction')
 
-        # Function to extract road ids from incLanes attribute
-        # def get_road_ids_from_incLanes(incLanes):
-        #     lane_ids = incLanes.split()
-        #     road_ids = set(lane_id.split("_")[0] for lane_id in lane_ids)
-        #     return list(road_ids)
-        def get_road_ids_from_incLanes(incLanes):
-            lane_ids = incLanes.split()
-            road_ids = {lane_id[:lane_id.rfind("_")] if "_" in lane_id else lane_id for lane_id in lane_ids}
-            return list(road_ids)
-
-
-        # Find all junctions with only one road connecting
-        junctions_single_road = [
-            junction for junction in junctions
-            if len(get_road_ids_from_incLanes(junction.get('incLanes'))) == 1]
-
-        # Iterate over junctions with only one road connecting
-        for junction in junctions_single_road:
-            # Get the id of the only road connected to the junction
-            road_id = get_road_ids_from_incLanes(junction.get('incLanes'))[0]
-
-            # Find all connections where from=road_id and dir='t'
-            connections_to_delete = root.findall(
-                f".//connection[@from='{road_id}'][@dir='t']")
-            # Delete these connections
-            for connection in connections_to_delete:
+        # Drop boundary U-turns on the output copy only.
+        boundary_roads = set()
+        for junction in junctions:
+            incoming = {lane.rsplit("_", 1)[0] for lane in junction.get("incLanes", "").split()}
+            if len(incoming) == 1:
+                boundary_roads.update(incoming)
+        for connection in root.findall("connection"):
+            if connection.get("dir") == "t" and connection.get("from") in boundary_roads:
                 root.remove(connection)
 
-        # Write the modified tree back to the file
+        if getattr(ConcreteScn, "is_unified", False):
+            self.NetworkMapping = map_connections(ConcreteScn, root)
+            self.NetworkMapping.to_csv(Path(self.SUMOPath) / "network_mapping.csv", index=False)
         tree.write(self.Network)
 
     def importDemand(self, ConcreteScn, SimulationStartTime, SimulationEndTime, SeedSet):
@@ -110,27 +94,28 @@ class SUMOPrep:
 
         NetworkName = ConcreteScn.Supply.NetworkName
 
-        # create turn and inflow and summary df
-        path_matchup_table = pf.path2linux(Path(ConcreteScn.input_config["input_dir"]) / "MatchupTable.xlsx")
-        traffic_dir = pf.path2linux(Path(ConcreteScn.input_config["input_dir"]) / "Traffic")
-        path_net_SUMO = self.Network
-        edge_ids = {edge.get("id") for edge in ET.parse(path_net_SUMO).getroot().findall("edge")}
-        MatchupTable_UserInput = read_MatchupTable(path_matchup_table=path_matchup_table)
-        TurnDf, IDRef = generate_turn_demand_cali(path_matchup_table=path_matchup_table, traffic_dir=traffic_dir)
-        InflowDf_Calibration, _, N_InflowVariable = generate_inflow(path_net_SUMO,
-                                                                    MatchupTable_UserInput,
-                                                                    TurnDf,
-                                                                    IDRef)
-        (_, TurnDf_Calibration, _, _, _) = generate_turn_summary(TurnDf,
-                                                                 MatchupTable_UserInput,
-                                                                 N_InflowVariable,
-                                                                 path_net=path_net_SUMO)
-        InflowDf = InflowDf_Calibration.copy()
-        TurnDf = TurnDf_Calibration.copy()
-        TurnDf = TurnDf[TurnDf['IntersectionName'].notna()]
+        if getattr(ConcreteScn, "is_unified", False):
+            InflowDf = ConcreteScn.Demand.Inflow.copy()
+            InflowDf["OpenDriveFromID"] = InflowDf.EntryLinkID
+            InflowDf["Count"] = InflowDf.EntryCount
+            TurnDf = turning_fractions(ConcreteScn).rename(
+                columns={"FromLinkID": "OpenDriveFromID", "ToLinkID": "OpenDriveToID"}
+            )
+        else:
+            # Support older callers passing a network and input_config only.
+            inputs = Path(ConcreteScn.input_config["input_dir"])
+            path_matchup_table = pf.path2linux(inputs / "MatchupTable.xlsx")
+            matches = read_MatchupTable(path_matchup_table=path_matchup_table)
+            counts, lookup = generate_turn_demand_cali(path_matchup_table=path_matchup_table,
+                                                       traffic_dir=pf.path2linux(inputs / "Traffic"))
+            InflowDf, _, variables = generate_inflow(self.Network, matches, counts, lookup)
+            _, TurnDf, _, _, _ = generate_turn_summary(counts, matches, variables, path_net=self.Network)
+            TurnDf = TurnDf[TurnDf["IntersectionName"].notna()].copy()
+            edge_ids = {edge.get("id") for edge in ET.parse(self.Network).getroot().findall("edge")}
+            for frame, field in ((InflowDf, "OpenDriveFromID"), (TurnDf, "OpenDriveFromID"),
+                                 (TurnDf, "OpenDriveToID")):
+                frame[field] = frame[field].map(lambda road: resolve_sumo_edge_id(road, edge_ids))
 
-        # Create the .flow.xml
-        # InflowDf = ConcreteScn.Demand.Inflow
         InflowDf['IntervalStart'] = InflowDf['IntervalStart'].astype(float)
         InflowDf['IntervalEnd'] = InflowDf['IntervalEnd'].astype(float)
         InflowDf = InflowDf[(InflowDf['IntervalStart'] >= SimulationStartTime)
@@ -146,11 +131,12 @@ class SUMOPrep:
             flow.set('id', str(FlowID))
             flow.set('begin', str(InflowData['IntervalStart']))
             flow.set('end', str(InflowData['IntervalEnd']))
-            flow.set('from', resolve_sumo_edge_id(InflowData['OpenDriveFromID'], edge_ids))
-
-            # may need to change
-            flow.set('number', str(InflowData['Count']))
+            flow.set('from', InflowData['OpenDriveFromID'])
+            flow.set('number', str(int(InflowData['Count'])))
             flow.set('type', 'car')
+            # An edge count covers every lane. Let SUMO choose a lane serving the route.
+            if getattr(ConcreteScn, "is_unified", False):
+                flow.set('departLane', 'best')
 
         # <flow begin="0.0" end="3600.0" from="" id="" number="" type="car"/>
         TreeInflow = ET.ElementTree(routes)
@@ -159,7 +145,6 @@ class SUMOPrep:
                          encoding='utf-8', xml_declaration=True)
 
         # Create the .turn.xml
-        # TurnDf = ConcreteScn.Route.TurningRatio
         TurnDf['IntervalStart'] = TurnDf['IntervalStart'].astype(float)
         TurnDf['IntervalEnd'] = TurnDf['IntervalEnd'].astype(float)
         TurnDf = TurnDf[(TurnDf['IntervalStart'] >= SimulationStartTime) & (
@@ -178,13 +163,8 @@ class SUMOPrep:
             TurnDictSubset = TurnDfSubset.to_dict(orient='records')
             for TurnData in TurnDictSubset:
                 edge_relation = ET.SubElement(Interval, 'edgeRelation')
-                edge_relation.set(
-                    'from', resolve_sumo_edge_id(TurnData['OpenDriveFromID'], edge_ids))
-
-                # may need to change
-                edge_relation.set('to', resolve_sumo_edge_id(TurnData['OpenDriveToID'], edge_ids))
-
-                # may need to change
+                edge_relation.set('from', TurnData['OpenDriveFromID'])
+                edge_relation.set('to', TurnData['OpenDriveToID'])
                 edge_relation.set('probability', str(TurnData['TurnRatio']))
         # <edgeRelation from="" probability="" to=""/>
         TreeTurn = ET.ElementTree(turns)
@@ -197,43 +177,14 @@ class SUMOPrep:
             path_sumo_demand = pf.path2linux(
                 os.path.join(self.SUMOPath, f'{NetworkName}.rou.xml'))
 
-            cmd = (
-                f'jtrrouter -r "{path_sumo_flow}" '
-                f'-t "{path_sumo_turn}" '
-                f'-n "{self.Network}" --accept-all-destinations '
-                f'--remove-loops True --randomize-flows --seed {Seed} '
-                f'-o "{path_sumo_demand}"'
+            subprocess.run(
+                ["jtrrouter", "-r", path_sumo_flow, "-t", path_sumo_turn, "-n", self.Network,
+                 "--accept-all-destinations", "--remove-loops", "true", "--randomize-flows",
+                 "--seed", str(Seed), "-o", path_sumo_demand],
+                check=True,
             )
-
-            try:
-                # subprocess.run(cmd, capture_output=True, text=True)
-                process = subprocess.Popen(cmd, shell=True)
-                process.wait()
-
-                # # check if path_sumo_demand exists
-                # if not Path(path_sumo_demand).exists():
-                #     # create rou.xml using randomTrips
-                #     # get the path of the randomTrips.py file under the func_lib directory
-                #     print("  :Generating SUMO .rou.xml file with random trips...")
-                #     sumo_home_dir = os.environ.get('SUMO_HOME', '')
-                #     sumo_tool_dir = Path(sumo_home_dir) / 'tools'
-                #     if sumo_tool_dir.exists():
-                #         path_random_trips = sumo_tool_dir / "randomTrips.py"
-                #         path_random_trips = pf.path2linux(path_random_trips)
-                #         # run randomTrips.py to generate .rou.xml file
-                #         subprocess.run(["python",
-                #                         path_random_trips,
-                #                         "-n", path_net_SUMO,
-                #                         "-r", path_sumo_demand],
-                #                        capture_output=True,
-                #                        text=True)
-
-                if not Path(path_sumo_demand).exists():
-                    print(f"  :Failed to generate route file: {path_sumo_demand}")
-                else:
-                    print(f"  :Route file generated successfully: {path_sumo_demand}")
-            except subprocess.CalledProcessError as e:
-                print(f"  :An error occurred while running jtrrouter: {e}")
+            if not Path(path_sumo_demand).is_file():
+                raise FileNotFoundError(f"jtrrouter did not create {path_sumo_demand}")
 
             # add element to the set object
             self.Demand.add(path_sumo_demand)
@@ -292,12 +243,21 @@ class SUMOPrep:
             with open(path_sumo_cfg, 'w', encoding="utf-8") as file:
                 file.write(xml_string)
 
-        # 10 XML files 'config_1.smocfg' to 'config_10.smocfg' are created with different seed values
+        if SeedSet:
+            scenario = ConcreteScn if getattr(ConcreteScn, "is_unified", False) else None
+            write_scenario_readme("SUMO", Path(path_sumo_cfg), scenario, SimulationStartTime, SimulationEndTime)
 
     def importSignal(self, ConcreteScn):
         """Import external signal data unless SUMO.is_control_data is disabled."""
 
         if not ConcreteScn.input_config.get('SUMO', {}).get('is_control_data', True):
+            return
+
+        if getattr(ConcreteScn, "is_unified", False):
+            programs = signal_programs(ConcreteScn, self.NetworkMapping)
+            if programs:
+                _write_nema(self.Network, programs, self.kwargs.get("FixedTime", False))
+                restore_junction_paths(Path(self.Network))
             return
 
         input_dir = ConcreteScn.input_config.get('input_dir')
@@ -456,7 +416,7 @@ def sumo_signal_import(path_net: str, path_MatchupTable: str, FixedTime: bool = 
         return subset.iloc[0] if not subset.empty else None  # or some default value
 
     lookup_df['StartingBound'] = lookup_df['INTID'].apply(get_starting_bound)
-    lookup_df = lookup_df[lookup_df['StartingBound'].isna() == False]
+    lookup_df = lookup_df[lookup_df['StartingBound'].notna()]
 
     lookup_df = lookup_df.astype(str)
 
@@ -808,45 +768,59 @@ def sumo_signal_import(path_net: str, path_MatchupTable: str, FixedTime: bool = 
         if phase_flag != len(Synchro):
             print(f"  :Total {phase_flag}/{len(Synchro)} signal intersections.")
 
+    programs = {}
+    for row in lookup_df.itertuples():
+        if row.SumoJunctionID not in TLLogic:
+            continue
+        raw = Synchro[row.INTID]
+        plan = raw["Timeplans"].set_index("RECORDNAME").DATA
+        sizes = raw["Lanes"].loc[raw["Lanes"].RECORDNAME == "DetectSize1"].iloc[:, 2:]
+        programs[row.SumoJunctionID] = {
+            "Phases": raw["Phases"], "LinkCount": len(TLLogic[row.SumoJunctionID]),
+            "Offset": plan["Offset"], "CycleLength": plan["Cycle Length"],
+            "ControlType": plan["Control Type"], "ReferencedTo": plan["Referenced To"],
+            "ReferencePhase": plan.get("Reference Phase"),
+            "DetectorLengths": sizes.apply(pd.to_numeric, errors="coerce").max().dropna() * 0.3048,
+        }
+    return _write_nema(path_net, programs, FixedTime)
+
+
+def _write_nema(path_net: str, programs: dict, FixedTime: bool) -> bool:
+    """Apply prepared programs to the output network, retaining other controllers."""
     tree = ET.parse(path_net)
     root = tree.getroot()
-    last_edge = root.findall('edge')[-1]
-
-    for tlLogic_elem in root.findall('tlLogic'):
-        tl_id = tlLogic_elem.attrib['id']
-        print(tl_id)
-
+    last_edge = root.findall("edge")[-1]
+    missing = programs.keys() - {logic.get("id") for logic in root.findall("tlLogic")}
+    if missing:
+        raise ValueError(f"Missing SUMO controllers {sorted(missing)}")
+    for tlLogic_elem in root.findall("tlLogic"):
+        tl_id = tlLogic_elem.attrib["id"]
+        if tl_id not in programs:
+            continue
         try:
-            intid_row = lookup_df[lookup_df['SumoJunctionID'] == tl_id]
-            if intid_row.empty:
-                continue
-
-            intid = intid_row['INTID'].values[0]
-            synchro_data = Synchro[intid]
-            offset = synchro_data["Timeplans"].loc[synchro_data["Timeplans"]['RECORDNAME'] == 'Offset', 'DATA'].values[0]
-            detect_lengths = synchro_data["Lanes"].loc[synchro_data["Lanes"]['RECORDNAME'] == 'DetectSize1']
-            detect_lengths_float = detect_lengths.iloc[:, 2:].apply(pd.to_numeric, errors='coerce')
-            detector_length = detect_lengths_float.max(axis=1, skipna=True).max(skipna=True) * 0.3048 if not detect_lengths.empty else ''
-            detector_length_left_turn = detect_lengths_float.min(axis=1, skipna=True).min(skipna=True) * 0.3048 if not detect_lengths.empty else ''
-
-            total_cycle_length = synchro_data["Timeplans"].loc[synchro_data["Timeplans"]['RECORDNAME'] == 'Cycle Length', 'DATA'].values[0]
+            synchro_data = programs[tl_id]
+            offset = synchro_data["Offset"]
+            total_cycle_length = synchro_data["CycleLength"]
             new_tlLogic = ET.Element('tlLogic', id=tl_id, offset=str(offset), programID="NEMA", type="NEMA")
 
             # Add the param elements based on gathered data
-            params = {
-                "detector-length": str(detector_length),
-                "detector-length-leftTurnLane": str(detector_length_left_turn),
+            params = {}
+            lengths = synchro_data["DetectorLengths"]
+            if not lengths.empty:
+                params["detector-length"] = str(lengths.max())
+                params["detector-length-leftTurnLane"] = str(lengths.min())
+            params.update({
                 "total-cycle-length": str(total_cycle_length),
-                "coordinate-mode": "true" if synchro_data["Timeplans"].loc[synchro_data["Timeplans"]['RECORDNAME'] == 'Control Type', 'DATA'].values[0] == '3' else "false",
+                "coordinate-mode": "true" if synchro_data["ControlType"] == '3' else "false",
                 "whetherOutputState": "true",
                 "show-detectors": "true",
-                "controllerType": "Type 170" if synchro_data["Timeplans"].loc[synchro_data["Timeplans"]['RECORDNAME'] == 'Referenced To', 'DATA'].values[0] in ['1', '4'] else "TS2",
+                "controllerType": "Type 170" if synchro_data["ReferencedTo"] in ['1', '4'] else "TS2",
                 "fixForceOff": "true" if synchro_data["Phases"]["InhibitMax"].astype(str).str.contains('1').any() else "false"
-            }
+            })
 
             # Add the 'coordinatePhases' parameter conditionally
             if params["coordinate-mode"] == "true":
-                reference_phase = synchro_data["Timeplans"].loc[synchro_data["Timeplans"]['RECORDNAME'] == 'Reference Phase', 'DATA'].values[0]
+                reference_phase = synchro_data["ReferencePhase"]
                 RP = int(reference_phase)
                 if RP <= 9:
                     coordinate_phases_value = f"{RP},{RP}"
@@ -1019,43 +993,43 @@ def sumo_signal_import(path_net: str, path_MatchupTable: str, FixedTime: bool = 
 
                         # Recheck if 'barrierPhases' contains coordinated phase(s)
                         if any(cord_phase in barrier_phases_value_new.split(',') for cord_phase in coordinate_phases_value.split(',')):
-                            print(f"Error with barrier phases and coordinated phases at intersection {intid_row['INTID'].values[0]}, please modify manually.")
+                            print(f"Error with barrier phases and coordinated phases at intersection {tl_id}, please modify manually.")
 
-            nm = len(TLLogic[tl_id])
+            nm = synchro_data['LinkCount']
             for _, phase_row in synchro_data["Phases"].iterrows():
                 state = generate_complete_state_string(phase_row['ProtectedMovement'], phase_row['PermittedMovement'], phase_row['RTORMovement'], nm)
                 # maxDur = int(float(phase_row['MaxGreen'])) if pd.notna(phase_row['MaxGreen']) else int(int(total_cycle_length) / 3)
                 maxDur = float(phase_row["MaxGreen"]) if pd.notna(phase_row['MaxGreen']) else round(float(total_cycle_length) / 3, 1)
                 if pd.isna(phase_row['MaxGreen']):
                     print(f"  :Maximum green('MaxGreen') is missing for phase {phase_row['Phase']} at "
-                          f"intersection {intid_row['INTID'].values[0]}, {int(int(total_cycle_length) / 3)} sec is used."
+                          f"intersection {tl_id}, {int(int(total_cycle_length) / 3)} sec is used."
                           " Manual change is probably needed to ensure the length of this ring equal to cycle length.")
 
                 # minDur = phase_row['MinGreen'] if pd.notna(phase_row['MinGreen']) else min(6, int(maxDur))
                 minDur = phase_row['MinGreen'] if pd.notna(phase_row['MinGreen']) else min(6, float(maxDur))
                 if pd.isna(phase_row['MinGreen']):
                     print(f"  :Minimum green('MinGreen') is missing for phase {phase_row['Phase']} at "
-                          f"intersection {intid_row['INTID'].values[0]}, {min(6, maxDur)} sec is used")
+                          f"intersection {tl_id}, {min(6, maxDur)} sec is used")
 
                 vehext = phase_row['VehExt'] if pd.notna(phase_row['VehExt']) else 2
                 if pd.isna(phase_row['VehExt']):
                     print(f"  :Added green per actuation ('vehext') is missing for phase {phase_row['Phase']} at "
-                          f"intersection {intid_row['INTID'].values[0]}, 2 sec is used.")
+                          f"intersection {tl_id}, 2 sec is used.")
 
                 yellow = phase_row['Yellow'] if pd.notna(phase_row['Yellow']) else 3
                 if pd.isna(phase_row['Yellow']):
                     print(f"  :Yellow time('Yellow') is missing for phase {phase_row['Phase']} at "
-                          f"intersection {intid_row['INTID'].values[0]}, 3 sec is used.")
+                          f"intersection {tl_id}, 3 sec is used.")
 
                 red = phase_row['AllRed'] if pd.notna(phase_row['AllRed']) else 0
                 if pd.isna(phase_row['AllRed']):
                     print(f"  :All red time ('AllRed') is missing for phase {phase_row['Phase']} at "
-                          f"intersection {intid_row['INTID'].values[0]}, 0 sec is used.")
+                          f"intersection {tl_id}, 0 sec is used.")
 
                 # Add the phase element
                 ET.SubElement(new_tlLogic, 'phase', duration=str(maxDur), minDur=str(minDur),
                               maxDur=str(maxDur), vehext=str(vehext),
-                              yellow=str(yellow), red=str(red),
+                              yellow=str(float(yellow)).removesuffix(".0"), red=str(red),
                               name=str(phase_row['Phase']), state=state)
 
             # Replace the existing tlLogic element with the new one in the parent element
@@ -1063,8 +1037,8 @@ def sumo_signal_import(path_net: str, path_MatchupTable: str, FixedTime: bool = 
             parent.remove(tlLogic_elem)
             # Insert the new tlLogic element right after the last <edge> element
             parent.insert(list(parent).index(last_edge) + 1, new_tlLogic)
-        except Exception:
-            print(tl_id, "ERROR!!!")
+        except (KeyError, IndexError, ValueError, TypeError) as exc:
+            raise ValueError(f"Invalid NEMA program for SUMO controller {tl_id}: {exc}") from exc
 
     tree.write(path_net, encoding='UTF-8')
 

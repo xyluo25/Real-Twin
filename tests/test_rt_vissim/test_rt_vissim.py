@@ -193,6 +193,14 @@ def test_short_link_route_markers_stay_ordered_and_in_bounds():
     assert warnings
 
 
+def test_stub_link_route_ends_after_the_incoming_connector():
+    # The importer joins the connector 0.01 m into a 0.1 m destination.
+    end = route_end_position(0.1, 3.33)
+    decision, warnings = decision_position(0.1, 3.33)
+    assert 0.01 < end < decision < 0.09
+    assert warnings
+
+
 def test_normal_link_route_markers_keep_standard_positions():
     """Links with enough room should retain the existing placement contract."""
     gap = 3.33

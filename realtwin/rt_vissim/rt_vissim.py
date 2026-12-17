@@ -12,7 +12,6 @@
 
 """The real-twin developed by ORNL Applied Research and Mobility System (ARMS) group"""
 
-import re
 import json as json_lib
 import subprocess
 import os
@@ -23,16 +22,17 @@ from pathlib import Path
 import time
 import pyufunc as pf
 from rich.console import Console
-from rich import json
 from rich import print as rprint
 
 # environment setup
 from realtwin.util_lib.create_venv import venv_create, venv_delete
 from realtwin.func_lib._a_install_simulator.inst_vissim import install_vissim
-from realtwin.util_lib.find_executable_path import find_executable_on_win
 
 # input data loading
 from realtwin.func_lib._b_load_inputs.loader_config import load_input_configs
+from realtwin.func_lib._d_concrete_scenario import ConcreteScenario
+from realtwin.func_lib._e_simulation._generate_simulation import SimPrep
+from realtwin.func_lib._e_simulation._scenario_readme import write_scenario_readme
 from realtwin.func_lib._f_calibration._calibration_workflow import (
     apply_calibration_overrides,
     select_calibration_algorithms,
@@ -226,6 +226,7 @@ class RealTwinVISSIM:
                 If not provided, the OpenDrive network will be generated based on the vertices from the config file.
             kwargs: Additional keyword arguments.
         """
+        self.concrete_scenario = None
         is_control_data = self._control_data_enabled()
         # Select the supplied network before stage 1 imports it.
         if demo_data := self.input_config["demo_data"]:
@@ -351,6 +352,7 @@ class RealTwinVISSIM:
         """
 
         console.print("\n[bold green]Generate the abstract scenario")
+        self.concrete_scenario = None
         is_control_data = self._control_data_enabled()
 
         # check if the matchup table has been updated by user
@@ -374,7 +376,14 @@ class RealTwinVISSIM:
 
         console.print("\n[bold green]Abstract Scenario successfully generated.")
 
+    def load_concrete_scenario(self, directory: str | Path) -> ConcreteScenario:
+        """Use a saved scenario instead of the workbook-based project stages."""
+        self.concrete_scenario = ConcreteScenario.load(directory, output_dir=self.input_config["output_dir"])
+        return self.concrete_scenario
+
     def generate_concrete_scenario(self, **kwargs) -> str:
+        if getattr(self, "concrete_scenario", None) is not None:
+            return
         is_control_data = self._control_data_enabled()
         # Import Demand
         console.print("[bold green]  :Importing Demand Data into VISSIM")
@@ -406,7 +415,12 @@ class RealTwinVISSIM:
         ]
         _run_vissim_stage(cmd)
 
+        folder = Path(self.input_config["output_dir"]) / "VISSIM"
+        network_name = self.input_config["Network"]["NetworkName"]
         if not is_control_data:
+            model = folder / f"{network_name}_demand.inpx"
+            if model.is_file():
+                write_scenario_readme("Vissim", model)
             console.print("  [dim cyan]:Skipping external signal loading into VISSIM.")
             console.print("\n[bold green]Concrete Scenario successfully generated.")
             return
@@ -431,16 +445,24 @@ class RealTwinVISSIM:
         ]
 
         _run_vissim_stage(cmd)
+        model = folder / f"{network_name}_demand_signals.inpx"
+        if model.is_file():
+            write_scenario_readme("Vissim", model)
 
         console.print("\n[bold green]Concrete Scenario successfully generated.")
 
-    def prepare_simulation(self, *, compare_counts: bool = False, **kwargs) -> str:
-        """Run the preparation check and optionally compare with observed traffic.
+    def prepare_simulation(self, *, compare_counts: bool = False, **kwargs) -> Path | None:
+        """Export a loaded scenario, or run the original project preparation check.
 
         Args:
             compare_counts: Use the configured scenario window and write a
                 movement-count comparison CSV beside the prepared model.
         """
+        if getattr(self, "concrete_scenario", None) is not None:
+            if compare_counts:
+                raise ValueError("The workbook comparison is only available in the legacy project workflow.")
+            return SimPrep().create_vissim_sim(self.concrete_scenario, **kwargs)
+
         # Generate Scenario
         console.print("[bold green]  :Generating Scenario in VISSIM")
         is_control_data = (self.input_config.get("VISSIM") or {}).get("is_control_data", True)

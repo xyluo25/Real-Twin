@@ -117,7 +117,8 @@ def is_missing_or_zero(val) -> bool:
 
 
 def update_matchup_table(path_matchup_table: str, control_dir: str = "", traffic_dir: str = "",
-                         *, is_control_data: bool = True) -> bool:
+                         *, is_control_data: bool = True, signal_cache: dict | None = None,
+                         traffic_cache: dict | None = None, reviewed_table: pd.DataFrame | None = None) -> pd.DataFrame:
     """ Update the match table with data from user prepared demands and Synchro UTDF file.
 
     Args:
@@ -126,17 +127,25 @@ def update_matchup_table(path_matchup_table: str, control_dir: str = "", traffic
         traffic_dir (str): the directory where the traffic data files are located.
         Defaults to "", which means the current directory.
         is_control_data (bool): Whether to read Synchro control files. Defaults to True.
+        signal_cache: Parsed UTDF tables shared within one matching run, keyed by file name.
+        traffic_cache: GridSmart sheets shared within one matching run, keyed by file name.
+        reviewed_table: Already checked workbook rows. Write the result to path_matchup_table.
 
     Returns:
-        bool: True if the matchup table is updated successfully, False otherwise.
+        pd.DataFrame: Completed movement mapping, including manual turn assignments.
     """
 
-    # read the lookup table
-    MatchupTable_UserInput = pd.read_excel(path_matchup_table, skiprows=1, dtype=str)
+    if reviewed_table is None:
+        MatchupTable_UserInput = pd.read_excel(path_matchup_table, skiprows=1, dtype=str)
+    else:
+        MatchupTable_UserInput = reviewed_table.copy()
 
     # Forward fill missing values in merged columns
     merged_columns = ["JunctionID_OpenDrive", "File_Synchro"]
     MatchupTable_UserInput[merged_columns] = MatchupTable_UserInput[merged_columns].ffill()
+    if traffic_cache is None:
+        traffic_cache = {}
+    requested_calibration = MatchupTable_UserInput["Need calibration?"].eq("Y")
     MatchupTable_UserInput["Need calibration?"] = "Y"
 
     movement_order = ["NBR", "NBT", "NBL", "NBU", "EBR", "EBT", "EBL", "EBU",
@@ -150,22 +159,33 @@ def update_matchup_table(path_matchup_table: str, control_dir: str = "", traffic
         file_name = subset["File_GridSmart"].dropna().iloc[0] if not subset["File_GridSmart"].isna().all() else None
 
         if file_name:
-            if '.' not in Path(file_name).name:
-                file_name = file_name + '.xls'
-            # Set Need calibration? to "N"
-            MatchupTable_UserInput.loc[MatchupTable_UserInput["JunctionID_OpenDrive"]
-                                       == junction_id, "Need calibration?"] = "N"
+            if not Path(file_name).suffix:
+                # Some workbooks use bare junction IDs even at unmeasured sites.
+                xls = Path(traffic_dir) / f"{file_name}.xls"
+                xlsx = Path(traffic_dir) / f"{file_name}.xlsx"
+                if xls.is_file() and xlsx.is_file():
+                    raise ValueError(f"Specify the workbook extension for {file_name} in File_GridSmart.")
+                details = ["Date_GridSmart", "IntersectionName_GridSmart", "Turn_GridSmart"]
+                if (file_name == junction_id and requested_calibration.loc[subset.index].any()
+                        and subset[details].isna().all().all() and not xls.exists() and not xlsx.exists()):
+                    MatchupTable_UserInput.loc[subset.index, "File_GridSmart"] = None
+                    continue
+                file_name += ".xlsx" if xlsx.is_file() else ".xls"
+                if file_name.endswith(".xlsx"):
+                    MatchupTable_UserInput.loc[subset.index, "File_GridSmart"] = file_name
+            # Preserve explicit requests to calibrate an otherwise measured site.
+            if not requested_calibration.loc[subset.index].any():
+                MatchupTable_UserInput.loc[subset.index, "Need calibration?"] = "N"
 
             # Load the GridSmart file
             gs_file_path = Path(traffic_dir) / file_name
 
-            if not gs_file_path.suffix:   # suffix is empty if no extension
-                gs_file_path = gs_file_path.with_suffix(".xls")   
-                
             try:
-                gs_data = pd.read_excel(gs_file_path, header=None, dtype=str)
-            except FileNotFoundError:
-                continue
+                if file_name not in traffic_cache:
+                    traffic_cache[file_name] = pd.read_excel(gs_file_path, header=None, dtype=str)
+                gs_data = traffic_cache[file_name]
+            except FileNotFoundError as exc:
+                raise FileNotFoundError(f"Missing GridSmart workbook for junction {junction_id}: {gs_file_path}") from exc
 
             # Extract IntersectionName_GridSmart
             intersection_row = gs_data[gs_data.iloc[:, 0] == "Intersection"].index
@@ -184,6 +204,11 @@ def update_matchup_table(path_matchup_table: str, control_dir: str = "", traffic
                     date_value = gs_data.iloc[date_row[0], date_col]
                     MatchupTable_UserInput.loc[MatchupTable_UserInput["JunctionID_OpenDrive"]
                                                == junction_id, "Date_GridSmart"] = date_value
+
+            # A reviewed junction may intentionally leave unmatched turns blank.
+            # Positional guesses here can duplicate a measured turn.
+            if subset["Turn_GridSmart"].notna().any():
+                continue
 
             # Identify movement columns outside loop
             movement_columns = {}
@@ -222,7 +247,8 @@ def update_matchup_table(path_matchup_table: str, control_dir: str = "", traffic
             rows_to_fill = subset.index.tolist()
             for i, turn in enumerate(GridSmartTurns):
                 if i < len(rows_to_fill):
-                    MatchupTable_UserInput.at[rows_to_fill[i], "Turn_GridSmart"] = turn
+                    if pd.isna(subset.at[rows_to_fill[i], "Turn_GridSmart"]):
+                        MatchupTable_UserInput.at[rows_to_fill[i], "Turn_GridSmart"] = turn
                 else:
                     print(f'  :There are more turning movements in {file_name} '
                           f'than OpenDrive junction: {junction_id}.')
@@ -232,7 +258,7 @@ def update_matchup_table(path_matchup_table: str, control_dir: str = "", traffic
         return MatchupTable_UserInput
 
     # Initialize a cache for Synchro files to avoid re-reading files
-    synchro_cache = {}
+    synchro_cache = signal_cache if signal_cache is not None else {}
 
     # Process each unique JunctionID_OpenDrive for File_Synchro
     for junction_id in MatchupTable_UserInput["JunctionID_OpenDrive"].unique():
@@ -266,6 +292,17 @@ def update_matchup_table(path_matchup_table: str, control_dir: str = "", traffic
             (lanes_df['INTID'].astype(str) == str(intersection_id_synchro)) & (
                 lanes_df['RECORDNAME'].astype(str).isin(allowed_recordnames))
         ]
+
+        if subset_lanes.empty:
+            if (intersection_id_synchro == junction_id and requested_calibration.loc[subset.index].any()
+                    and subset["Turn_Synchro"].isna().all()
+                    and not lanes_df["INTID"].astype(str).eq(junction_id).any()):
+                MatchupTable_UserInput.loc[subset.index, "IntersectionID_Synchro"] = None
+                continue
+            raise ValueError(f"No UTDF lane records for intersection {intersection_id_synchro} in {file_synchro_name}.")
+
+        if subset["Turn_Synchro"].notna().any():
+            continue
 
         for col in subset_lanes.columns:
             if not col.endswith('T'):
@@ -307,11 +344,6 @@ def update_matchup_table(path_matchup_table: str, control_dir: str = "", traffic
                 r_perm = subset_lanes.loc[subset_lanes['RECORDNAME'] == 'PermPhase1', r_col].values[0] if not subset_lanes.loc[subset_lanes['RECORDNAME'] == 'PermPhase1', r_col].empty else np.nan
                 if pd.isna(r_phase) and pd.isna(r_perm):
                     subset_lanes.loc[subset_lanes['RECORDNAME'] == 'Phase1', r_col] = phaseid
-
-        if subset_lanes.empty:
-            print(f'No matching records in Lanes for IntersectionID_Synchro '
-                  f'{intersection_id_synchro} in file {file_synchro_name}.')
-            continue
 
         # 2.2: Reindex the row numbering (reset the index)
         subset_lanes.reset_index(drop=True, inplace=True)
@@ -371,7 +403,8 @@ def update_matchup_table(path_matchup_table: str, control_dir: str = "", traffic
         rows_to_fill = subset.index.tolist()
         for i, movement in enumerate(enhanced_movements):
             if i < len(rows_to_fill):
-                MatchupTable_UserInput.at[rows_to_fill[i], "Turn_Synchro"] = movement
+                if pd.isna(subset.at[rows_to_fill[i], "Turn_Synchro"]):
+                    MatchupTable_UserInput.at[rows_to_fill[i], "Turn_Synchro"] = movement
             else:
                 print(f'  :There are more turning movements in {file_synchro_name} '
                       f'than OpenDrive junction {junction_id}.')
@@ -381,13 +414,15 @@ def update_matchup_table(path_matchup_table: str, control_dir: str = "", traffic
     return MatchupTable_UserInput
 
 
-def generate_turn_demand(*, path_matchup_table: str,
+def generate_turn_demand(*, path_matchup_table: str | pd.DataFrame,
                          control_dir: str,
-                         traffic_dir: str, output_dir: str = "") -> list[pd.DataFrame]:
+                         traffic_dir: str, output_dir: str = "",
+                         traffic_cache: dict | None = None) -> list[pd.DataFrame]:
     """ Generate turn demand from user input lookup table and Synchro UTDF files.
 
     Args:
-        path_matchup_table (str): Path to the matchup table with user input.
+        path_matchup_table: Reviewed workbook path or the completed movement table.
+        traffic_cache: GridSmart sheets already loaded during matching.
         control_dir (str): Directory where Synchro UTDF files are located.
             Defaults to "", which means the current directory.
         output_dir (str): Directory to save the output files.
@@ -417,8 +452,7 @@ def generate_turn_demand(*, path_matchup_table: str,
         except Exception as e:
             raise Exception("Error loading user updated lookup table") from e
     elif isinstance(path_matchup_table, pd.DataFrame):
-        # Use the provided DataFrame directly
-        MatchupTable_UserInput = path_matchup_table
+        MatchupTable_UserInput = path_matchup_table.copy()
     else:
         raise ValueError("path_matchup_table must be a string or a DataFrame.")
 
@@ -442,95 +476,73 @@ def generate_turn_demand(*, path_matchup_table: str,
                 file_name = file_name + '.xls'            
             # Retrieve the IntersectionName_GridSmart
             intersection_name = subset["IntersectionName_GridSmart"].dropna().iloc[0] if not subset["IntersectionName_GridSmart"].isna().all() else "Unknown"
-            # Create df_lookup with predefined Turn values
-            df_lookup = pd.DataFrame({"Turn": turn_values})
-            # Assign IntersectionName
+            df_lookup = subset.loc[subset.Turn_GridSmart.isin(turn_values), [
+                "Turn_GridSmart", "FromRoadID_OpenDrive", "ToRoadID_OpenDrive"
+            ]].rename(columns={
+                "Turn_GridSmart": "Turn", "FromRoadID_OpenDrive": "OpenDriveFromID",
+                "ToRoadID_OpenDrive": "OpenDriveToID",
+            })
             df_lookup["IntersectionName"] = intersection_name
-            # Initialize OpenDriveFromID and OpenDriveToID as empty strings
-            df_lookup["OpenDriveFromID"] = ""
-            df_lookup["OpenDriveToID"] = ""
-            # Map values from subset based on Turn_GridSmart
-            for idx, row in df_lookup.iterrows():
-                turn = row["Turn"]
-                match = subset[subset["Turn_GridSmart"] == turn]
-                if not match.empty:
-                    df_lookup.at[idx, "OpenDriveFromID"] = match["FromRoadID_OpenDrive"].values[0] if not match["FromRoadID_OpenDrive"].isna().all() else ""
-                    df_lookup.at[idx, "OpenDriveToID"] = match["ToRoadID_OpenDrive"].values[0] if not match["ToRoadID_OpenDrive"].isna().all() else ""
-
             IDRef_list.append(df_lookup)
-
-        # Get the file path from File_GridSmart if available
-        file_name = subset["File_GridSmart"].dropna().iloc[0] if not subset["File_GridSmart"].isna().all() else None
-
-        if file_name:
-            if '.' not in Path(file_name).name:
-                file_name = file_name + '.xls'
             gs_file_path = os.path.join(traffic_dir, file_name)
-            # gs_file_path = f"RealTwinDemand/{file_name}"
+            df = (traffic_cache or {}).get(file_name)
+            if df is None:
+                df = pd.read_excel(gs_file_path, header=None)
 
-            # Check if the file exists before processing
-            if os.path.exists(gs_file_path):
-                # Load the Excel file
-                df = pd.read_excel(gs_file_path, header=None)  # Read without predefined headers
+            # Find the first row that contains a time value in the first column
+            time_row_index = df[df[0].astype(str).str.match(r'^\d{1,2}:\d{2}$', na=False)].index.min()
 
-                # Find the first row that contains a time value in the first column
-                time_row_index = df[df[0].astype(str).str.match(r'^\d{1,2}:\d{2}$', na=False)].index.min()
+            # Determine the starting row for data extraction
+            start_row = time_row_index - 2 if pd.notna(time_row_index) else None
 
-                # Determine the starting row for data extraction
-                start_row = time_row_index - 2 if pd.notna(time_row_index) else None
+            if start_row is not None:
+                # The direction row spans several columns in the original sheet.
+                directions = df.iloc[start_row].ffill().fillna("")
+                turns = df.iloc[start_row + 1].fillna("")
+                df_data = df.iloc[start_row + 2:].copy()
+                df_data.columns = directions.astype(str) + turns.astype(str)
 
-                if start_row is not None:
-                    # Read the file again with proper headers starting from the determined row
-                    df_data = pd.read_excel(gs_file_path, header=[start_row, start_row + 1])
+                # Remove spaces from column names
+                df_data.columns = [col.replace(" ", "") for col in df_data.columns]
 
-                    # Fill merged cells in the first row
-                    df_data.columns = df_data.columns.to_frame().ffill().agg("".join, axis=1)
+                # Rename the first column to "Time"
+                df_data.columns = ["Time", *df_data.columns[1:]]
 
-                    # Remove spaces from column names
-                    df_data.columns = [col.replace(" ", "") for col in df_data.columns]
+                # Exclude spacer columns within merged headers, retaining the time column.
+                df_data = df_data.loc[:, (turns.ne('').to_numpy()) | (df.columns == 0)]
 
-                    # Rename the first column to "Time"
-                    df_data.rename(columns={df_data.columns[0]: "Time"}, inplace=True)
+                # Drop data of "Total"
+                df_data = df_data[df_data["Time"] != "Total"]
 
-                    # Drop fully empty columns
-                    df_data.dropna(axis=1, how='all', inplace=True)
+                # Convert data columns to numeric
+                for col in df_data.columns[1:]:  # Excluding 'Time' column
+                    df_data[col] = pd.to_numeric(df_data[col], errors='coerce').fillna(0).astype(int)
 
-                    # Drop data of "Total"
-                    df_data = df_data[df_data["Time"] != "Total"]
+                # Remove 'Unassigned' columns
+                df_data = df_data.loc[:, ~df_data.columns.str.contains(r'Unassigned', na=False)]
 
-                    # Convert data columns to numeric
-                    for col in df_data.columns[1:]:  # Excluding 'Time' column
-                        df_data[col] = pd.to_numeric(df_data[col], errors='coerce').fillna(0).astype(int)
+                # Standardize column names for directions
+                df_data.columns = [col.replace("Northbound", "NB")
+                                   .replace("Southbound", "SB")
+                                   .replace("Westbound", "WB")
+                                   .replace("Eastbound", "EB") for col in df_data.columns]
 
-                    # Remove 'Unassigned' columns
-                    df_data = df_data.loc[:, ~df_data.columns.str.contains(r'Unassigned', na=False)]
+                # Define expected columns and ensure all are present
+                expected_columns = ["IntersectionName", "Time", "NBR", "NBT", "NBL", "NBU",
+                                    "EBR", "EBT", "EBL", "EBU", "SBR", "SBT", "SBL", "SBU",
+                                    "WBR", "WBT", "WBL", "WBU"]
+                df_data = df_data.reindex(columns=expected_columns, fill_value="")
+                # df_data = df_data.reindex(columns=expected_columns, fill_value=None)
 
-                    # Standardize column names for directions
-                    df_data.columns = [col.replace("Northbound", "NB")
-                                       .replace("Southbound", "SB")
-                                       .replace("Westbound", "WB")
-                                       .replace("Eastbound", "EB") for col in df_data.columns]
+                df_data["IntersectionName"] = intersection_name
 
-                    # Define expected columns and ensure all are present
-                    expected_columns = ["IntersectionName", "Time", "NBR", "NBT", "NBL", "NBU",
-                                        "EBR", "EBT", "EBL", "EBU", "SBR", "SBT", "SBL", "SBU",
-                                        "WBR", "WBT", "WBL", "WBU"]
-                    df_data = df_data.reindex(columns=expected_columns, fill_value="")
-                    # df_data = df_data.reindex(columns=expected_columns, fill_value=None)
+                # Append processed data to list
+                TurnDf_list.append(df_data)
 
-                    # Fill IntersectionName using IntersectionName_GridSmart from MatchupTable_UserInput
-                    if not subset["IntersectionName_GridSmart"].isna().all():
-                        intersection_name = subset["IntersectionName_GridSmart"].dropna().iloc[0]
-                    else:
-                        intersection_name = "Unknown"
-                    df_data["IntersectionName"] = intersection_name
-
-                    # Append processed data to list
-                    TurnDf_list.append(df_data)
-
-    TurnDf = pd.concat(TurnDf_list, ignore_index=True) if TurnDf_list else pd.DataFrame()
-
-    IDRef = pd.concat(IDRef_list, ignore_index=True) if IDRef_list else pd.DataFrame()
+    if not TurnDf_list:
+        raise ValueError("No GridSmart time intervals found. Check File_GridSmart and the Traffic directory.")
+    TurnDf = pd.concat(TurnDf_list, ignore_index=True)
+    IDRef = pd.concat(IDRef_list, ignore_index=True)
     IDRef = IDRef[["IntersectionName", "Turn", "OpenDriveFromID", "OpenDriveToID"]]
 
     if output_dir:

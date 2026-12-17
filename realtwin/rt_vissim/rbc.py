@@ -143,12 +143,10 @@ def build_controller(plan: SignalPlan) -> dict:
     barriers = [{"RingGroups": [{"VehicleSignalGroups": ring} for ring in barrier]}
                 for barrier in sequence(plan)]
 
-    # One detector per signal group, calling and extending it.  That is what the
-    # reference controllers do and it is the most that can be said before the
-    # detectors themselves are placed on lanes: the port numbers written here
-    # are what those detectors will have to carry.
+    # A detector always calls its group. Vissim rejects extending a group
+    # whose vehicle extension rounds to zero controller ticks.
     detectors = [{"CalledSGs": [group.sg_no],
-                  "ExtendedSGs": [group.sg_no],
+                  "ExtendedSGs": [group.sg_no] if tenths(group.veh_ext) > 0 else [],
                   "ID": group.sg_no} for group in groups]
 
     return {
@@ -176,8 +174,7 @@ def build_controller(plan: SignalPlan) -> dict:
             "VehicleSignalGroups": vehicle_groups,
         },
         "FormatVersion": FORMAT_VERSION,
-        # The filename carries the Synchro INTID, which does not match the
-        # OpenDRIVE junction number, so say plainly which intersection this is.
+        # Preserve source IDs even when a generated controller number is used for the filename.
         "GUI": {"Notes": (f"RealTwin: OpenDRIVE junction {plan.junction_id}, "
                           f"Synchro INTID {plan.synchro_intid}"
                           + (f" -- {plan.name}" if plan.name else ""))},
@@ -201,9 +198,17 @@ def write_controller(plan: SignalPlan, path: str | Path) -> Path:
     return path
 
 
+def controller_file_ids(plans: list[SignalPlan]) -> dict[int, str]:
+    """Keep legacy numeric filenames unless IDs are unsafe or repeated across plans."""
+    ids = {plan.synchro_intid for plan in plans}
+    if len(ids) == len(plans) and all(code.isdecimal() and len(code) <= 10 for code in ids):
+        return {plan.sc_no: plan.synchro_intid for plan in plans}
+    return {plan.sc_no: str(plan.sc_no) for plan in plans}
+
+
 def write_controllers(plans: list[SignalPlan], outdir: str | Path, *,
                       stem: str = "rbc_timings") -> tuple[list[Path], list[str]]:
-    """Write a ``.prbc`` file per plan, named after the Synchro ``INTID``.
+    """Write a ``.prbc`` file per plan using numeric controller or Synchro IDs.
 
     The naming follows the prior ORNL model (``rbc_timings_16.prbc``), so the
     generated controllers drop in beside the hand-built ones.
@@ -219,10 +224,11 @@ def write_controllers(plans: list[SignalPlan], outdir: str | Path, *,
     outdir = Path(outdir)
     written: list[Path] = []
     warnings: list[str] = []
+    file_ids = controller_file_ids(plans)
     for plan in plans:
         try:
             written.append(write_controller(
-                plan, outdir / f"{stem}_{plan.synchro_intid}.prbc"))
+                plan, outdir / f"{stem}_{file_ids[plan.sc_no]}.prbc"))
         except ValueError as exc:
             warnings.append(str(exc))
     return written, warnings

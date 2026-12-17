@@ -17,6 +17,10 @@ import xml.etree.ElementTree as ET
 import pandas as pd
 import pyufunc as pf
 
+from realtwin.func_lib._f_calibration.algo_sumo.util_cali_turn_inflow import inflows_from_counts
+from ._schema import table
+from ._supply import Supply
+
 
 class Demand:
     '''The demand class to host the demand element of Concrete scenario
@@ -86,3 +90,60 @@ class Demand:
         InflowCount = Count[Count['OpenDriveFromID'].isin(InflowRoad)]
 
         self.Inflow = InflowCount.copy()
+
+    def match_traffic(self, supply: Supply, volume: pd.DataFrame, window: dict) -> pd.DataFrame:
+        """Join measured counts once, then derive approach totals, inflows and splits.
+
+        Args:
+            supply: Matched physical movements with resolved network IDs.
+            volume: Long-format GridSmart observations, in vehicles per interval.
+            window: Optional scenario bounds in seconds after midnight.
+
+        Returns:
+            Turning fractions keyed by movement and interval. A zero total has no observed split.
+        """
+        moves = supply.Movement
+        measured = moves[moves.Turn_GridSmart.ne("")].rename(
+            columns={
+                "IntersectionName_GridSmart": "IntersectionName",
+                "Turn_GridSmart": "TurnCode",
+                "Date_GridSmart": "Date",
+            }
+        )
+        keys = ["IntersectionName", "TurnCode"]
+        if measured.duplicated(keys).any():
+            raise ValueError("Ambiguous GridSmart site and turn. Check the matched movements.")
+        start = window.get("sim_start_time", volume.IntervalStart.min())
+        end = window.get("sim_end_time", volume.IntervalEnd.max())
+        selected = volume[(volume.IntervalStart >= start) & (volume.IntervalEnd <= end)]
+        if selected.empty:
+            raise ValueError(f"No traffic intervals in the configured time window {start} to {end}.")
+        counts = selected.rename(columns={"Turn": "TurnCode"}).merge(
+            measured, on=keys, validate="many_to_one", how="inner"
+        )
+        if not measured.empty and set(measured.MovementID) - set(counts.MovementID):
+            raise ValueError("A matched GridSmart movement has no corresponding traffic observations.")
+        self.Observation = table("Demand.Observation", counts)
+        approach = ["JunctionID", "FromLinkID", "IntervalStart", "IntervalEnd"]
+        totals = counts.groupby(approach, as_index=False).agg(
+            ApproachCount=("Count", "sum"), IntersectionName=("IntersectionName", "first")
+        )
+        self.ApproachVolume = table("Demand.ApproachVolume", totals)
+
+        # Reuse the calibration topology walk, without reloading traffic or matching it again.
+        entries, unmeasured, _ = inflows_from_counts(
+            supply.SumoNetwork,
+            moves.rename(columns={"NeedCalibration": "Need calibration?"}),
+            totals.rename(columns={"FromLinkID": "OpenDriveFromID", "ApproachCount": "Count"}),
+            start,
+            end,
+        )
+        entries["EntryLinkID"] = entries.OpenDriveFromID
+        entries["EntryCount"] = entries.Count
+        entries["FlowRate"] = entries.EntryCount * 3600 / (entries.IntervalEnd - entries.IntervalStart)
+        entries["NeedCalibration"] = entries.EntryLinkID.isin(unmeasured).map({True: "Y", False: "N"})
+        self.Inflow = table("Demand.Inflow", entries)
+
+        counts = counts.merge(self.ApproachVolume, on=approach, validate="many_to_one")
+        counts["TurnRatio"] = counts.Count / counts.ApproachCount.where(counts.ApproachCount > 0)
+        return table("Route.TurningRatio", counts)

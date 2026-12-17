@@ -16,6 +16,7 @@ import os
 import shutil
 from pathlib import Path
 import time
+import pandas as pd
 import pyufunc as pf
 from rich.console import Console
 from rich import print as rprint
@@ -25,7 +26,7 @@ from realtwin.func_lib._a_install_simulator.inst_sumo import install_sumo
 
 # input data loading
 from realtwin.func_lib._b_load_inputs.loader_config import load_input_configs
-from realtwin.util_lib.mapping_SUMO_OpenDrive_ID import parse_SUMO_TLS_ID
+from realtwin.util_lib.mapping_SUMO_OpenDrive_ID import parse_SUMO_TLS_ID, resolve_sumo_edge_id
 
 # scenario generation
 # from realtwin.util_lib.download_elevation_tif import download_elevation_tif_by_bbox
@@ -33,7 +34,11 @@ from realtwin.util_lib.check_abstract_scenario_inputs import check_abstract_inpu
 from realtwin.func_lib._c_abstract_scenario._abstractScenario import AbstractScenario
 from realtwin.func_lib._c_abstract_scenario.rt_matchup_table_generation import generate_matchup_table
 from realtwin.func_lib._c_abstract_scenario.rt_matchup_table_generation import format_junction_bearing
-from realtwin.func_lib._c_abstract_scenario.rt_demand_generation import generate_turn_demand, update_matchup_table
+from realtwin.func_lib._c_abstract_scenario.rt_demand_generation import (
+    generate_turn_demand,
+    process_signal_from_utdf,
+    update_matchup_table,
+)
 
 from realtwin.func_lib._d_concrete_scenario._concreteScenario import ConcreteScenario
 
@@ -192,10 +197,6 @@ class RealTwinSUMO:
         with console.status("[bold cyan]Generating inputs...", spinner="dots"):
             console.print("\n[bold green]Check / Create input files and folders for user:")
 
-            # remove output directory if it exists
-            if Path(self.input_config.get("output_dir")).exists():
-                shutil.rmtree(self.input_config.get("output_dir"))
-
             path_input = pf.path2linux(Path(self.input_config.get("input_dir")))
 
             # check if Traffic folder exists in the input directory
@@ -241,14 +242,16 @@ class RealTwinSUMO:
             self.abstract_scenario = AbstractScenario(self.input_config)
 
             # Update SUMO Network before generating OpenDrive network
-            if demo_data := self.input_config["demo_data"]:
+            if demo_data := self.input_config.get("demo_data"):
 
                 # demo mode is enabled, use the updated SUMO network from demo data
                 incl_sumo_net = pf.path2linux(Path(self.input_config["input_dir"]) / f"updated_net/{demo_data}.net.xml")
 
+            supplied_network = False
             if incl_sumo_net:
                 # check if the file exists and end with .net.xml
                 if incl_sumo_net.endswith(".net.xml") and os.path.exists(incl_sumo_net):
+                    supplied_network = True
                     self.input_config["incl_sumo_net"] = incl_sumo_net
 
                     # Copy user updated net file to the OpenDrive folder
@@ -270,7 +273,7 @@ class RealTwinSUMO:
                        end="")
 
             # Generate the SUMO network from the configured vertices when needed.
-            if not os.path.exists(path_sumo_net):
+            if not supplied_network:
                 self.abstract_scenario.create_SUMO_network()
 
             if not os.path.exists(path_sumo_net):
@@ -285,6 +288,10 @@ class RealTwinSUMO:
             path_matchup = pf.path2linux(Path(self.input_config.get("input_dir")) / "MatchupTable.xlsx")
             df_matchup_table = format_junction_bearing(path_sumo_net)
             generate_matchup_table(df_matchup_table, path_matchup)
+            self._network_movements = {
+                (str(row.JunctionID_OpenDrive), str(row.FromRoadID_OpenDrive), str(row.ToRoadID_OpenDrive))
+                for row in df_matchup_table.itertuples()
+            }
 
             console.print(f"  [dim cyan]:NOTE: Matchup table is generated and saved to {path_matchup}.[/dim cyan]\n"
                           "  :NOTICE: [bold red]Please update the Matchup table from input folder"
@@ -312,7 +319,7 @@ class RealTwinSUMO:
                 f"Please also fill in the Matchup Table at {path_matchup}.\n")
 
     def generate_abstract_scenario(self):
-        """Generate the abstract scenario: create OpenDrive files.
+        """Read and match source data, including any interactive workbook corrections.
 
         SUMO.is_control_data=False skips control inputs and signal ID updates.
         """
@@ -330,49 +337,85 @@ class RealTwinSUMO:
         # update traffic and signal
         path_matchup_updated = Path(self.input_config.get("input_dir")) / "MatchupTable_updated.xlsx"
         path_matchup = pf.path2linux(Path(self.input_config.get("input_dir")) / "MatchupTable.xlsx")
-        if path_matchup_updated.exists():
-            # update the matchup table with the updated one
-            shutil.copy(path_matchup_updated, path_matchup)
-        else:
-            path_matchup = pf.path2linux(Path(self.input_config.get("input_dir")) / "MatchupTable.xlsx")
-        print(f"  :INFO: Using Matchup Table: {path_matchup}")
+        source = path_matchup_updated if path_matchup_updated.is_file() else Path(path_matchup)
+        print(f"  :INFO: Using Matchup Table: {source}")
+        reviewed = pd.read_excel(source, skiprows=1, dtype=str)
+        # Reject a workbook from another network before opening survey files
+        # or replacing the freshly generated template. Older IDs can omit '-'.
+        expected = getattr(self, "_network_movements", None)
+        if expected is not None:
+            required = {"JunctionID_OpenDrive", "FromRoadID_OpenDrive", "ToRoadID_OpenDrive"}
+            if reviewed.empty or not required.issubset(reviewed):
+                raise ValueError(f"Missing movement rows or network columns in {source.name}. "
+                                 "Refill the generated MatchupTable.xlsx.")
+            edges = {road for _, origin, destination in expected for road in (origin, destination)}
+            junctions = reviewed["JunctionID_OpenDrive"].ffill()
+            for row, junction in zip(reviewed.itertuples(), junctions):
+                try:
+                    origin = resolve_sumo_edge_id(row.FromRoadID_OpenDrive, edges)
+                    destination = resolve_sumo_edge_id(row.ToRoadID_OpenDrive, edges)
+                except ValueError as exc:
+                    raise ValueError(f"{source.name} row {row.Index + 3}: {exc} "
+                                     "Refill the generated MatchupTable.xlsx for this network.") from exc
+                if (junction, origin, destination) not in expected:
+                    raise ValueError(f"{source.name} row {row.Index + 3}: {junction} {origin} to {destination} "
+                                     "is not a network movement. Refill the generated MatchupTable.xlsx.")
         control_dir = pf.path2linux(Path(self.input_config.get("input_dir")) / "Control")
         traffic_dir = pf.path2linux(Path(self.input_config.get("input_dir")) / "Traffic")
 
-        # Auto-fill matchup table, save to matchup table : MatchupTable_UserInput
-        _ = update_matchup_table(path_matchup_table=path_matchup,
-                                 control_dir=control_dir,
-                                 traffic_dir=traffic_dir,
-                                 is_control_data=is_control_data)
-
+        traffic_cache = {}
+        signal_cache = {}
+        matches = update_matchup_table(
+            path_matchup_table=path_matchup,
+            reviewed_table=reviewed,
+            control_dir=control_dir,
+            traffic_dir=traffic_dir,
+            is_control_data=is_control_data,
+            traffic_cache=traffic_cache,
+            signal_cache=signal_cache,
+        )
         if self._input_confirm:
-            # Tell user to manually check correctness of the Matchup Table
             console.input(":warning: [bold magenta]In the Matchup Table, please check if the turn movement in the "
                           "demand and control data match with bearings in the network data. Enter any key to continue...")
+            # The reviewed workbook is authoritative when interactive editing is enabled.
+            matches = pd.read_excel(path_matchup, skiprows=1, dtype=str)
 
-        df_volume, df_vol_lookup = generate_turn_demand(path_matchup_table=path_matchup,
-                                                        control_dir=control_dir,
-                                                        traffic_dir=traffic_dir,)
-
+        # Excel merges A by junction and K across the sheet. Site-specific values
+        # must never carry over to an adjacent, unmeasured junction.
+        for column in ("JunctionID_OpenDrive", "File_Synchro"):
+            matches[column] = matches[column].ffill()
+        site_columns = ["File_GridSmart", "Date_GridSmart", "IntersectionName_GridSmart",
+                        "IntersectionID_Synchro", "Need calibration?"]
+        matches[site_columns] = matches.groupby("JunctionID_OpenDrive")[site_columns].ffill()
+        self.abstract_scenario.MatchupTable = matches
+        df_volume, df_vol_lookup = generate_turn_demand(
+            path_matchup_table=matches, control_dir=control_dir, traffic_dir=traffic_dir,
+            traffic_cache=traffic_cache,
+        )
         self.abstract_scenario.Traffic.VolumeLookupTable = df_vol_lookup
-
-        self.abstract_scenario.update_AbstractScenario_from_input(df_volume=df_volume)
-
-        # Reassign signal IDs only when external control data will be imported.
         if is_control_data:
+            for name in matches.loc[matches["IntersectionID_Synchro"].notna(), "File_Synchro"].dropna().unique():
+                if name not in signal_cache:
+                    signal_cache[name] = process_signal_from_utdf(Path(control_dir) / name)
             net_name = self.input_config["Network"]["NetworkName"]
-            path_sumo_net = pf.path2linux(Path(self.input_config.get("output_dir")) / f"OpenDrive/{net_name}.net.xml")
-            parse_SUMO_TLS_ID(path_matchup_table=path_matchup,
-                              path_net_file=path_sumo_net)
+            path_sumo_net = Path(self.input_config["output_dir"]) / f"OpenDrive/{net_name}.net.xml"
+            if not parse_SUMO_TLS_ID(path_matchup_table=matches, path_net_file=str(path_sumo_net)):
+                raise ValueError("Unable to assign SUMO controllers to the matched junctions.")
+
+        self.abstract_scenario.update_AbstractScenario_from_input(
+            df_volume=df_volume, signal_dict=next(iter(signal_cache.values()), {})
+        )
+        self.abstract_scenario.Control.SignalFiles = signal_cache
 
         console.print("\n[bold green]Abstract Scenario successfully generated.")
 
-    def generate_concrete_scenario(self):
-        """Generate the concrete scenario: generate unified scenario from abstract scenario
-        """
+    def generate_concrete_scenario(self, *, save: bool = True) -> None:
+        """Build the matched scenario and keep it on self.concrete_scenario.
 
-        # 1. Generate the concrete scenario based on abstract scenario
-        # 2. Save the concrete scenario to the output directory
+        Args:
+            save: Write a portable ConcreteScenario folder as well. Set this to
+                False to continue in memory or choose a save location later.
+        """
 
         if not hasattr(self, 'abstract_scenario'):
             console.print("  [magenta]:Warning: Abstract Scenario is not generated yet. "
@@ -381,7 +424,22 @@ class RealTwinSUMO:
 
         self.concrete_scenario = ConcreteScenario()
         self.concrete_scenario.get_unified_scenario(self.abstract_scenario)
+        if save and self.concrete_scenario.is_unified:
+            self.save_concrete_scenario()
         console.print("\n[bold green]Concrete Scenario successfully generated.")
+
+    def save_concrete_scenario(self, directory: str | Path | None = None) -> Path:
+        """Save the matched scenario under output/ConcreteScenario or a chosen directory."""
+        if not hasattr(self, "concrete_scenario"):
+            raise ValueError("Run generate_concrete_scenario() before saving a scenario.")
+        return self.concrete_scenario.save(directory)
+
+    def load_concrete_scenario(self, directory: str | Path) -> ConcreteScenario:
+        """Use a saved scenario with prepare_simulation() in this project's output directory."""
+        self.concrete_scenario = ConcreteScenario.load(directory, output_dir=self.input_config["output_dir"])
+        if not hasattr(self, "sel_sim"):
+            self.sel_sim = ["sumo"]
+        return self.concrete_scenario
 
     def prepare_simulation(self,
                            start_time: float = 3600 * 8,
@@ -480,7 +538,7 @@ class RealTwinSUMO:
         if sel_behavior_routes:
             # use user defined behavior route, if not provided, automatically select two routes from the network
             sumo_config["behavior"]["sel_behavior_routes"] = sel_behavior_routes
-        if self.input_config["demo_data"] and sel_behavior_routes_demo.get(
+        if self.input_config.get("demo_data") and sel_behavior_routes_demo.get(
             self.input_config["demo_data"]
         ):
             # use predefined behavior routes for demo data

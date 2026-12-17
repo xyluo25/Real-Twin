@@ -63,7 +63,7 @@ LINK_ATTRIBUTES = ["No", "Name", "IsConn", "NumLanes", "Length2D"]
 
 #: Vissim link name produced by the OpenDRIVE importer:
 #: ``<roadId>[: <roadName>]-<laneSection>-<side>``.
-LINK_NAME_RE = re.compile(r"^(?P<road>\d+)(?::\s*(?P<orig>.*?))?-(?P<sect>\d+)-(?P<side>\w+)$")
+LINK_NAME_RE = re.compile(r"^(?P<road>\d+)(?::\s*(?P<orig>.*?))?-(?P<sect>\d+)-(?P<side>\w+)(?: Start| End)?$")
 
 #: SUMO internal edge name: ``:<junctionId>_<index>``.
 INTERNAL_EDGE_RE = re.compile(r"^:(?P<junction>[^_]+)_(?P<index>\d+)$")
@@ -175,6 +175,8 @@ class VissimLink:
 # ---------------------------------------------------------------------- #
 def parse_link_name(name: str) -> tuple[str | None, str]:
     """Split a Vissim OpenDRIVE-import link name.
+
+    Tight curves can be imported as two links with Start and End suffixes.
 
     Args:
         name: Raw link name, e.g. ``"473: :12_0-0-Right"`` or ``"390-0-Right"``.

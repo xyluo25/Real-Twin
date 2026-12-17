@@ -16,11 +16,9 @@ what the controller is wired to.  Both read the same UTDF export, but this one
 also needs the network, because a head and a detector are physical objects on
 links.
 
-Everything here is decided **per lane**, because a lane can show only one
-signal.  Vissim's one per-head discriminator on a shared lane is the vehicle
-class (manual p. 652); there is none by turning movement, so two turns out of
-one lane cannot be given different indications -- nor can they be in reality.
-Every yield is therefore a conflict area, never a head.
+An approach head shows one indication for a lane. Saved scenarios with
+different indications on one lane use heads just after the split on each
+connector. Conflict areas govern yielding.
 
 Signal heads go on the **link**, at the stop line, one per lane.  The manual
 prefers it -- "Combined right turning and straight lanes ... it would be better
@@ -44,6 +42,8 @@ storage in feet.
 """
 
 from __future__ import annotations
+
+from collections import Counter
 
 from .ir import Detector, LaneControl, SignalHead, SignalPlan
 from .network import MAX_INTERNAL_HOPS
@@ -376,9 +376,9 @@ def _resolve_lanes(per_lane: dict, warnings: list[str],
                    ) -> tuple[list[LaneControl], list[str]]:
     """Reduce the movements on each lane to the one indication it can show.
 
-    A lane shows one signal.  Vissim's only per-head discriminator on a shared
-    lane is the vehicle class, so two turns out of one lane cannot be given
-    different indications -- nor can they be in reality.
+    A single approach head cannot distinguish different turns in one lane.
+    Saved scenarios group the movements by indication first, so a shared
+    lane can have separate heads on the outgoing connectors.
 
     Args:
         per_lane: ``{(link, lane): [movement entries]}``.
@@ -497,10 +497,36 @@ def build_signal_heads(matchup, links: dict, synchro: dict,
         ``(signal_heads, warnings)``.
     """
     controls, warnings = build_lane_control(matchup, links, synchro, plans)
+    heads, placement_warnings = heads_from_controls(controls, links)
+    return heads, warnings + placement_warnings
+
+
+def heads_from_controls(controls: list[LaneControl], links: dict) -> tuple[list[SignalHead], list[str]]:
+    """Place heads from resolved lanes, shared by legacy and saved scenarios."""
+    warnings = []
     heads: list[SignalHead] = []
     guessed: list[str] = []
 
+    indications = Counter((control.link_no, control.lane) for control in controls)
     for control in controls:
+        if control.sg_no is None:
+            # A turn with no green phase stops on its own connector at all times.
+            continue
+        if indications[control.link_no, control.lane] > 1:
+            # Put each indication after the split. A head on the approach would
+            # either block the protected turn or release through traffic with it.
+            for code, turn, number in zip(control.movements, control.turns, control.connectors):
+                connector = links[number]
+                if len(connector.from_lanes) != connector.num_lanes:
+                    raise ValueError(f"Ambiguous lane mapping on Vissim connector {number}.")
+                heads.append(SignalHead(
+                    sc_no=control.sc_no, sg_no=control.sg_no, junction_id=control.junction_id,
+                    from_link_no=control.link_no, link_no=number, connector_no=number,
+                    lane=connector.from_lanes.index(control.lane) + 1,
+                    pos=min(0.1, connector.length / 2), scnd_sg_no=control.scnd_sg_no,
+                    movement=code, turn=turn, permissive_only=control.permissive_only,
+                ))
+            continue
         approach = links.get(control.link_no)
         length = approach.length if approach is not None else 0.0
         heads.append(SignalHead(
@@ -718,7 +744,7 @@ def build_detectors(matchup, links: dict, synchro: dict,
 
 
 def check_coverage(links: dict, heads: list[SignalHead],
-                   detectors: list[Detector]) -> tuple[list[str], str]:
+                   detectors: list[Detector], *, stop_only: set[int] | None = None) -> tuple[list[str], str]:
     """Check that every lane of a signalised approach is actually signalised.
 
     Counting what was created cannot show what was never created, so this
@@ -736,6 +762,7 @@ def check_coverage(links: dict, heads: list[SignalHead],
         links: Output of :func:`rt_vissim.network.read_links_csv`.
         heads: Output of :func:`build_signal_heads`.
         detectors: Output of :func:`build_detectors`.
+        stop_only: Connectors with a mandatory stop instead of a green phase.
 
     Returns:
         ``(problems, summary)`` -- one line per gap, and the coverage counts.
@@ -743,8 +770,9 @@ def check_coverage(links: dict, heads: list[SignalHead],
     outgoing = _outgoing(links)
     approaches = sorted({int(h.from_link_no) for h in heads})
     headed: dict[tuple[int, int], int] = {}
+    connector_heads = Counter((h.connector_no, h.lane) for h in heads if h.connector_no)
     for head in heads:
-        if head.lane is None:
+        if head.connector_no or head.lane is None:
             continue
         key = (int(head.from_link_no), int(head.lane))
         headed[key] = headed.get(key, 0) + 1
@@ -760,6 +788,15 @@ def check_coverage(links: dict, heads: list[SignalHead],
         for lane in serving:
             total += 1
             count = headed.get((approach, lane), 0)
+            paths = [connector_heads[conn.no, conn.from_lanes.index(lane) + 1]
+                     + int(conn.no in (stop_only or ()))
+                     for conn in outgoing[approach] if lane in (conn.from_lanes or [])]
+            if any(paths):
+                if count or not all(n == 1 for n in paths):
+                    problems.append(f"link {approach} lane {lane}: expected one head per outgoing connector.")
+                    continue
+                headed[approach, lane] = 1
+                count = 1
             if count == 1:
                 covered += 1
             elif count == 0:
@@ -795,9 +832,10 @@ def check_coverage(links: dict, heads: list[SignalHead],
                 "it and drive through the red.")
 
     uncalled = sorted(key for key in headed if key not in detected)
-    summary = (f"{covered}/{total} signalised lanes carry exactly one signal "
-               f"head, {placed - passed}/{placed} of them upstream of the stop "
-               f"line, {len(uncalled)} with no detector")
+    device = "head or mandatory stop" if stop_only else "head"
+    summary = (f"{covered}/{total} signalised lanes have one {device} per path, "
+               f"{placed - passed}/{placed} approach heads upstream of the stop line, "
+               f"{len(uncalled)} lanes without a detector")
     return problems, summary
 
 

@@ -20,11 +20,13 @@ from rich.console import Console
 from rich import json
 # environment setup
 from realtwin.util_lib.create_venv import venv_create, venv_delete
-from realtwin.util_lib.find_executable_path import find_executable_on_win
 from realtwin.func_lib._a_install_simulator.inst_aimsun import install_aimsun
 
 # input data loading
 from realtwin.func_lib._b_load_inputs.loader_config import load_input_configs
+from realtwin.func_lib._d_concrete_scenario import ConcreteScenario
+from realtwin.func_lib._e_simulation._generate_simulation import SimPrep
+from realtwin.func_lib._e_simulation._scenario_readme import write_scenario_readme
 
 from realtwin.func_lib._f_calibration._calibration_workflow import (
     apply_calibration_overrides,
@@ -166,7 +168,6 @@ class RealTwinAimsun:
         # check Aimsun version installation
         try:
             print("  :Check Aimsun version installation:")
-            # path_to_aimsun = pf.path2linux(find_executable_on_win("aconsole.exe", sel_dir=sel_dir, verbose=False)[0])
             path_to_aimsun = self.input_config["AIMSUN"]["aimsun_exe_path"]
             # print(f"  :[bold green]Aimsun executable path: {path_to_aimsun}", end="")
             model_path = self.input_config["AIMSUN"]["model_fname"]
@@ -225,6 +226,7 @@ class RealTwinAimsun:
         Args:
             kwargs: Additional keyword arguments.
         """
+        self.concrete_scenario = None
         is_control_data = self._control_data_enabled()
         with console.status("[bold cyan]Generating inputs...", spinner="dots"):
 
@@ -321,6 +323,7 @@ class RealTwinAimsun:
 
     def generate_abstract_scenario(self, **kwargs) -> str:
 
+        self.concrete_scenario = None
         is_control_data = self._control_data_enabled()
         # Grab Data From Traffic and Control Folder into Matchup Table
         data_sources = "Traffic and Control" if is_control_data else "Traffic"
@@ -351,7 +354,14 @@ class RealTwinAimsun:
 
         console.print("\n[bold green]Abstract Scenario successfully generated.")
 
+    def load_concrete_scenario(self, directory: str | Path) -> ConcreteScenario:
+        """Use a saved scenario instead of the workbook-based project stages."""
+        self.concrete_scenario = ConcreteScenario.load(directory, output_dir=self.input_config["output_dir"])
+        return self.concrete_scenario
+
     def generate_concrete_scenario(self, **kwargs) -> str:
+        if getattr(self, "concrete_scenario", None) is not None:
+            return
         is_control_data = self._control_data_enabled()
         # Import Demand
         console.print("[bold green]  :Importing Demand Data into Aimsun")
@@ -435,7 +445,13 @@ class RealTwinAimsun:
 
         console.print("\n[bold green]Concrete Scenario successfully generated.")
 
-    def prepare_simulation(self, **kwargs) -> str:
+    def prepare_simulation(self, **kwargs) -> Path | None:
+        """Prepare the project, or export a loaded scenario to an Aimsun job or model."""
+
+        if getattr(self, "concrete_scenario", None) is not None:
+            settings = self.input_config["AIMSUN"]
+            kwargs.setdefault("aconsole", settings.get("exe_path") or settings.get("aimsun_exe_path"))
+            return SimPrep().create_aimsun_sim(self.concrete_scenario, **kwargs)
 
         # Generate Scenario
         console.print("[bold green]  :Generating Scenario in Aimsun")
@@ -475,6 +491,9 @@ class RealTwinAimsun:
             # if it's not log line, print it
             if not re.match(r"^\[[^\]]+\]\s*", line):
                 print(f"{line}")
+        model = Path(self.input_config["AIMSUN"]["model_fname"])
+        if process.returncode == 0 and model.is_file():
+            write_scenario_readme("Aimsun", model)
 
     def calibrate(
         self,

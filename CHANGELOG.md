@@ -30,7 +30,274 @@ ORNL’s Real-Twin project is a streamlined scenario generation tool that automa
   and `git diff --check` passed. This tutorial check did not launch licensed
   Aimsun or Vissim simulations, the separate SUMO-GUI experiment or calibration.
 
+#### Reduce missed turns and vehicle removals during simulator export
+
+* In `rt_vissim/unified.py`, allow lane selection space at active multilane
+  entries and check that the path saved by Vissim serves the next turn.
+  Prefer an existing parallel path only when it retains every upstream
+  approach lane and access to signal detectors. Where an earlier connector
+  constrains arrivals, require all receiving lanes to serve the next turn.
+  Record the changed connector sequences in
+  `meta.lane_aligned_routes`. At unmeasured decisions past the last lane
+  change point, share demand among exits reachable from the current lane.
+  Record the rules in `meta.lane_choice_formulas`. Counts, including
+  observed zeros, and calibrated turn shares take priority.
+* In `rt_aimsun/import_scenario.py`, calculate the critical lane change
+  distance from active turn lanes and section speeds by road type. Keep
+  longer existing distances, individual overrides and waiting thresholds.
+  See `lane_change_distances` in the exported `network_mapping.json`.
+* Updated `README.md` and the simulator and concrete scenario guides in
+  `_scenario_readme.py` and `_readme.py`. Added coverage for lane access,
+  parallel paths, detector calls, measured zeros, entry length and critical
+  distances in `tests/test_func_sim/test_unified_scenario.py`. The existing
+  public APIs and concrete scenario tables are unchanged.
+* Ran six saved scenarios in SUMO, Aimsun and Vissim for one hour each
+  (08:00–09:00, seed 812, 0.1 s steps). No matching workbook or raw
+  traffic and control inputs were required. Verified 1,148 entry counts,
+  10,916 stored movement shares, 89 controller offsets and 4,517 lane
+  pairs. Vissim used the new paths on 143 static routes. At
+  9 unmeasured decisions the actual split depends on arriving lanes.
+* Vissim removals fell from 680 to 288. Missed connectors fell from
+  141 to 35 and lane change timeouts from 539 to 253. Aimsun missed
+  turns fell from 286 to 58. Exits rose from 38,777 to 40,239 in
+  Vissim and from 42,818 to 42,875 in Aimsun. SUMO reproduced 41,610 exits,
+  45 teleports and zero collisions.
+* See each dataset's `output/Comparison/` for the before and after results,
+  archived models, route diagnostics and counts at the original road
+  boundaries. Entry extensions affect distances and queue storage.
+  Vissim recorded 55 fewer exits at Irvine despite three fewer removals.
+  Check remaining queues and unused turns against field observations.
+  One seed cannot establish field accuracy.
+* Passed 474 simulator tests, including the example1 SUMO replay run
+  separately, Ruff lint and format checks on the changed Python files,
+  and `git diff --check`. Verified the six saved scenarios and model files
+  against the exported lane paths, demand and controller settings.
+
+#### Explain concrete scenarios and check one-hour runs across simulators
+
+* `ConcreteScenario.save()` now creates `ConcreteScenario/README.md` on
+  automatic and explicit saves. The guide uses the current file list, columns,
+  units and row counts, explains matching and missing data, and walks through
+  a real movement when counts are positive. Notes outside the generated
+  section survive another save. The schema and loading API are unchanged.
+  See `_concreteScenario.py`, `_readme.py`, `_scenario_readme.py` and `README.md`.
+* In `_sumo.py` and `util_cali_turn_inflow.py`, allow road-level inflows to
+  use a lane that serves the route. In `_sumo_scenario.py`, rebuild missing
+  internal junction paths for stop-and-yield turns on red. Verify external
+  lane pairs and signal indices before using the rebuilt paths.
+* In `rt_aimsun/unified.py` and `rt_aimsun/import_scenario.py`, retain lane
+  ranges at unsurveyed continuations using the saved network. Older import
+  jobs still work. These connections add no demand or signal assignments.
+* Added example1 and isolated merge regression checks in
+  `tests/test_func_sim/test_unified_scenario.py`. Passed 258 simulator
+  tests, Ruff lint and targeted format checks, and `git diff --check`.
+  Replayed all six saved scenarios with reads of the matching workbook,
+  Traffic and Control blocked. Verified the guides and links in place.
+* Ran all six corridors at 08:00–09:00 with seed 812 and 0.1 s steps.
+  The 1,148 entry volumes, 10,916 turn shares and 89 controller offsets
+  agreed across exports. SUMO simulated collisions fell from 17 to zero
+  and teleports from 83 to 45. Aimsun missed turns fell from 304 to 286
+  overall, with increases in Atlanta and Nashville. Vissim removed 680
+  vehicles. See each dataset's `output/Comparison/` for results, diagnostic
+  files and limitations. These single-seed runs still need field calibration.
+
+#### Regenerate and verify the six corridor matchup tables
+
+* Rebuilt the six `datasets/rt_*/MatchupTable_updated.xlsx` workbooks from
+  RealTwin templates for each `updated.net.xml`. All six had copied Chicago
+  rows. Kept signed IDs and reviewed GridSmart and Synchro assignments.
+  Left 45 unmatched and five ambiguous survey turns unassigned. Another
+  124 Nashville workbooks had no verified junction in the corridor.
+* In `rt_sumo.py` and `rt_demand_generation.py`, check reviewed movements
+  before replacing the template or opening surveys. Handle an omitted demo
+  setting and keep partial turn assignments. The optional `reviewed_table`
+  argument allows the matching step to reuse the single workbook read.
+* In `util_cali_turn_inflow.py`, use the first observed approach on each
+  branch per interval. Exclude measured boundary links from calibration
+  placeholders. In `_trafficControl.py`, use a verified NEMA indication
+  for a U-turn without a UTDF phase.
+* Updated `_native.py`, `_sumo_scenario.py`, `rt_aimsun/unified.py` and
+  `rt_vissim/unified.py` to convert coordinated red-start offsets for
+  export. The 12 Nashville offsets agree with the original network.
+  Aimsun warns about noncontiguous destination lanes. Vissim restores
+  missing U-turn connectors and writes mandatory stops for stop-only right
+  turns using `rt_vissim/{heads,ir,writer}.py`.
+* In `rt_vissim/routes.py`, keep route ends inside very short links. Three
+  Irvine routes ended before their incoming connectors. Check the saved
+  paths before adding signals and cover short links in `test_rt_vissim.py`.
+* Updated the README, `_scenario_readme.py` and `test_unified_scenario.py`.
+  Checked all 131,232 daily observations, 2,729 network movements and
+  89 controllers. All 2,690 Vissim routes have paths in the saved models.
+  On the feature branch, 255 tests, Ruff checks and
+  `git diff --check` passed. Tested saved scenarios at 08:00–09:00 with
+  seed 812 and 0.1 s steps. Verified native Aimsun and Vissim inputs and
+  ran SUMO for one hour. All 299 observed Nashville coordinated red starts
+  after the initial five minutes matched the survey offsets. SUMO reported
+  eight collisions in Nashville and nine in Phoenix. Phoenix junction 4
+  has conflicting source indications. These scenarios need calibration.
+
+#### Check Chicago Roosevelt and document simulator outputs
+
+* Updated `rt_demand_generation.py`, `_concreteScenario.py` and
+  `_trafficControl.py` for calibration-only junction IDs, unambiguous
+  workbook references, missing UTDF timings and detector calls. Explicit
+  values still take precedence. Kept the saved schema and public APIs.
+* Applied the shared survey window and count-to-rate check in
+  `_generate_simulation.py` and `_native.py`. In `rt_aimsun/import_scenario.py`
+  check the available lanes separately for each arriving turn.
+* Updated `rt_vissim/{network,unified,heads,rbc,writer}.py` to handle split
+  imports, text or repeated controller IDs, shared-lane indications and
+  entry widths and elevations. Flag decisions within one step of an exit.
+* Added `_scenario_readme.py` and connected it to the SUMO, Aimsun and
+  Vissim exporters and project workflows. The generated `README.md` lists
+  the model, dependencies, mappings and demand assumptions. Repeated
+  exports keep notes outside the generated block. Updated the project README.
+* Extended `test_unified_scenario.py` and `test_aimsun_control_data.py`.
+  Ran 243 simulator and Vissim tests, Ruff and native runs on example1 and
+  Chicago Roosevelt from saved scenarios at 08:00–09:00 with seed 812 and
+  0.1 s steps. Chicago matched all 108 entry rates, 648 effective shares,
+  52 phase timings and 154 permissions. Of 27 entries, 18 lack counts.
+  Across intermediate and revised models, Aimsun missed turns fell from
+  55 to 46 and Vissim latent demand fell from 1,229 to one. Vissim still
+  reported 76 missed connections at a short merge and four lane-change
+  removals. These single runs do not establish field calibration.
+
+#### Run each tutorial from the original inputs or a saved scenario
+
+* Updated the SUMO, Aimsun and Vissim scripts and both notebooks in
+  `tutorials/`. Each includes its own project setup, matching and run steps.
+  Use the reviewed `datasets/example1` inputs from `realtwin_config.yaml`
+  in memory by default. Set `SAVE_SCENARIO` to keep a copy or
+  `LOAD_SCENARIO` to skip matching. No command-line arguments are needed.
+* Added `generate_concrete_scenario(save=False)` to `rt_sumo/rt_sumo.py`.
+  Existing calls still save automatically. Included `replication_id` in
+  the native mapping from `rt_aimsun/import_scenario.py` so the Aimsun
+  tutorial can run the replication it just created.
+* Updated `tutorial_autonomous_vehicle.py`, `tutorial_realtwin.md`, README
+  and `docs/source/pages/`. Kept generated files under `tutorials/output/`
+  and excluded it in `.gitignore`. Verified the network and ten reviewed
+  input files against the originals.
+* Added in-memory, save, replay, missing-directory and AV checks in
+  `tests/test_func_sim/test_tutorials.py`. Both notebooks ran from source
+  and from a saved folder. All 587 tests in the simulator, Vissim, AV,
+  project and configuration suites passed. Ruff, Python 3.10 syntax, local
+  tutorial links and the Sphinx HTML build with warnings as errors passed.
+* Ran SUMO, Aimsun and Vissim for 08:00–09:00 with seed 812 and 0.1 s
+  steps. Each export requested 4,061 vehicles. SUMO inserted 4,061.
+  Aimsun recorded 4,035 entries and two missed turns. Vissim reported
+  four lane-change removals and a short approach to a connector.
+  Checked SUMO behavior calibration with one BO evaluation and illustrative
+  targets. The separate AV check used 60 seconds of headless SUMO.
+
+#### Align saved demand and improve simulator routing
+
+* Shared the unmeasured approach rule between Aimsun and SUMO in
+  `_e_simulation/_native.py`, `_sumo.py` and `rt_aimsun/unified.py`.
+  SUMO now writes all 416 interval splits, including 96 assumptions.
+  The saved 320 measured ratios are unchanged. In `_sumo_scenario.py`,
+  normalized zero detector lengths and enabled minimum recall for
+  permissive-only detector calls that cannot reliably request green.
+* Updated `rt_aimsun/import_scenario.py` to retain zero passage times and
+  allow three seconds per unavoidable lane change on short sections.
+  The native mapping records both original and capped turn speeds.
+* Updated `rt_vissim/unified.py` and `writer.py` to divide weights among
+  parallel paths, start lane selection earlier and add upstream entry
+  links where the existing boundary is too short. Documented the
+  assumptions and model-specific mappings in `README.md`.
+* Extended `tests/test_func_sim/test_unified_scenario.py`. All 21
+  example1 regression tests passed. Checked the three native models
+  against all 17 unchanged inputs for 08:00–09:00, seed 812 and 0.1 s.
+  All 64 rates, 416 effective splits, 32 phase timings and extensions,
+  and 100 movement assignments matched.
+* Compared with the earlier licensed run below. Vissim unserved entries
+  fell from 38 to zero, missed connections from 22 to zero and lane-change
+  removals from 62 to four. Aimsun missed turns fell from 44 to one,
+  with 45 fewer trips complete at 09:00. SUMO reported no teleports or
+  collisions. Single-run results do not establish field calibration.
+
+#### Verify licensed Aimsun imports and compare the three simulators
+
+* Updated `rt_aimsun/unified.py` and `rt_aimsun/import_scenario.py` for
+  Next 23 section IDs, saved turning lane ranges, omitted U-turns, the Car
+  assignment on each traffic state and coordinated signal force-offs.
+  Documented the template and arrival assumptions in `README.md`.
+* Fixed `func_lib/_e_simulation/_sumo_scenario.py` so empty movement groups
+  accept blank signal assignments with pandas nullable integer indices.
+  Extended `tests/test_func_sim/test_unified_scenario.py`. All 20 example1
+  tests passed. Ruff lint and formatting at 110 columns passed.
+* Ran SUMO 1.21.0, Aimsun Next 23.0.0 and Vissim 2026 SP 10 from one saved
+  `datasets/example1` scenario for 08:00–09:00 with seed 812 and a 0.1 s
+  step. Blocked raw input reads and checked all 17 input hashes. Verified
+  59 links, 104 movements, 64 entry rates, 320 measured splits, six plans,
+  32 phase timings and 100 movement assignments in the generated models.
+* The 4,061 requested entries produced different results. SUMO inserted
+  4,061 with one teleport. Aimsun admitted 4,035 with exponential arrivals
+  and reported 44 missed turns in the final run. Vissim had 38 unserved
+  entries, 62 lane-change removals and 22 missed route connections.
+  Detector placement, routing and driver behavior still need calibration.
+
 ### 2026-12-16
+
+#### Prepare Aimsun and Vissim from a saved concrete scenario
+
+* Added shared OpenDRIVE ID mapping and interval checks in
+  `func_lib/_e_simulation/_native.py`. Updated `_generate_simulation.py`,
+  `rt_aimsun/rt_aimsun.py` and `rt_vissim/rt_vissim.py` to replay the
+  same matched version 1 directory. The existing project stages remain
+  available. Documented the APIs and simulator requirements in `README.md`.
+* Added `rt_aimsun/unified.py` and `import_scenario.py` for a portable
+  Aimsun job and licensed Console import. Added `rt_vissim/unified.py`,
+  reused lane placement in `heads.py` and updated `rbc.py` so detectors call
+  groups with zero extension without requesting an invalid extension.
+* Switched `tests/test_func_sim/test_unified_scenario.py` to
+  `datasets/example1`. All 19 tests passed, including saved-folder replay,
+  API compatibility, edited turning fractions, disabled signals, invalid
+  inputs and the Aimsun model builder with substitute vendor bindings.
+  Ruff checks, focused formatting checks, Python 3.10 syntax and
+  `git diff --check` passed.
+* Replayed the relocated 08:00–09:00 scenario with raw inputs blocked.
+  The two native adapters used the same OpenDRIVE copy, 59 links, 104
+  movements, 4,061 requested entries and six signal plans. Checked all 64
+  rates, 320 saved turning ratios and 32 phase timings. All 17 source files
+  retained their checksums after exporting from one object. SUMO inserted
+  4,061 vehicles and reported one teleport and no collisions.
+* Vissim 2026 generated a native model with 16 inputs, 30 routing decisions,
+  100 routes, six controllers, 69 heads and 68 detectors. The one-hour
+  run with seed 812 reported 22 vehicles unable to reach their next connector,
+  62 removed after waiting to change lanes, and 38 left at one input.
+  Two routing decisions were close to a connector. No calibration was applied.
+* Aimsun Next 23 Console exited with code 50 because it could not find
+  the HASP license. The import package was generated and checked offline.
+  Native `.ang` creation and simulation remain unverified.
+
+#### Build one matched concrete scenario and export SUMO from disk
+
+* In `realtwin/rt_sumo/rt_sumo.py`, `rt_demand_generation.py` and
+  `mapping_SUMO_OpenDrive_ID.py`, reuse the reviewed movement table, GridSmart
+  sheets and Synchro records within each matching run. Preserve manual turn
+  assignments and keep merged site values within the correct junction.
+* In `func_lib/_d_concrete_scenario/`, add the version 1 schema in
+  `_schema.py` and populate it in `_supply.py`, `_demand.py`,
+  `_trafficControl.py` and `_concreteScenario.py`. The saved directory holds
+  13 CSV tables, network assets, checksums, a manifest and a validation report.
+  Reuse the boundary tracing in `util_cali_turn_inflow.py` for entry counts.
+* In `func_lib/_e_simulation/`, update `_sumo.py`, `_sumo_scenario.py` and
+  `_generate_simulation.py` to use the saved network, flows, splits and signal
+  permissions directly. Record lane and controller indices in
+  `SUMO/network_mapping.csv`. Keep the existing SUMO preparation calls and
+  legacy input path. Export `ConcreteScenario` in `realtwin/__init__.py`
+  and document both reload APIs in `README.md`.
+* Add 11 tests in `tests/test_func_sim/test_unified_scenario.py`. All 591
+  tests passed in the Miniforge `rt` environment. Ruff checks, formatting
+  checks on the new and rewritten modules, Python 3.10 syntax and
+  `git diff --check` passed.
+* Verified a relocated `datasets/example2` scenario in a fresh Python process
+  after removing the temporary project. The export attempted no reads from
+  the source spreadsheets, YAML, dataset, Traffic, Control or OpenDrive
+  directories. The five parsed SUMO XML files matched the previous workflow
+  with seed 812. SUMO 1.21.0 inserted 1,202 vehicles from 08:00 to 09:00.
+  Both runs reported five collisions and five teleports. Calibration still
+  requires project inputs. Aimsun and Vissim retain their existing workflows.
 
 #### Trace scenario generation, movement matching and calibration
 
