@@ -1,0 +1,5 @@
+MovementID,FromLinkID,ToLinkID,Turn,ApproachHasData,LengthMetres,SpeedLimitMetresPerSecond,FreeFlowSeconds,ApproachLanes,AimsunOriginLaneMin,AimsunOriginLaneMax,TurnCountBefore,TurnCountAfter,MissedBefore,MissedAfter,Change
+267/-5239.22/-5676,-5239.22,-5676,left,False,18.21,15.65,1.16,4,0,0,319,308,2,0,-2
+267/-5239.22/-5675,-5239.22,-5675,right,False,18.21,15.65,1.16,4,3,3,327,342,1,0,-1
+83/-5567/-5054,-5567,-5054,left,False,76.06,15.65,4.86,3,0,0,140,211,1,0,-1
+clusterJ11_J12/-5077/-5080.22,-5077,-5080.22,thru,False,46.94,17.98,2.61,4,3,3,262,269,1,0,-1

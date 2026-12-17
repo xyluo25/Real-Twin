@@ -1,0 +1,7 @@
+dataset,simulator,seconds,seed,requested,entered,exited,inside,waiting_to_enter,vehicle_km,vehicle_hours,network_kmh,teleports,collisions,braking,not_attempted,run,run_start,run_end,step_seconds,missed_turns,lost_in,lost_out,removed,missed_connector,lane_change_timeout,crossed_entry_counter,crossed_comparable_boundary,comparable_entries,crossed_original_boundary
+rt_university_california_irvine,SUMO,3600,812,11512,10725,10044,681,787,19932.994,628.3428,31.72,33,0,33,0,before,08:00,09:00,0.1,,,,,,,,,,
+rt_university_california_irvine,SUMO,3600,812,11512,10725,10044,681,787,19932.994,628.3428,31.72,33,0,33,0,after,08:00,09:00,0.1,,,,,,,,,,
+rt_university_california_irvine,Aimsun,3600,812,11512,11450,10924,526,5,21410.624,472.2229,45.34,,,,,before,08:00,09:00,0.1,194,0,0,,,,,,,
+rt_university_california_irvine,Aimsun,3600,812,11512,11450,10920,530,5,20792.977,454.7741,45.72,,,,,after,08:00,09:00,0.1,32,0,0,,,,,,,
+rt_university_california_irvine,Vissim,3600,812,11512,10613,9638,873,899,19083.433,808.3912,23.61,,,,,before,08:00,09:00,0.1,,,,102,0,102,10613,10613,71,
+rt_university_california_irvine,Vissim,3600,812,11512,10633,9583,951,879,19253.782,825.2191,23.33,,,,,after,08:00,09:00,0.1,,,,99,2,97,10633,10631,71,10631

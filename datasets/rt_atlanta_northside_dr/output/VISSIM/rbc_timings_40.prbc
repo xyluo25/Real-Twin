@@ -1,0 +1,280 @@
+{
+  "Controller": {
+    "ExecutionFrequency": 10,
+    "OffsetReference": "LeadingStartOfGreen",
+    "PatternSchedule": {
+      "PatternScheduleItems": [
+        {
+          "Pattern": 1,
+          "StartTime": 0
+        }
+      ]
+    },
+    "Patterns": [
+      {
+        "CycleLength": 1400,
+        "ID": 1,
+        "MaxGreenMode": "InhibitMaxGreen",
+        "Offset": 1130,
+        "PedestrianSignalGroupsInPattern": [],
+        "PermissiveMode": "SingleBand",
+        "UseExplicitForceOffs": false,
+        "UseExplicitPermissivePeriods": false,
+        "VehicleSignalGroupsInPattern": [
+          {
+            "Coordinated": false,
+            "ForceOff": 0,
+            "InhibitMaxGreen": true,
+            "Lead": false,
+            "MaxRecall": false,
+            "MinRecall": false,
+            "OverridingMaxGreen": 0,
+            "OverridingMinGreen": 0,
+            "OverridingVehExtension": 0,
+            "PermissivePeriodEnd": 0,
+            "PermissivePeriodStart": 0,
+            "Split": 200,
+            "UseMaxGreen2": false,
+            "UseMaxGreen3": false,
+            "VehicleSignalGroup": 1
+          },
+          {
+            "Coordinated": true,
+            "ForceOff": 0,
+            "InhibitMaxGreen": true,
+            "Lead": false,
+            "MaxRecall": false,
+            "MinRecall": false,
+            "OverridingMaxGreen": 0,
+            "OverridingMinGreen": 0,
+            "OverridingVehExtension": 0,
+            "PermissivePeriodEnd": 0,
+            "PermissivePeriodStart": 0,
+            "Split": 850,
+            "UseMaxGreen2": false,
+            "UseMaxGreen3": false,
+            "VehicleSignalGroup": 2
+          },
+          {
+            "Coordinated": false,
+            "ForceOff": 0,
+            "InhibitMaxGreen": true,
+            "Lead": false,
+            "MaxRecall": false,
+            "MinRecall": false,
+            "OverridingMaxGreen": 0,
+            "OverridingMinGreen": 0,
+            "OverridingVehExtension": 0,
+            "PermissivePeriodEnd": 0,
+            "PermissivePeriodStart": 0,
+            "Split": 350,
+            "UseMaxGreen2": false,
+            "UseMaxGreen3": false,
+            "VehicleSignalGroup": 4
+          },
+          {
+            "Coordinated": true,
+            "ForceOff": 0,
+            "InhibitMaxGreen": true,
+            "Lead": false,
+            "MaxRecall": false,
+            "MinRecall": false,
+            "OverridingMaxGreen": 0,
+            "OverridingMinGreen": 0,
+            "OverridingVehExtension": 0,
+            "PermissivePeriodEnd": 0,
+            "PermissivePeriodStart": 0,
+            "Split": 1050,
+            "UseMaxGreen2": false,
+            "UseMaxGreen3": false,
+            "VehicleSignalGroup": 6
+          },
+          {
+            "Coordinated": false,
+            "ForceOff": 0,
+            "InhibitMaxGreen": true,
+            "Lead": false,
+            "MaxRecall": false,
+            "MinRecall": false,
+            "OverridingMaxGreen": 0,
+            "OverridingMinGreen": 0,
+            "OverridingVehExtension": 0,
+            "PermissivePeriodEnd": 0,
+            "PermissivePeriodStart": 0,
+            "Split": 350,
+            "UseMaxGreen2": false,
+            "UseMaxGreen3": false,
+            "VehicleSignalGroup": 8
+          }
+        ]
+      }
+    ],
+    "PedestrianDetectors": [],
+    "PedestrianSignalGroups": [],
+    "Sequence": {
+      "BarrierGroups": [
+        {
+          "RingGroups": [
+            {
+              "VehicleSignalGroups": [
+                1,
+                2
+              ]
+            },
+            {
+              "VehicleSignalGroups": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "RingGroups": [
+            {
+              "VehicleSignalGroups": [
+                4
+              ]
+            },
+            {
+              "VehicleSignalGroups": [
+                8
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "VehicleDetectors": [
+      {
+        "CalledSGs": [
+          1
+        ],
+        "ExtendedSGs": [
+          1
+        ],
+        "ID": 1
+      },
+      {
+        "CalledSGs": [
+          2
+        ],
+        "ExtendedSGs": [
+          2
+        ],
+        "ID": 2
+      },
+      {
+        "CalledSGs": [
+          4
+        ],
+        "ExtendedSGs": [
+          4
+        ],
+        "ID": 4
+      },
+      {
+        "CalledSGs": [
+          6
+        ],
+        "ExtendedSGs": [
+          6
+        ],
+        "ID": 6
+      },
+      {
+        "CalledSGs": [
+          8
+        ],
+        "ExtendedSGs": [
+          8
+        ],
+        "ID": 8
+      }
+    ],
+    "VehicleOverlapSignalGroups": [],
+    "VehicleSignalGroups": [
+      {
+        "DualEntry": false,
+        "ID": 1,
+        "MaxGreen1": 145,
+        "MaxGreen2": 0,
+        "MaxGreen3": 0,
+        "MaxRecall": false,
+        "MinGreen": 50,
+        "MinRecall": false,
+        "Name": "1",
+        "RedClearance": 25,
+        "StartUp": false,
+        "VehExtension": 30,
+        "Yellow": 30
+      },
+      {
+        "DualEntry": true,
+        "ID": 2,
+        "MaxGreen1": 797,
+        "MaxGreen2": 0,
+        "MaxGreen3": 0,
+        "MaxRecall": false,
+        "MinGreen": 120,
+        "MinRecall": false,
+        "Name": "2",
+        "RedClearance": 18,
+        "StartUp": true,
+        "VehExtension": 50,
+        "Yellow": 35
+      },
+      {
+        "DualEntry": true,
+        "ID": 4,
+        "MaxGreen1": 283,
+        "MaxGreen2": 0,
+        "MaxGreen3": 0,
+        "MaxRecall": false,
+        "MinGreen": 150,
+        "MinRecall": false,
+        "Name": "4",
+        "RedClearance": 30,
+        "StartUp": false,
+        "VehExtension": 30,
+        "Yellow": 37
+      },
+      {
+        "DualEntry": true,
+        "ID": 6,
+        "MaxGreen1": 997,
+        "MaxGreen2": 0,
+        "MaxGreen3": 0,
+        "MaxRecall": false,
+        "MinGreen": 120,
+        "MinRecall": false,
+        "Name": "6",
+        "RedClearance": 18,
+        "StartUp": true,
+        "VehExtension": 50,
+        "Yellow": 35
+      },
+      {
+        "DualEntry": true,
+        "ID": 8,
+        "MaxGreen1": 283,
+        "MaxGreen2": 0,
+        "MaxGreen3": 0,
+        "MaxRecall": false,
+        "MinGreen": 150,
+        "MinRecall": false,
+        "Name": "8",
+        "RedClearance": 30,
+        "StartUp": false,
+        "VehExtension": 30,
+        "Yellow": 37
+      }
+    ]
+  },
+  "FormatVersion": [
+    1,
+    1
+  ],
+  "GUI": {
+    "Notes": "RealTwin: OpenDRIVE junction 40, Synchro INTID 40 -- Junction 40"
+  }
+}

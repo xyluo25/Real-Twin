@@ -1,0 +1,7 @@
+NativeDecision,Route,Reason,NativeLink,LinkID,MovementID,FromLinkID,ToLinkID,ApproachHasData,UsesLaneFormula,ApproachLengthMetres,ApproachLanes,RemovedBefore,RemovedAfter,Change,AlignedRoute,BeforeNextConnector,BeforeAllowedLanes,BeforeDecisionHere,BeforeDistanceMetres,AfterNextConnector,AfterAllowedLanes,AfterDecisionHere,AfterDistanceMetres
+10,3,Lane change timeout,85,-862070079#1,11/-862070079%231/-pos_1216083266,-862070079#1,-pos_1216083266,True,False,59.44,2,7,7,0,False,10178,1,True,54.824,10178,1,True,54.824
+49,1,Lane change timeout,60,-51066127.30,3/-51066127.30/-111563749,-51066127.30,-111563749,True,False,17.85,3,3,3,0,False,10124,3,False,16.264,10124,3,False,16.264
+15,1,Lane change timeout,50,-215313362.113,2/-215313362.113/-111563727%230,-215313362.113,-111563727#0,True,False,9.41,2,2,2,0,False,10098,1,False,7.6,10098,1,False,7.6
+49,4,Lane change timeout,60,-51066127.30,3/-51066127.30/-pos_111563746,-51066127.30,-pos_111563746,True,False,17.85,3,1,1,0,False,10122,1,False,16.264,10122,1,False,16.264
+51,2,Lane change timeout,30,-1162266879#0.21,4/-1162266879%230.21/-E5,-1162266879#0.21,-E5,True,False,74.78,3,0,1,1,False,10065,1 2,True,70.363,10065,1 2,False,73.693
+17,1,Lane change timeout,148,-pos_81250839,2/-pos_81250839/-111563727%230,-pos_81250839,-111563727#0,True,False,86.99,3,1,0,-1,False,10322,3,True,82.46,10322,3,False,85.79

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "network_name": "university_california_irvine",
+  "location": {
+    "netOffset": "-420391.97,-3721651.11",
+    "convBoundary": "0.00,0.00,3453.17,4035.51",
+    "origBoundary": "0.000000,0.000000,0.000000,0.000000",
+    "projParameter": "+proj=utm +zone=11 +ellps=WGS84 +datum=WGS84 +units=m +no_defs          "
+  },
+  "time_window": {
+    "start": 28800,
+    "end": 32400
+  },
+  "units": {
+    "distance": "m",
+    "speed": "m/s",
+    "time": "s after midnight",
+    "duration": "s",
+    "bearing": "degrees clockwise from north",
+    "flow": "vehicles/h"
+  },
+  "is_control_data": true,
+  "tables": {
+    "Supply.Node": "Network/node.csv",
+    "Supply.Link": "Network/link.csv",
+    "Supply.Lane": "Network/lane.csv",
+    "Supply.Movement": "Network/movement.csv",
+    "Supply.LaneConnection": "Network/lane_connection.csv",
+    "Demand.Observation": "Demand/observation.csv",
+    "Demand.ApproachVolume": "Demand/approach_volume.csv",
+    "Demand.Inflow": "Demand/inflow.csv",
+    "Route.TurningRatio": "Demand/turning_ratio.csv",
+    "TrafficControl.SignalPlan": "Signal/signal_plan.csv",
+    "TrafficControl.Phase": "Signal/phase.csv",
+    "TrafficControl.MovementControl": "Signal/movement_control.csv",
+    "TrafficControl.Detector": "Signal/detector.csv"
+  },
+  "assets": {
+    "Network/source.net.xml": "1cde9399b0342f58f22b08ee59541c04c85e17f439547e4ad7304c2861378fd3",
+    "Network/source.xodr": "5bbdc7357c1e703379e7d138bc60459f4060098dd8c7784d0b98a19c80868b06"
+  }
+}

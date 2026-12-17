@@ -1,0 +1,7 @@
+dataset,simulator,seconds,seed,requested,entered,exited,inside,waiting_to_enter,vehicle_km,vehicle_hours,network_kmh,teleports,collisions,braking,not_attempted,run,run_start,run_end,step_seconds,missed_turns,lost_in,lost_out,removed,missed_connector,lane_change_timeout,crossed_entry_counter,crossed_comparable_boundary,comparable_entries,crossed_original_boundary
+rt_atlanta_northside_dr,SUMO,3600,812,9109,9023,8821,202,85,5231.561,188.1836,27.8,10,0,7,1,before,08:00,09:00,0.1,,,,,,,,,,
+rt_atlanta_northside_dr,SUMO,3600,812,9109,9023,8821,202,85,5231.561,188.1836,27.8,10,0,7,1,after,08:00,09:00,0.1,,,,,,,,,,
+rt_atlanta_northside_dr,Aimsun,3600,812,9109,8782,8584,198,375,4985.985,180.5343,27.62,,,,,before,08:00,09:00,0.1,5,0,0,,,,,,,
+rt_atlanta_northside_dr,Aimsun,3600,812,9109,8843,8651,192,314,5044.135,186.3423,27.07,,,,,after,08:00,09:00,0.1,0,0,0,,,,,,,
+rt_atlanta_northside_dr,Vissim,3600,812,9109,7674,6825,524,1435,3987.775,404.3503,9.86,,,,,before,08:00,09:00,0.1,,,,325,64,261,7673,7673,55,
+rt_atlanta_northside_dr,Vissim,3600,812,9109,8486,8092,329,623,5154.692,274.8274,18.76,,,,,after,08:00,09:00,0.1,,,,65,33,32,8486,8463,55,8463

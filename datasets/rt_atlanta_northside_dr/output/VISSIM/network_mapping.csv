@@ -1,0 +1,440 @@
+MovementID,JunctionID_OpenDrive,FromLinkID,ToLinkID,Bearing,Numbering,Turn,NeedCalibration,FromRoadID_OpenDrive,ToRoadID_OpenDrive,File_GridSmart,Date_GridSmart,IntersectionName_GridSmart,Turn_GridSmart,File_Synchro,IntersectionID_Synchro,Turn_Synchro,FromLinkNo_Vissim,ToLinkNo_Vissim,Bound,InternalLinks_Vissim
+121/-5041/-5408,121,-5041,-5408,90.42,9,thru,Y,-5041,-5408,,,,,Synchro_signal.csv,,,42,117,,291
+121/-5041/-5409,121,-5041,-5409,90.42,9,thru,Y,-5041,-5409,,,,,Synchro_signal.csv,,,42,118,,292
+128/-5568.177/-5682,128,-5568.177,-5682,343.83,34,right,N,-5568.177,-5682,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,NBR,Synchro_signal.csv,128,NBR,173,246,NB,297
+128/-5568.177/-5684,128,-5568.177,-5684,343.83,34,thru,N,-5568.177,-5684,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,NBT,Synchro_signal.csv,128,NBT,173,248,NB,298
+128/-5568.177/-5681,128,-5568.177,-5681,343.83,34,left,N,-5568.177,-5681,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,NBL,Synchro_signal.csv,128,NBL,173,245,NB,299
+128/-5568.177/-5683,128,-5568.177,-5683,343.83,34,Uturn,N,-5568.177,-5683,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,NBU,Synchro_signal.csv,128,NBU,173,247,NB,300
+128/-5233/-5683,128,-5233,-5683,89.99,9,right,N,-5233,-5683,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,EBR,Synchro_signal.csv,128,EBR,89,247,EB,301
+128/-5233/-5682,128,-5233,-5682,89.99,9,thru,N,-5233,-5682,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,EBT,Synchro_signal.csv,128,EBT,89,246,EB,302
+128/-5233/-5684,128,-5233,-5684,89.99,9,left,N,-5233,-5684,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,EBL,Synchro_signal.csv,128,EBL,89,248,EB,303
+128/-5233/-5681,128,-5233,-5681,89.99,9,Uturn,N,-5233,-5681,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,EBU,Synchro_signal.csv,128,EBU,89,245,EB,304
+128/-5604.43/-5681,128,-5604.43,-5681,156.01,16,right,N,-5604.43,-5681,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,SBR,Synchro_signal.csv,128,SBR,195,245,SB,305
+128/-5604.43/-5683,128,-5604.43,-5683,156.01,16,thru,N,-5604.43,-5683,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,SBT,Synchro_signal.csv,128,SBT,195,247,SB,306
+128/-5604.43/-5682,128,-5604.43,-5682,156.01,16,left,N,-5604.43,-5682,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,SBL,Synchro_signal.csv,128,SBL,195,246,SB,307
+128/-5604.43/-5684,128,-5604.43,-5684,156.01,16,Uturn,N,-5604.43,-5684,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,SBU,Synchro_signal.csv,128,SBU,195,248,SB,308
+128/-5048.48/-5684,128,-5048.48,-5684,257.6,26,right,N,-5048.48,-5684,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,WBR,Synchro_signal.csv,128,WBR,47,248,WB,293
+128/-5048.48/-5681,128,-5048.48,-5681,257.6,26,thru,N,-5048.48,-5681,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,WBT,Synchro_signal.csv,128,WBT,47,245,WB,294
+128/-5048.48/-5683,128,-5048.48,-5683,257.6,26,left,N,-5048.48,-5683,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,WBL,Synchro_signal.csv,128,WBL,47,247,WB,295
+128/-5048.48/-5682,128,-5048.48,-5682,257.6,26,Uturn,N,-5048.48,-5682,128.xls,03112025,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone,WBU,Synchro_signal.csv,128,WBU,47,246,WB,296
+133/-5055/-5568,133,-5055,-5568,0.56,0,thru,N,-5055,-5568,133.xls,03112025,SR 3 @ Thurmond Street,NBT,Synchro_signal.csv,133,NBT,51,172,NB,309
+133/-5055/-5569,133,-5055,-5569,0.56,0,left,N,-5055,-5569,133.xls,03112025,SR 3 @ Thurmond Street,NBL,Synchro_signal.csv,133,NBL,51,174,NB,310
+133/-5055/-5567,133,-5055,-5567,0.56,0,Uturn,N,-5055,-5567,133.xls,03112025,SR 3 @ Thurmond Street,NBU,Synchro_signal.csv,133,NBU,51,171,NB,311
+133/-5871/-5567,133,-5871,-5567,91.45,9,right,N,-5871,-5567,133.xls,03112025,SR 3 @ Thurmond Street,EBR,Synchro_signal.csv,133,EBR,279,171,EB,312
+133/-5871/-5568,133,-5871,-5568,91.45,9,left,N,-5871,-5568,133.xls,03112025,SR 3 @ Thurmond Street,EBL,Synchro_signal.csv,133,EBL,279,172,EB,313
+133/-5871/-5569,133,-5871,-5569,91.45,9,Uturn,N,-5871,-5569,133.xls,03112025,SR 3 @ Thurmond Street,EBU,Synchro_signal.csv,133,EBU,279,174,EB,314
+133/-5683/-5569,133,-5683,-5569,180.36,18,right,N,-5683,-5569,133.xls,03112025,SR 3 @ Thurmond Street,SBR,Synchro_signal.csv,133,SBR,247,174,SB,315
+133/-5683/-5567,133,-5683,-5567,180.36,18,thru,N,-5683,-5567,133.xls,03112025,SR 3 @ Thurmond Street,SBT,Synchro_signal.csv,133,SBT,247,171,SB,316
+139/-5063/-5614,139,-5063,-5614,90.29,9,right,Y,-5063,-5614,,,,,Synchro_signal.csv,,,54,197,,325
+139/-5063/-5615,139,-5063,-5615,90.29,9,thru,Y,-5063,-5615,,,,,Synchro_signal.csv,,,54,198,,326
+139/-5063/-5641,139,-5063,-5641,90.29,9,left,Y,-5063,-5641,,,,,Synchro_signal.csv,,,54,218,,327
+139/-5063/-5613,139,-5063,-5613,90.29,9,Uturn,Y,-5063,-5613,,,,,Synchro_signal.csv,,,54,196,,328
+139/-5038/-5613,139,-5038,-5613,153.68,15,right,Y,-5038,-5613,,,,,Synchro_signal.csv,,,39,196,,329
+139/-5038/-5614,139,-5038,-5614,153.68,15,thru,Y,-5038,-5614,,,,,Synchro_signal.csv,,,39,197,,330
+139/-5038/-5615,139,-5038,-5615,153.68,15,left,Y,-5038,-5615,,,,,Synchro_signal.csv,,,39,198,,331
+139/-5038/-5641,139,-5038,-5641,153.68,15,Uturn,Y,-5038,-5641,,,,,Synchro_signal.csv,,,39,218,,332
+139/-5600/-5641,139,-5600,-5641,271.68,27,right,Y,-5600,-5641,,,,,Synchro_signal.csv,,,193,218,,317
+139/-5600/-5613,139,-5600,-5613,271.68,27,thru,Y,-5600,-5613,,,,,Synchro_signal.csv,,,193,196,,318
+139/-5600/-5614,139,-5600,-5614,271.68,27,left,Y,-5600,-5614,,,,,Synchro_signal.csv,,,193,197,,319
+139/-5600/-5615,139,-5600,-5615,271.68,27,Uturn,Y,-5600,-5615,,,,,Synchro_signal.csv,,,193,198,,320
+139/-5805.98/-5615,139,-5805.98,-5615,335.43,34,right,Y,-5805.98,-5615,,,,,Synchro_signal.csv,,,277,198,,321
+139/-5805.98/-5641,139,-5805.98,-5641,335.43,34,thru,Y,-5805.98,-5641,,,,,Synchro_signal.csv,,,277,218,,322
+139/-5805.98/-5613,139,-5805.98,-5613,335.43,34,left,Y,-5805.98,-5613,,,,,Synchro_signal.csv,,,277,196,,323
+139/-5805.98/-5614,139,-5805.98,-5614,335.43,34,Uturn,Y,-5805.98,-5614,,,,,Synchro_signal.csv,,,277,197,,324
+151/-5794.85/-5796,151,-5794.85,-5796,269.9,27,right,Y,-5794.85,-5796,,,,,Synchro_signal.csv,,,271,273,,334
+151/-5794.85/-5795,151,-5794.85,-5795,269.9,27,thru,Y,-5794.85,-5795,,,,,Synchro_signal.csv,,,271,272,,335
+164/-5088/-5491,164,-5088,-5491,359.72,36,thru,Y,-5088,-5491,,,,,Synchro_signal.csv,,,65,125,,336
+164/-5088/-5490,164,-5088,-5490,359.72,36,thru,Y,-5088,-5490,,,,,Synchro_signal.csv,,,65,124,,337
+171/-5729/-5101,171,-5729,-5101,270.79,27,thru,Y,-5729,-5101,,,,,Synchro_signal.csv,,,266,70,,338
+171/-5729/-5102,171,-5729,-5102,270.79,27,thru,Y,-5729,-5102,,,,,Synchro_signal.csv,,,266,71,,339
+232/-5584/-5636,232,-5584,-5636,2.82,0,right,Y,-5584,-5636,,,,,Synchro_signal.csv,,,182,214,,343
+232/-5584/-5634,232,-5584,-5634,2.82,0,thru,Y,-5584,-5634,,,,,Synchro_signal.csv,,,182,212,,344
+232/-5190.14/-5635,232,-5190.14,-5635,180.45,18,thru,Y,-5190.14,-5635,,,,,Synchro_signal.csv,,,79,213,,345
+232/-5190.14/-5636,232,-5190.14,-5636,180.45,18,left,Y,-5190.14,-5636,,,,,Synchro_signal.csv,,,79,214,,346
+232/-5190.14/-5634,232,-5190.14,-5634,180.45,18,Uturn,Y,-5190.14,-5634,,,,,Synchro_signal.csv,,,79,212,,347
+232/-5360/-5634,232,-5360,-5634,257.85,26,right,Y,-5360,-5634,,,,,Synchro_signal.csv,,,100,212,,340
+232/-5360/-5635,232,-5360,-5635,257.85,26,left,Y,-5360,-5635,,,,,Synchro_signal.csv,,,100,213,,341
+232/-5360/-5636,232,-5360,-5636,257.85,26,Uturn,Y,-5360,-5636,,,,,Synchro_signal.csv,,,100,214,,342
+241/-5680.79/-5657,241,-5680.79,-5657,0.53,0,right,N,-5680.79,-5657,241.xls,03112025,SR 3 @ Magnolia Street,NBR,Synchro_signal.csv,241,NBR,244,230,NB,356
+241/-5680.79/-5656,241,-5680.79,-5656,0.53,0,thru,N,-5680.79,-5656,241.xls,03112025,SR 3 @ Magnolia Street,NBT,Synchro_signal.csv,241,NBT,244,228,NB,357
+241/-5680.79/-5658,241,-5680.79,-5658,0.53,0,left,N,-5680.79,-5658,241.xls,03112025,SR 3 @ Magnolia Street,NBL,Synchro_signal.csv,241,NBL,244,231,NB,358
+241/-5680.79/-5659,241,-5680.79,-5659,0.53,0,Uturn,N,-5680.79,-5659,241.xls,03112025,SR 3 @ Magnolia Street,NBU,Synchro_signal.csv,241,NBU,244,232,NB,359
+241/-5651/-5659,241,-5651,-5659,88.85,9,right,N,-5651,-5659,241.xls,03112025,SR 3 @ Magnolia Street,EBR,Synchro_signal.csv,241,EBR,226,232,EB,360
+241/-5651/-5657,241,-5651,-5657,88.85,9,thru,N,-5651,-5657,241.xls,03112025,SR 3 @ Magnolia Street,EBT,Synchro_signal.csv,241,EBT,226,230,EB,361
+241/-5651/-5656,241,-5651,-5656,88.85,9,left,N,-5651,-5656,241.xls,03112025,SR 3 @ Magnolia Street,EBL,Synchro_signal.csv,241,EBL,226,228,EB,362
+241/-5651/-5658,241,-5651,-5658,88.85,9,Uturn,N,-5651,-5658,241.xls,03112025,SR 3 @ Magnolia Street,EBU,Synchro_signal.csv,241,EBU,226,231,EB,363
+241/-5205.52/-5658,241,-5205.52,-5658,181.53,18,right,N,-5205.52,-5658,241.xls,03112025,SR 3 @ Magnolia Street,SBR,Synchro_signal.csv,241,SBR,81,231,SB,348
+241/-5205.52/-5659,241,-5205.52,-5659,181.53,18,thru,N,-5205.52,-5659,241.xls,03112025,SR 3 @ Magnolia Street,SBT,Synchro_signal.csv,241,SBT,81,232,SB,349
+241/-5205.52/-5657,241,-5205.52,-5657,181.53,18,left,N,-5205.52,-5657,241.xls,03112025,SR 3 @ Magnolia Street,SBL,Synchro_signal.csv,241,SBL,81,230,SB,350
+241/-5205.52/-5656,241,-5205.52,-5656,181.53,18,Uturn,N,-5205.52,-5656,241.xls,03112025,SR 3 @ Magnolia Street,SBU,Synchro_signal.csv,241,SBU,81,228,SB,351
+241/-5434/-5656,241,-5434,-5656,269.99,27,right,N,-5434,-5656,241.xls,03112025,SR 3 @ Magnolia Street,WBR,Synchro_signal.csv,241,WBR,120,228,WB,352
+241/-5434/-5658,241,-5434,-5658,269.99,27,thru,N,-5434,-5658,241.xls,03112025,SR 3 @ Magnolia Street,WBT,Synchro_signal.csv,241,WBT,120,231,WB,353
+241/-5434/-5659,241,-5434,-5659,269.99,27,left,N,-5434,-5659,241.xls,03112025,SR 3 @ Magnolia Street,WBL,Synchro_signal.csv,241,WBL,120,232,WB,354
+241/-5434/-5657,241,-5434,-5657,269.99,27,Uturn,N,-5434,-5657,241.xls,03112025,SR 3 @ Magnolia Street,WBU,Synchro_signal.csv,241,WBU,120,230,WB,355
+249/-5801/-5500,249,-5801,-5500,92.62,9,right,Y,-5801,-5500,,,,,Synchro_signal.csv,,,276,130,,368
+249/-5208/-5499,249,-5208,-5499,181.96,18,right,Y,-5208,-5499,,,,,Synchro_signal.csv,,,83,129,,366
+249/-5208/-5500,249,-5208,-5500,181.96,18,thru,Y,-5208,-5500,,,,,Synchro_signal.csv,,,83,130,,367
+255/-5686/-5223,255,-5686,-5223,4.18,0,thru,Y,-5686,-5223,,,,,Synchro_signal.csv,,,251,86,,371
+255/-5686/-5221,255,-5686,-5221,4.18,0,left,Y,-5686,-5221,,,,,Synchro_signal.csv,,,251,84,,372
+255/-5686/-5222,255,-5686,-5222,4.18,0,Uturn,Y,-5686,-5222,,,,,Synchro_signal.csv,,,251,85,,373
+255/-5224/-5222,255,-5224,-5222,94.24,9,right,Y,-5224,-5222,,,,,Synchro_signal.csv,,,87,85,,374
+255/-5224/-5223,255,-5224,-5223,94.24,9,left,Y,-5224,-5223,,,,,Synchro_signal.csv,,,87,86,,375
+255/-5224/-5221,255,-5224,-5221,94.24,9,Uturn,Y,-5224,-5221,,,,,Synchro_signal.csv,,,87,84,,376
+255/-5690/-5221,255,-5690,-5221,187.43,19,right,Y,-5690,-5221,,,,,Synchro_signal.csv,,,254,84,,369
+255/-5690/-5222,255,-5690,-5222,187.43,19,thru,Y,-5690,-5222,,,,,Synchro_signal.csv,,,254,85,,370
+267/-5646/-5676,267,-5646,-5676,1.44,0,right,Y,-5646,-5676,,,,,Synchro_signal.csv,,,222,241,,380
+267/-5646/-5674,267,-5646,-5674,1.44,0,thru,Y,-5646,-5674,,,,,Synchro_signal.csv,,,222,239,,382
+267/-5646/-5675,267,-5646,-5675,1.44,0,left,Y,-5646,-5675,,,,,Synchro_signal.csv,,,222,240,,383
+267/-5646/-5677,267,-5646,-5677,1.44,0,Uturn,Y,-5646,-5677,,,,,Synchro_signal.csv,,,222,242,,384
+267/-5277/-5677,267,-5277,-5677,91.82,9,right,Y,-5277,-5677,,,,,Synchro_signal.csv,,,94,242,,385
+267/-5277/-5674,267,-5277,-5674,91.82,9,left,Y,-5277,-5674,,,,,Synchro_signal.csv,,,94,239,,386
+267/-5277/-5675,267,-5277,-5675,91.82,9,Uturn,Y,-5277,-5675,,,,,Synchro_signal.csv,,,94,240,,387
+267/-5239.22/-5675,267,-5239.22,-5675,180.07,18,right,Y,-5239.22,-5675,,,,,Synchro_signal.csv,,,90,240,,388
+267/-5239.22/-5677,267,-5239.22,-5677,180.07,18,thru,Y,-5239.22,-5677,,,,,Synchro_signal.csv,,,90,242,,389
+267/-5239.22/-5676,267,-5239.22,-5676,180.07,18,left,Y,-5239.22,-5676,,,,,Synchro_signal.csv,,,90,241,,390
+267/-5239.22/-5674,267,-5239.22,-5674,180.07,18,Uturn,Y,-5239.22,-5674,,,,,Synchro_signal.csv,,,90,239,,391
+267/-5268/-5674,267,-5268,-5674,269.71,27,right,Y,-5268,-5674,,,,,Synchro_signal.csv,,,92,239,,377
+267/-5268/-5677,267,-5268,-5677,269.71,27,left,Y,-5268,-5677,,,,,Synchro_signal.csv,,,92,242,,378
+267/-5268/-5676,267,-5268,-5676,269.71,27,Uturn,Y,-5268,-5676,,,,,Synchro_signal.csv,,,92,241,,379
+273/-5592.40/-5585,273,-5592.40,-5585,38.04,4,right,N,-5592.40,-5585,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,NBR,Synchro_signal.csv,273,NBR,188,183,NB,402
+273/-5592.40/-5588,273,-5592.40,-5588,38.04,4,thru,N,-5592.40,-5588,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,NBT,Synchro_signal.csv,273,NBT,188,186,NB,403
+273/-5592.40/-5587,273,-5592.40,-5587,38.04,4,left,N,-5592.40,-5587,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,NBL,Synchro_signal.csv,273,NBL,188,185,NB,404
+273/-5592.40/-5586,273,-5592.40,-5586,38.04,4,Uturn,N,-5592.40,-5586,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,NBU,Synchro_signal.csv,273,NBU,188,184,NB,405
+273/-5637/-5586,273,-5637,-5586,132.76,13,right,N,-5637,-5586,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,EBR,Synchro_signal.csv,273,EBR,215,184,EB,406
+273/-5637/-5585,273,-5637,-5585,132.76,13,thru,N,-5637,-5585,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,EBT,Synchro_signal.csv,273,EBT,215,183,EB,407
+273/-5637/-5588,273,-5637,-5588,132.76,13,left,N,-5637,-5588,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,EBL,Synchro_signal.csv,273,EBL,215,186,EB,408
+273/-5637/-5587,273,-5637,-5587,132.76,13,Uturn,N,-5637,-5587,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,EBU,Synchro_signal.csv,273,EBU,215,185,EB,409
+273/-5672/-5587,273,-5672,-5587,222.0,22,right,N,-5672,-5587,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,SBR,Synchro_signal.csv,273,SBR,237,185,SB,394
+273/-5672/-5586,273,-5672,-5586,222.0,22,thru,N,-5672,-5586,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,SBT,Synchro_signal.csv,273,SBT,237,184,SB,395
+273/-5672/-5585,273,-5672,-5585,222.0,22,left,N,-5672,-5585,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,SBL,Synchro_signal.csv,273,SBL,237,183,SB,396
+273/-5672/-5588,273,-5672,-5588,222.0,22,Uturn,N,-5672,-5588,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,SBU,Synchro_signal.csv,273,SBU,237,186,SB,397
+273/-5847/-5588,273,-5847,-5588,312.79,31,right,N,-5847,-5588,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,WBR,Synchro_signal.csv,273,WBR,278,186,WB,398
+273/-5847/-5587,273,-5847,-5587,312.79,31,thru,N,-5847,-5587,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,WBT,Synchro_signal.csv,273,WBT,278,185,WB,399
+273/-5847/-5586,273,-5847,-5586,312.79,31,left,N,-5847,-5586,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,WBL,Synchro_signal.csv,273,WBL,278,184,WB,400
+273/-5847/-5585,273,-5847,-5585,312.79,31,Uturn,N,-5847,-5585,273.xls,03112025,SR 3 @ McDaniel Street / Greensferry Avenue,WBU,Synchro_signal.csv,273,WBU,278,183,WB,401
+282/-5260.1/-5645,282,-5260.1,-5645,359.88,36,right,N,-5260.1,-5645,282.xls,03112025,SR 3 @ Deering Road,NBR,Synchro_signal.csv,282,NBR,91,221,NB,416
+282/-5260.1/-5646,282,-5260.1,-5646,359.88,36,thru,N,-5260.1,-5646,282.xls,03112025,SR 3 @ Deering Road,NBT,Synchro_signal.csv,282,NBT,91,222,NB,417
+282/-5260.1/-5644,282,-5260.1,-5644,359.88,36,left,N,-5260.1,-5644,282.xls,03112025,SR 3 @ Deering Road,NBL,Synchro_signal.csv,282,NBL,91,220,NB,418
+282/-5260.1/-5643,282,-5260.1,-5643,359.88,36,Uturn,N,-5260.1,-5643,282.xls,03112025,SR 3 @ Deering Road,NBU,Synchro_signal.csv,282,NBU,91,219,NB,419
+282/-5269/-5643,282,-5269,-5643,87.93,9,right,N,-5269,-5643,282.xls,03112025,SR 3 @ Deering Road,EBR,Synchro_signal.csv,282,EBR,93,219,EB,420
+282/-5269/-5645,282,-5269,-5645,87.93,9,thru,N,-5269,-5645,282.xls,03112025,SR 3 @ Deering Road,EBT,Synchro_signal.csv,282,EBT,93,221,EB,421
+282/-5269/-5646,282,-5269,-5646,87.93,9,left,N,-5269,-5646,282.xls,03112025,SR 3 @ Deering Road,EBL,Synchro_signal.csv,282,EBL,93,222,EB,422
+282/-5269/-5644,282,-5269,-5644,87.93,9,Uturn,N,-5269,-5644,282.xls,03112025,SR 3 @ Deering Road,EBU,Synchro_signal.csv,282,EBU,93,220,EB,423
+282/-5707.15/-5644,282,-5707.15,-5644,180.2,18,right,N,-5707.15,-5644,282.xls,03112025,SR 3 @ Deering Road,SBR,Synchro_signal.csv,282,SBR,264,220,SB,424
+282/-5707.15/-5643,282,-5707.15,-5643,180.2,18,thru,N,-5707.15,-5643,282.xls,03112025,SR 3 @ Deering Road,SBT,Synchro_signal.csv,282,SBT,264,219,SB,425
+282/-5707.15/-5645,282,-5707.15,-5645,180.2,18,left,N,-5707.15,-5645,282.xls,03112025,SR 3 @ Deering Road,SBL,Synchro_signal.csv,282,SBL,264,221,SB,426
+282/-5707.15/-5646,282,-5707.15,-5646,180.2,18,Uturn,N,-5707.15,-5646,282.xls,03112025,SR 3 @ Deering Road,SBU,Synchro_signal.csv,282,SBU,264,222,SB,427
+282/-5281/-5646,282,-5281,-5646,270.73,27,right,N,-5281,-5646,282.xls,03112025,SR 3 @ Deering Road,WBR,Synchro_signal.csv,282,WBR,96,222,WB,412
+282/-5281/-5644,282,-5281,-5644,270.73,27,thru,N,-5281,-5644,282.xls,03112025,SR 3 @ Deering Road,WBT,Synchro_signal.csv,282,WBT,96,220,WB,413
+282/-5281/-5643,282,-5281,-5643,270.73,27,left,N,-5281,-5643,282.xls,03112025,SR 3 @ Deering Road,WBL,Synchro_signal.csv,282,WBL,96,219,WB,414
+282/-5281/-5645,282,-5281,-5645,270.73,27,Uturn,N,-5281,-5645,282.xls,03112025,SR 3 @ Deering Road,WBU,Synchro_signal.csv,282,WBU,96,221,WB,415
+29/-4990.235/-4949,29,-4990.235,-4949,358.65,36,right,Y,-4990.235,-4949,,,,,Synchro_signal.csv,,,24,6,,428
+29/-4990.235/-4948,29,-4990.235,-4948,358.65,36,thru,Y,-4990.235,-4948,,,,,Synchro_signal.csv,,,24,5,,429
+310/-5060.0/-5687,310,-5060.0,-5687,0.17,0,right,N,-5060.0,-5687,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,NBR,Synchro_signal.csv,310,NBR,52,252,NB,437
+310/-5060.0/-5686,310,-5060.0,-5686,0.17,0,thru,N,-5060.0,-5686,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,NBT,Synchro_signal.csv,310,NBT,52,251,NB,438
+310/-5060.0/-5685,310,-5060.0,-5685,0.17,0,left,N,-5060.0,-5685,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,NBL,Synchro_signal.csv,310,NBL,52,250,NB,439
+310/-5060.0/-5688,310,-5060.0,-5688,0.17,0,Uturn,N,-5060.0,-5688,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,NBU,Synchro_signal.csv,310,NBU,52,253,NB,
+310/-5303/-5688,310,-5303,-5688,89.9,9,right,N,-5303,-5688,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,EBR,Synchro_signal.csv,310,EBR,98,253,EB,440
+310/-5303/-5687,310,-5303,-5687,89.9,9,thru,N,-5303,-5687,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,EBT,Synchro_signal.csv,310,EBT,98,252,EB,441
+310/-5303/-5686,310,-5303,-5686,89.9,9,left,N,-5303,-5686,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,EBL,Synchro_signal.csv,310,EBL,98,251,EB,442
+310/-5303/-5685,310,-5303,-5685,89.9,9,Uturn,N,-5303,-5685,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,EBU,Synchro_signal.csv,310,EBU,98,250,EB,443
+310/-5222/-5685,310,-5222,-5685,181.1,18,right,N,-5222,-5685,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,SBR,Synchro_signal.csv,310,SBR,85,250,SB,444
+310/-5222/-5688,310,-5222,-5688,181.1,18,thru,N,-5222,-5688,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,SBT,Synchro_signal.csv,310,SBT,85,253,SB,445
+310/-5222/-5687,310,-5222,-5687,181.1,18,left,N,-5222,-5687,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,SBL,Synchro_signal.csv,310,SBL,85,252,SB,446
+310/-5222/-5686,310,-5222,-5686,181.1,18,Uturn,N,-5222,-5686,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,SBU,Synchro_signal.csv,310,SBU,85,251,SB,447
+310/-5601/-5686,310,-5601,-5686,270.6,27,right,N,-5601,-5686,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,WBR,Synchro_signal.csv,310,WBR,194,251,WB,433
+310/-5601/-5685,310,-5601,-5685,270.6,27,thru,N,-5601,-5685,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,WBT,Synchro_signal.csv,310,WBT,194,250,WB,434
+310/-5601/-5688,310,-5601,-5688,270.6,27,left,N,-5601,-5688,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,WBL,Synchro_signal.csv,310,WBL,194,253,WB,435
+310/-5601/-5687,310,-5601,-5687,270.6,27,Uturn,N,-5601,-5687,310.xls,03112025,SR 3 @ Cameron Madison Alexander Boulevard,WBU,Synchro_signal.csv,310,WBU,194,252,WB,436
+334/-5625.38/-5531,334,-5625.38,-5531,0.26,0,right,N,-5625.38,-5531,334.xls,03112025,SR 3 @ Mitchell Street,NBR,Synchro_signal.csv,334,NBR,207,154,NB,452
+334/-5625.38/-5529,334,-5625.38,-5529,0.26,0,thru,N,-5625.38,-5529,334.xls,03112025,SR 3 @ Mitchell Street,NBT,Synchro_signal.csv,334,NBT,207,151,NB,453
+334/-5625.38/-5528,334,-5625.38,-5528,0.26,0,left,N,-5625.38,-5528,334.xls,03112025,SR 3 @ Mitchell Street,NBL,Synchro_signal.csv,334,NBL,207,150,NB,454
+334/-5625.38/-5530,334,-5625.38,-5530,0.26,0,Uturn,N,-5625.38,-5530,334.xls,03112025,SR 3 @ Mitchell Street,NBU,Synchro_signal.csv,334,NBU,207,152,NB,455
+334/-5349/-5530,334,-5349,-5530,89.63,9,right,N,-5349,-5530,334.xls,03112025,SR 3 @ Mitchell Street,EBR,Synchro_signal.csv,334,EBR,99,152,EB,456
+334/-5349/-5531,334,-5349,-5531,89.63,9,thru,N,-5349,-5531,334.xls,03112025,SR 3 @ Mitchell Street,EBT,Synchro_signal.csv,334,EBT,99,154,EB,457
+334/-5534/-5528,334,-5534,-5528,180.66,18,right,N,-5534,-5528,334.xls,03112025,SR 3 @ Mitchell Street,SBR,Synchro_signal.csv,334,SBR,156,150,SB,458
+334/-5534/-5530,334,-5534,-5530,180.66,18,thru,N,-5534,-5530,334.xls,03112025,SR 3 @ Mitchell Street,SBT,Synchro_signal.csv,334,SBT,156,152,SB,459
+334/-5534/-5531,334,-5534,-5531,180.66,18,left,N,-5534,-5531,334.xls,03112025,SR 3 @ Mitchell Street,SBL,Synchro_signal.csv,334,SBL,156,154,SB,460
+334/-5534/-5529,334,-5534,-5529,180.66,18,Uturn,N,-5534,-5529,334.xls,03112025,SR 3 @ Mitchell Street,SBU,Synchro_signal.csv,334,SBU,156,151,SB,461
+334/-5649.47/-5529,334,-5649.47,-5529,270.37,27,right,N,-5649.47,-5529,334.xls,03112025,SR 3 @ Mitchell Street,WBR,Synchro_signal.csv,334,WBR,224,151,WB,448
+334/-5649.47/-5528,334,-5649.47,-5528,270.37,27,thru,N,-5649.47,-5528,334.xls,03112025,SR 3 @ Mitchell Street,WBT,Synchro_signal.csv,334,WBT,224,150,WB,449
+334/-5649.47/-5530,334,-5649.47,-5530,270.37,27,left,N,-5649.47,-5530,334.xls,03112025,SR 3 @ Mitchell Street,WBL,Synchro_signal.csv,334,WBL,224,152,WB,450
+334/-5649.47/-5531,334,-5649.47,-5531,270.37,27,Uturn,N,-5649.47,-5531,334.xls,03112025,SR 3 @ Mitchell Street,WBU,Synchro_signal.csv,334,WBU,224,154,WB,451
+34/-5066/-4951,34,-5066,-4951,0.87,0,thru,Y,-5066,-4951,,,,,Synchro_signal.csv,,,55,8,,462
+34/-5066/-4952,34,-5066,-4952,0.87,0,left,Y,-5066,-4952,,,,,Synchro_signal.csv,,,55,9,,463
+355/-5388.30/-5884,355,-5388.30,-5884,359.71,36,thru,Y,-5388.30,-5884,,,,,Synchro_signal.csv,,,110,283,,466
+355/-5388.30/-5883,355,-5388.30,-5883,359.71,36,thru,Y,-5388.30,-5883,,,,,Synchro_signal.csv,,,110,282,,467
+36/-4952/-5699,36,-4952,-5699,337.51,34,left,Y,-4952,-5699,,,,,Synchro_signal.csv,,,9,259,,468
+36/-4952/-5700,36,-4952,-5700,337.51,34,Uturn,Y,-4952,-5700,,,,,Synchro_signal.csv,,,9,260,,469
+36/-5207/-5700,36,-5207,-5700,89.23,9,right,Y,-5207,-5700,,,,,Synchro_signal.csv,,,82,260,,470
+36/-5618/-5699,36,-5618,-5699,180.98,18,right,Y,-5618,-5699,,,,,Synchro_signal.csv,,,199,259,,471
+36/-5618/-5700,36,-5618,-5700,180.98,18,thru,Y,-5618,-5700,,,,,Synchro_signal.csv,,,199,260,,472
+386/-5792/-5519,386,-5792,-5519,0.38,0,thru,N,-5792,-5519,386.xls,03112025,SR 3 @ Bellemeade Avenue,NBT,Synchro_signal.csv,386,NBT,268,145,NB,476
+386/-5792/-5516,386,-5792,-5516,0.38,0,left,N,-5792,-5516,386.xls,03112025,SR 3 @ Bellemeade Avenue,NBL,Synchro_signal.csv,386,NBL,268,142,NB,477
+386/-5792/-5517,386,-5792,-5517,0.38,0,Uturn,N,-5792,-5517,386.xls,03112025,SR 3 @ Bellemeade Avenue,NBU,Synchro_signal.csv,386,NBU,268,143,NB,478
+386/-5109.26/-5517,386,-5109.26,-5517,90.59,9,right,N,-5109.26,-5517,386.xls,03112025,SR 3 @ Bellemeade Avenue,EBR,Synchro_signal.csv,386,EBR,74,143,EB,479
+386/-5109.26/-5518,386,-5109.26,-5518,90.59,9,thru,N,-5109.26,-5518,386.xls,03112025,SR 3 @ Bellemeade Avenue,EBT,Synchro_signal.csv,386,EBT,74,144,EB,480
+386/-5109.26/-5519,386,-5109.26,-5519,90.59,9,left,N,-5109.26,-5519,386.xls,03112025,SR 3 @ Bellemeade Avenue,EBL,Synchro_signal.csv,386,EBL,74,145,EB,481
+386/-5109.26/-5516,386,-5109.26,-5516,90.59,9,Uturn,N,-5109.26,-5516,386.xls,03112025,SR 3 @ Bellemeade Avenue,EBU,Synchro_signal.csv,386,EBU,74,142,EB,482
+386/-5800/-5516,386,-5800,-5516,179.57,18,right,N,-5800,-5516,386.xls,03112025,SR 3 @ Bellemeade Avenue,SBR,Synchro_signal.csv,386,SBR,275,142,SB,483
+386/-5800/-5517,386,-5800,-5517,179.57,18,thru,N,-5800,-5517,386.xls,03112025,SR 3 @ Bellemeade Avenue,SBT,Synchro_signal.csv,386,SBT,275,143,SB,484
+386/-5800/-5518,386,-5800,-5518,179.57,18,left,N,-5800,-5518,386.xls,03112025,SR 3 @ Bellemeade Avenue,SBL,Synchro_signal.csv,386,SBL,275,144,SB,485
+386/-5800/-5519,386,-5800,-5519,179.57,18,Uturn,N,-5800,-5519,386.xls,03112025,SR 3 @ Bellemeade Avenue,SBU,Synchro_signal.csv,386,SBU,275,145,SB,486
+386/-5795/-5516,386,-5795,-5516,270.29,27,thru,N,-5795,-5516,386.xls,03112025,SR 3 @ Bellemeade Avenue,WBT,Synchro_signal.csv,386,WBT,272,142,WB,473
+386/-5795/-5517,386,-5795,-5517,270.29,27,left,N,-5795,-5517,386.xls,03112025,SR 3 @ Bellemeade Avenue,WBL,Synchro_signal.csv,386,WBL,272,143,WB,474
+386/-5795/-5518,386,-5795,-5518,270.29,27,Uturn,N,-5795,-5518,386.xls,03112025,SR 3 @ Bellemeade Avenue,WBU,Synchro_signal.csv,386,WBU,272,144,WB,475
+39/-5673/-5577,39,-5673,-5577,27.74,3,right,Y,-5673,-5577,,,,,Synchro_signal.csv,,,238,178,,495
+39/-5673/-5575,39,-5673,-5575,27.74,3,thru,Y,-5673,-5575,,,,,Synchro_signal.csv,,,238,176,,496
+39/-5673/-5578,39,-5673,-5578,27.74,3,left,Y,-5673,-5578,,,,,Synchro_signal.csv,,,238,179,,497
+39/-5673/-5576,39,-5673,-5576,27.74,3,Uturn,Y,-5673,-5576,,,,,Synchro_signal.csv,,,238,177,,498
+39/-5290/-5576,39,-5290,-5576,90.1,9,right,Y,-5290,-5576,,,,,Synchro_signal.csv,,,97,177,,499
+39/-5290/-5577,39,-5290,-5577,90.1,9,thru,Y,-5290,-5577,,,,,Synchro_signal.csv,,,97,178,,500
+39/-5290/-5575,39,-5290,-5575,90.1,9,left,Y,-5290,-5575,,,,,Synchro_signal.csv,,,97,176,,501
+39/-5290/-5578,39,-5290,-5578,90.1,9,Uturn,Y,-5290,-5578,,,,,Synchro_signal.csv,,,97,179,,502
+39/-5595/-5578,39,-5595,-5578,209.28,21,right,Y,-5595,-5578,,,,,Synchro_signal.csv,,,189,179,,487
+39/-5595/-5576,39,-5595,-5576,209.28,21,thru,Y,-5595,-5576,,,,,Synchro_signal.csv,,,189,177,,488
+39/-5595/-5577,39,-5595,-5577,209.28,21,left,Y,-5595,-5577,,,,,Synchro_signal.csv,,,189,178,,489
+39/-5595/-5575,39,-5595,-5575,209.28,21,Uturn,Y,-5595,-5575,,,,,Synchro_signal.csv,,,189,176,,490
+39/-5095/-5575,39,-5095,-5575,271.23,27,right,Y,-5095,-5575,,,,,Synchro_signal.csv,,,67,176,,491
+39/-5095/-5578,39,-5095,-5578,271.23,27,thru,Y,-5095,-5578,,,,,Synchro_signal.csv,,,67,179,,492
+39/-5095/-5576,39,-5095,-5576,271.23,27,left,Y,-5095,-5576,,,,,Synchro_signal.csv,,,67,177,,493
+39/-5095/-5577,39,-5095,-5577,271.23,27,Uturn,Y,-5095,-5577,,,,,Synchro_signal.csv,,,67,178,,494
+392/-5492/-5493,392,-5492,-5493,180.27,18,thru,Y,-5492,-5493,,,,,Synchro_signal.csv,,,126,127,,503
+392/-5492/-5494,392,-5492,-5494,180.27,18,thru,Y,-5492,-5494,,,,,Synchro_signal.csv,,,126,128,,504
+396/-5500/-4975,396,-5500,-4975,181.14,18,thru,Y,-5500,-4975,,,,,Synchro_signal.csv,,,130,14,,505
+396/-5500/-5873,396,-5500,-5873,181.14,18,thru,Y,-5500,-5873,,,,,Synchro_signal.csv,,,130,280,,506
+397/-5695.94/-5507,397,-5695.94,-5507,197.74,20,thru,Y,-5695.94,-5507,,,,,Synchro_signal.csv,,,256,137,,507
+397/-5695.94/-5508,397,-5695.94,-5508,197.74,20,thru,Y,-5695.94,-5508,,,,,Synchro_signal.csv,,,256,138,,508
+399/-5535.137/-5539,399,-5535.137,-5539,0.46,0,thru,N,-5535.137,-5539,399.xls,03112025,SR 3 @ Carter Street,NBT,Synchro_signal.csv,399,NBT,158,162,NB,509
+399/-5535.137/-5537,399,-5535.137,-5537,0.46,0,left,N,-5535.137,-5537,399.xls,03112025,SR 3 @ Carter Street,NBL,Synchro_signal.csv,399,NBL,158,159,NB,510
+399/-5535.137/-5538,399,-5535.137,-5538,0.46,0,Uturn,N,-5535.137,-5538,399.xls,03112025,SR 3 @ Carter Street,NBU,Synchro_signal.csv,399,NBU,158,160,NB,511
+399/-5509/-5538,399,-5509,-5538,90.72,9,right,N,-5509,-5538,399.xls,03112025,SR 3 @ Carter Street,EBR,Synchro_signal.csv,399,EBR,139,160,EB,512
+399/-5509/-5539,399,-5509,-5539,90.72,9,left,N,-5509,-5539,399.xls,03112025,SR 3 @ Carter Street,EBL,Synchro_signal.csv,399,EBL,139,162,EB,513
+399/-5509/-5537,399,-5509,-5537,90.72,9,Uturn,N,-5509,-5537,399.xls,03112025,SR 3 @ Carter Street,EBU,Synchro_signal.csv,399,EBU,139,159,EB,514
+399/-5659/-5537,399,-5659,-5537,181.13,18,right,N,-5659,-5537,399.xls,03112025,SR 3 @ Carter Street,SBR,Synchro_signal.csv,399,SBR,232,159,SB,515
+399/-5659/-5538,399,-5659,-5538,181.13,18,thru,N,-5659,-5538,399.xls,03112025,SR 3 @ Carter Street,SBT,Synchro_signal.csv,399,SBT,232,160,SB,516
+40/-5575/-5598,40,-5575,-5598,30.57,3,right,N,-5575,-5598,40.xls,03112025,SR 3 @ Fair St,NBR,Synchro_signal.csv,40,NBR,176,192,NB,525
+40/-5575/-5597,40,-5575,-5597,30.57,3,thru,N,-5575,-5597,40.xls,03112025,SR 3 @ Fair St,NBT,Synchro_signal.csv,40,NBT,176,191,NB,526
+40/-5575/-5596,40,-5575,-5596,30.57,3,left,N,-5575,-5596,40.xls,03112025,SR 3 @ Fair St,NBL,Synchro_signal.csv,40,NBL,176,190,NB,527
+40/-5575/-5595,40,-5575,-5595,30.57,3,Uturn,N,-5575,-5595,40.xls,03112025,SR 3 @ Fair St,NBU,Synchro_signal.csv,40,NBU,176,189,NB,528
+40/--5596/-5595,40,--5596,-5595,101.15,10,right,N,--5596,-5595,40.xls,03112025,SR 3 @ Fair St,EBR,Synchro_signal.csv,40,EBR,2,189,EB,529
+40/--5596/-5598,40,--5596,-5598,101.15,10,thru,N,--5596,-5598,40.xls,03112025,SR 3 @ Fair St,EBT,Synchro_signal.csv,40,EBT,2,192,EB,530
+40/--5596/-5597,40,--5596,-5597,101.15,10,left,N,--5596,-5597,40.xls,03112025,SR 3 @ Fair St,EBL,Synchro_signal.csv,40,EBL,2,191,EB,531
+40/--5596/-5596,40,--5596,-5596,101.15,10,Uturn,N,--5596,-5596,40.xls,03112025,SR 3 @ Fair St,EBU,Synchro_signal.csv,40,EBU,2,190,EB,532
+40/-5666.14/-5596,40,-5666.14,-5596,210.7,21,right,N,-5666.14,-5596,40.xls,03112025,SR 3 @ Fair St,SBR,Synchro_signal.csv,40,SBR,234,190,SB,517
+40/-5666.14/-5595,40,-5666.14,-5595,210.7,21,thru,N,-5666.14,-5595,40.xls,03112025,SR 3 @ Fair St,SBT,Synchro_signal.csv,40,SBT,234,189,SB,518
+40/-5666.14/-5598,40,-5666.14,-5598,210.7,21,left,N,-5666.14,-5598,40.xls,03112025,SR 3 @ Fair St,SBL,Synchro_signal.csv,40,SBL,234,192,SB,519
+40/-5666.14/-5597,40,-5666.14,-5597,210.7,21,Uturn,N,-5666.14,-5597,40.xls,03112025,SR 3 @ Fair St,SBU,Synchro_signal.csv,40,SBU,234,191,SB,520
+40/-5167/-5597,40,-5167,-5597,279.21,28,right,N,-5167,-5597,40.xls,03112025,SR 3 @ Fair St,WBR,Synchro_signal.csv,40,WBR,78,191,WB,521
+40/-5167/-5596,40,-5167,-5596,279.21,28,thru,N,-5167,-5596,40.xls,03112025,SR 3 @ Fair St,WBT,Synchro_signal.csv,40,WBT,78,190,WB,522
+40/-5167/-5595,40,-5167,-5595,279.21,28,left,N,-5167,-5595,40.xls,03112025,SR 3 @ Fair St,WBL,Synchro_signal.csv,40,WBL,78,189,WB,523
+40/-5167/-5598,40,-5167,-5598,279.21,28,Uturn,N,-5167,-5598,40.xls,03112025,SR 3 @ Fair St,WBU,Synchro_signal.csv,40,WBU,78,192,WB,524
+403/-5621.155/-5627,403,-5621.155,-5627,1.24,0,right,Y,-5621.155,-5627,,,,,Synchro_signal.csv,,,203,210,,539
+403/-5621.155/-5625,403,-5621.155,-5625,1.24,0,thru,Y,-5621.155,-5625,,,,,Synchro_signal.csv,,,203,206,,540
+403/-5530.58/-5626,403,-5530.58,-5626,180.18,18,thru,Y,-5530.58,-5626,,,,,Synchro_signal.csv,,,153,208,,541
+403/-5530.58/-5627,403,-5530.58,-5627,180.18,18,left,Y,-5530.58,-5627,,,,,Synchro_signal.csv,,,153,210,,542
+403/-5530.58/-5625,403,-5530.58,-5625,180.18,18,Uturn,Y,-5530.58,-5625,,,,,Synchro_signal.csv,,,153,206,,543
+403/-5650.104/-5625,403,-5650.104,-5625,271.5,27,right,Y,-5650.104,-5625,,,,,Synchro_signal.csv,,,225,206,,535
+403/-5650.104/-5626,403,-5650.104,-5626,271.5,27,left,Y,-5650.104,-5626,,,,,Synchro_signal.csv,,,225,208,,537
+403/-5650.104/-5627,403,-5650.104,-5627,271.5,27,Uturn,Y,-5650.104,-5627,,,,,Synchro_signal.csv,,,225,210,,538
+405/-5559/-5540,405,-5559,-5540,269.96,27,thru,Y,-5559,-5540,,,,,Synchro_signal.csv,,,170,163,,545
+405/-5559/-5541,405,-5559,-5541,269.96,27,thru,Y,-5559,-5541,,,,,Synchro_signal.csv,,,170,164,,546
+418/-5669/-5620,418,-5669,-5620,28.75,3,right,N,-5669,-5620,418.xls,03112025,SR 3 @ Tatnall Street/Chapel Street,NBR,Synchro_signal.csv,418,NBR,236,201,NB,553
+418/-5669/-5621,418,-5669,-5621,28.75,3,thru,N,-5669,-5621,418.xls,03112025,SR 3 @ Tatnall Street/Chapel Street,NBT,Synchro_signal.csv,418,NBT,236,202,NB,554
+418/-5626.187/-5622,418,-5626.187,-5622,201.67,20,thru,N,-5626.187,-5622,418.xls,03112025,SR 3 @ Tatnall Street/Chapel Street,SBT,Synchro_signal.csv,418,SBT,209,205,SB,547
+418/-5626.187/-5620,418,-5626.187,-5620,201.67,20,left,N,-5626.187,-5620,418.xls,03112025,SR 3 @ Tatnall Street/Chapel Street,SBL,Synchro_signal.csv,418,SBL,209,201,SB,548
+418/-5626.187/-5621,418,-5626.187,-5621,201.67,20,Uturn,N,-5626.187,-5621,418.xls,03112025,SR 3 @ Tatnall Street/Chapel Street,SBU,Synchro_signal.csv,418,SBU,209,202,SB,549
+418/-5572/-5621,418,-5572,-5621,295.1,30,right,N,-5572,-5621,418.xls,03112025,SR 3 @ Tatnall Street/Chapel Street,WBR,Synchro_signal.csv,418,WBR,175,202,WB,550
+418/-5572/-5622,418,-5572,-5622,295.1,30,left,N,-5572,-5622,418.xls,03112025,SR 3 @ Tatnall Street/Chapel Street,WBL,Synchro_signal.csv,418,WBL,175,205,WB,551
+418/-5572/-5620,418,-5572,-5620,295.1,30,Uturn,N,-5572,-5620,418.xls,03112025,SR 3 @ Tatnall Street/Chapel Street,WBU,Synchro_signal.csv,418,WBU,175,201,WB,552
+50/-4969.35/-5669,50,-4969.35,-5669,30.03,3,thru,Y,-4969.35,-5669,,,,,Synchro_signal.csv,,,10,236,,558
+50/-4969.35/-5667,50,-4969.35,-5667,30.03,3,left,Y,-4969.35,-5667,,,,,Synchro_signal.csv,,,10,235,,559
+50/-4969.35/-5666,50,-4969.35,-5666,30.03,3,Uturn,Y,-4969.35,-5666,,,,,Synchro_signal.csv,,,10,233,,560
+50/-5152/-5666,50,-5152,-5666,125.07,13,right,Y,-5152,-5666,,,,,Synchro_signal.csv,,,77,233,,561
+50/-5152/-5669,50,-5152,-5669,125.07,13,left,Y,-5152,-5669,,,,,Synchro_signal.csv,,,77,236,,562
+50/-5152/-5667,50,-5152,-5667,125.07,13,Uturn,Y,-5152,-5667,,,,,Synchro_signal.csv,,,77,235,,563
+50/-5622/-5667,50,-5622,-5667,209.41,21,right,Y,-5622,-5667,,,,,Synchro_signal.csv,,,205,235,,555
+50/-5622/-5666,50,-5622,-5666,209.41,21,thru,Y,-5622,-5666,,,,,Synchro_signal.csv,,,205,233,,556
+50/-5622/-5669,50,-5622,-5669,209.41,21,Uturn,Y,-5622,-5669,,,,,Synchro_signal.csv,,,205,236,,557
+65/-4980/-5383,65,-4980,-5383,67.37,7,thru,Y,-4980,-5383,,,,,Synchro_signal.csv,,,17,106,,570
+65/-4980/-5382,65,-4980,-5382,67.37,7,thru,Y,-4980,-5382,,,,,Synchro_signal.csv,,,17,105,,571
+75/-4987.10/-5584,75,-4987.10,-5584,5.72,1,thru,Y,-4987.10,-5584,,,,,Synchro_signal.csv,,,22,182,,577
+75/-4987.10/-5583,75,-4987.10,-5583,5.72,1,left,Y,-4987.10,-5583,,,,,Synchro_signal.csv,,,22,181,,578
+75/-4987.10/-5582,75,-4987.10,-5582,5.72,1,Uturn,Y,-4987.10,-5582,,,,,Synchro_signal.csv,,,22,180,,579
+75/-5280/-5582,75,-5280,-5582,80.83,8,right,Y,-5280,-5582,,,,,Synchro_signal.csv,,,95,180,,580
+75/-5280/-5584,75,-5280,-5584,80.83,8,left,Y,-5280,-5584,,,,,Synchro_signal.csv,,,95,182,,581
+75/-5280/-5583,75,-5280,-5583,80.83,8,Uturn,Y,-5280,-5583,,,,,Synchro_signal.csv,,,95,181,,582
+75/-5635/-5583,75,-5635,-5583,182.22,18,right,Y,-5635,-5583,,,,,Synchro_signal.csv,,,213,181,,575
+75/-5635/-5582,75,-5635,-5582,182.22,18,thru,Y,-5635,-5582,,,,,Synchro_signal.csv,,,213,180,,576
+83/-4998.54/-5054,83,-4998.54,-5054,1.62,0,right,Y,-4998.54,-5054,,,,,Synchro_signal.csv,,,28,50,,583
+83/-4998.54/-5055,83,-4998.54,-5055,1.62,0,thru,Y,-4998.54,-5055,,,,,Synchro_signal.csv,,,28,51,,584
+83/-5567/-5053,83,-5567,-5053,180.84,18,thru,Y,-5567,-5053,,,,,Synchro_signal.csv,,,171,49,,585
+83/-5567/-5054,83,-5567,-5054,180.84,18,left,Y,-5567,-5054,,,,,Synchro_signal.csv,,,171,50,,586
+83/-5567/-5055,83,-5567,-5055,180.84,18,Uturn,Y,-5567,-5055,,,,,Synchro_signal.csv,,,171,51,,587
+85/-5047.17/-5502,85,-5047.17,-5502,37.77,4,right,Y,-5047.17,-5502,85.xls,03112025,SR 3 @ Marietta Street,,Synchro_signal.csv,85,NBR,46,132,,597
+85/-5047.17/-5501,85,-5047.17,-5501,37.77,4,thru,Y,-5047.17,-5501,85.xls,03112025,SR 3 @ Marietta Street,,Synchro_signal.csv,85,NBT,46,131,,598
+85/-5047.17/-5504,85,-5047.17,-5504,37.77,4,left,Y,-5047.17,-5504,85.xls,03112025,SR 3 @ Marietta Street,,Synchro_signal.csv,85,NBL,46,134,,599
+85/-5047.17/-5503,85,-5047.17,-5503,37.77,4,Uturn,Y,-5047.17,-5503,85.xls,03112025,SR 3 @ Marietta Street,,Synchro_signal.csv,85,NBU,46,133,,600
+85/-5106.12/-5503,85,-5106.12,-5503,143.76,14,right,Y,-5106.12,-5503,85.xls,03112025,SR 3 @ Marietta Street,SBR,Synchro_signal.csv,85,EBR,73,133,SB,601
+85/-5106.12/-5502,85,-5106.12,-5502,143.76,14,thru,Y,-5106.12,-5502,85.xls,03112025,SR 3 @ Marietta Street,,Synchro_signal.csv,85,EBT,73,132,,602
+85/-5000.68/-5503,85,-5000.68,-5503,186.99,19,thru,Y,-5000.68,-5503,85.xls,03112025,SR 3 @ Marietta Street,,Synchro_signal.csv,85,SBT,31,133,,590
+85/-5000.68/-5502,85,-5000.68,-5502,186.99,19,left,Y,-5000.68,-5502,85.xls,03112025,SR 3 @ Marietta Street,,Synchro_signal.csv,85,SBL,31,132,,591
+85/-5000.68/-5501,85,-5000.68,-5501,186.99,19,left,Y,-5000.68,-5501,85.xls,03112025,SR 3 @ Marietta Street,,Synchro_signal.csv,85,SBL,31,131,,592
+85/-5655.40/-5501,85,-5655.40,-5501,335.47,34,right,Y,-5655.40,-5501,85.xls,03112025,SR 3 @ Marietta Street,,Synchro_signal.csv,85,WBR,227,131,,593
+85/-5655.40/-5504,85,-5655.40,-5504,335.47,34,thru,Y,-5655.40,-5504,85.xls,03112025,SR 3 @ Marietta Street,,Synchro_signal.csv,85,WBT,227,134,,594
+85/-5655.40/-5503,85,-5655.40,-5503,335.47,34,left,Y,-5655.40,-5503,85.xls,03112025,SR 3 @ Marietta Street,,Synchro_signal.csv,85,WBL,227,133,,595
+85/-5655.40/-5502,85,-5655.40,-5502,335.47,34,Uturn,Y,-5655.40,-5502,85.xls,03112025,SR 3 @ Marietta Street,,Synchro_signal.csv,85,WBU,227,132,,596
+J10/-5079.23/-5079.35,J10,-5079.23,-5079.35,1.83,0,thru,Y,-5079.23,-5079.35,,,,,Synchro_signal.csv,,,61,62,,607
+J10/-5079.23/-5099,J10,-5079.23,-5099,1.83,0,thru,Y,-5079.23,-5099,,,,,Synchro_signal.csv,,,61,69,,608
+J33/-5000/-5000.64,J33,-5000,-5000.64,183.07,18,right,Y,-5000,-5000.64,,,,,Synchro_signal.csv,,,29,30,,622
+J33/-5000/-5000.68,J33,-5000,-5000.68,183.07,18,thru,Y,-5000,-5000.68,,,,,Synchro_signal.csv,,,29,31,,623
+J64/-4974/-4974.51,J64,-4974,-4974.51,339.2,34,thru,Y,-4974,-4974.51,,,,,Synchro_signal.csv,,,11,13,,652
+J64/-4974/-4974.15,J64,-4974,-4974.15,339.2,34,thru,Y,-4974,-4974.15,,,,,Synchro_signal.csv,,,11,12,,653
+M02/-5093.23/-5638,M02,-5093.23,-5638,333.97,33,right,Y,-5093.23,-5638,,,,,Synchro_signal.csv,,,66,216,,685
+M02/-5093.23/-5639,M02,-5093.23,-5639,333.97,33,thru,Y,-5093.23,-5639,,,,,Synchro_signal.csv,,,66,217,,686
+M18/-4974.51/-5525,M18,-4974.51,-5525,339.26,34,right,Y,-4974.51,-5525,,,,,Synchro_signal.csv,,,13,146,,696
+M18/-5147/-5526,M18,-5147,-5526,203.84,20,right,Y,-5147,-5526,,,,,Synchro_signal.csv,,,76,147,,695
+M18/-4974.15/-5526,M18,-4974.15,-5526,333.52,33,thru,Y,-4974.15,-5526,,,,,Synchro_signal.csv,,,12,147,,697
+M22/-5549/-5396,M22,-5549,-5396,52.05,5,right,N,-5549,-5396,M22.xls,03112025,SR 3 @ Hampton Street,EBR,Synchro_signal.csv,M22,EBR,169,112,EB,698
+M22/-4975/-5397,M22,-4975,-5397,171.43,17,right,N,-4975,-5397,M22.xls,03112025,SR 3 @ Hampton Street,SBR,Synchro_signal.csv,M22,SBR,14,113,SB,699
+M22/-4975/-5396,M22,-4975,-5396,171.43,17,thru,N,-4975,-5396,M22.xls,03112025,SR 3 @ Hampton Street,SBT,Synchro_signal.csv,M22,SBT,14,112,SB,700
+cluster105_262_cluster_107_364_365_366/-5230.1/-5399,cluster105_262_cluster_107_364_365_366,-5230.1,-5399,4.95,0,right,N,-5230.1,-5399,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,NBR,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,NBR,88,114,NB,706
+cluster105_262_cluster_107_364_365_366/-5230.1/-5406,cluster105_262_cluster_107_364_365_366,-5230.1,-5406,4.95,0,thru,N,-5230.1,-5406,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,NBT,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,NBT,88,116,NB,707
+cluster105_262_cluster_107_364_365_366/-5230.1/-5025,cluster105_262_cluster_107_364_365_366,-5230.1,-5025,4.95,0,left,N,-5230.1,-5025,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,NBL,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,NBL,88,35,NB,708
+cluster105_262_cluster_107_364_365_366/-5230.1/-5692,cluster105_262_cluster_107_364_365_366,-5230.1,-5692,4.95,0,Uturn,N,-5230.1,-5692,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,NBU,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,NBU,88,255,NB,709
+cluster105_262_cluster_107_364_365_366/-5401/-5692,cluster105_262_cluster_107_364_365_366,-5401,-5692,88.58,9,right,N,-5401,-5692,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,EBR,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,EBR,115,255,EB,710
+cluster105_262_cluster_107_364_365_366/-5401/-5399,cluster105_262_cluster_107_364_365_366,-5401,-5399,88.58,9,thru,N,-5401,-5399,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,EBT,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,EBT,115,114,EB,711
+cluster105_262_cluster_107_364_365_366/-5401/-5406,cluster105_262_cluster_107_364_365_366,-5401,-5406,88.58,9,left,N,-5401,-5406,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,EBL,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,EBL,115,116,EB,712
+cluster105_262_cluster_107_364_365_366/-5401/-5025,cluster105_262_cluster_107_364_365_366,-5401,-5025,88.58,9,Uturn,N,-5401,-5025,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,EBU,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,EBU,115,35,EB,713
+cluster105_262_cluster_107_364_365_366/-5527/-5025,cluster105_262_cluster_107_364_365_366,-5527,-5025,175.78,18,right,N,-5527,-5025,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,SBR,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,SBR,149,35,SB,714
+cluster105_262_cluster_107_364_365_366/-5527/-5692,cluster105_262_cluster_107_364_365_366,-5527,-5692,175.78,18,thru,N,-5527,-5692,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,SBT,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,SBT,149,255,SB,715
+cluster105_262_cluster_107_364_365_366/-5527/-5399,cluster105_262_cluster_107_364_365_366,-5527,-5399,175.78,18,left,N,-5527,-5399,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,SBL,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,SBL,149,114,SB,716
+cluster105_262_cluster_107_364_365_366/-5527/-5406,cluster105_262_cluster_107_364_365_366,-5527,-5406,175.78,18,Uturn,N,-5527,-5406,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,SBU,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,SBU,149,116,SB,717
+cluster105_262_cluster_107_364_365_366/-5541/-5025,cluster105_262_cluster_107_364_365_366,-5541,-5025,271.04,27,thru,N,-5541,-5025,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,WBT,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,WBT,164,35,WB,703
+cluster105_262_cluster_107_364_365_366/-5541/-5692,cluster105_262_cluster_107_364_365_366,-5541,-5692,271.04,27,left,N,-5541,-5692,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,WBL,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,WBL,164,255,WB,704
+cluster105_262_cluster_107_364_365_366/-5541/-5399,cluster105_262_cluster_107_364_365_366,-5541,-5399,271.04,27,Uturn,N,-5541,-5399,cluster105_262_cluster_107_364_365_366.xls,03112025,SR 3 @ North Avenue,WBU,Synchro_signal.csv,cluster105_262_cluster_107_364_365_366,WBU,164,114,WB,705
+cluster138_70/-5368.23/-5063,cluster138_70,-5368.23,-5063,359.94,36,right,N,-5368.23,-5063,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,NBR,Synchro_signal.csv,cluster138_70,NBR,101,54,NB,722
+cluster138_70/-5368.23/-5062,cluster138_70,-5368.23,-5062,359.94,36,thru,N,-5368.23,-5062,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,NBT,Synchro_signal.csv,cluster138_70,NBT,101,53,NB,723
+cluster138_70/-5368.23/-5619,cluster138_70,-5368.23,-5619,359.94,36,left,N,-5368.23,-5619,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,NBL,Synchro_signal.csv,cluster138_70,NBL,101,200,NB,724
+cluster138_70/-5368.23/-5618,cluster138_70,-5368.23,-5618,359.94,36,Uturn,N,-5368.23,-5618,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,NBU,Synchro_signal.csv,cluster138_70,NBU,101,199,NB,725
+cluster138_70/-5887/-5618,cluster138_70,-5887,-5618,90.3,9,right,N,-5887,-5618,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,EBR,Synchro_signal.csv,cluster138_70,EBR,285,199,EB,726
+cluster138_70/-5887/-5063,cluster138_70,-5887,-5063,90.3,9,thru,N,-5887,-5063,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,EBT,Synchro_signal.csv,cluster138_70,EBT,285,54,EB,727
+cluster138_70/-5887/-5062,cluster138_70,-5887,-5062,90.3,9,left,N,-5887,-5062,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,EBL,Synchro_signal.csv,cluster138_70,EBL,285,53,EB,728
+cluster138_70/-5887/-5619,cluster138_70,-5887,-5619,90.3,9,Uturn,N,-5887,-5619,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,EBU,Synchro_signal.csv,cluster138_70,EBU,285,200,EB,
+cluster138_70/-4983.25/-5619,cluster138_70,-4983.25,-5619,179.33,18,right,N,-4983.25,-5619,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,SBR,Synchro_signal.csv,cluster138_70,SBR,20,200,SB,729
+cluster138_70/-4983.25/-5618,cluster138_70,-4983.25,-5618,179.33,18,thru,N,-4983.25,-5618,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,SBT,Synchro_signal.csv,cluster138_70,SBT,20,199,SB,730
+cluster138_70/-4983.25/-5063,cluster138_70,-4983.25,-5063,179.33,18,left,N,-4983.25,-5063,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,SBL,Synchro_signal.csv,cluster138_70,SBL,20,54,SB,731
+cluster138_70/-4983.25/-5062,cluster138_70,-4983.25,-5062,179.33,18,Uturn,N,-4983.25,-5062,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,SBU,Synchro_signal.csv,cluster138_70,SBU,20,53,SB,732
+cluster138_70/-5613/-5062,cluster138_70,-5613,-5062,270.29,27,right,N,-5613,-5062,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,WBR,Synchro_signal.csv,cluster138_70,WBR,196,53,WB,718
+cluster138_70/-5613/-5619,cluster138_70,-5613,-5619,270.29,27,thru,N,-5613,-5619,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,WBT,Synchro_signal.csv,cluster138_70,WBT,196,200,WB,719
+cluster138_70/-5613/-5618,cluster138_70,-5613,-5618,270.29,27,left,N,-5613,-5618,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,WBL,Synchro_signal.csv,cluster138_70,WBL,196,199,WB,720
+cluster138_70/-5613/-5063,cluster138_70,-5613,-5063,270.29,27,Uturn,N,-5613,-5063,cluster138_70.xls,03112025,SR 3 @ 14th Street - Hemphill,WBU,Synchro_signal.csv,cluster138_70,WBU,196,54,WB,721
+cluster141_cluster_140_25/-5375.12/-5068,cluster141_cluster_140_25,-5375.12,-5068,0.33,0,right,N,-5375.12,-5068,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,NBR,Synchro_signal.csv,cluster141_cluster_140_25,NBR,102,56,NB,737
+cluster141_cluster_140_25/-5375.12/-5066,cluster141_cluster_140_25,-5375.12,-5066,0.33,0,thru,N,-5375.12,-5066,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,NBT,Synchro_signal.csv,cluster141_cluster_140_25,NBT,102,55,NB,738
+cluster141_cluster_140_25/-4945.22/-5546,cluster141_cluster_140_25,-4945.22,-5546,90.28,9,right,N,-4945.22,-5546,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,EBR,Synchro_signal.csv,cluster141_cluster_140_25,EBR,4,167,EB,739
+cluster141_cluster_140_25/-4945.22/-5068,cluster141_cluster_140_25,-4945.22,-5068,90.28,9,thru,N,-4945.22,-5068,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,EBT,Synchro_signal.csv,cluster141_cluster_140_25,EBT,4,56,EB,740
+cluster141_cluster_140_25/-4945.22/-5066,cluster141_cluster_140_25,-4945.22,-5066,90.28,9,left,N,-4945.22,-5066,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,EBL,Synchro_signal.csv,cluster141_cluster_140_25,EBL,4,55,EB,741
+cluster141_cluster_140_25/-4945.22/-5544,cluster141_cluster_140_25,-4945.22,-5544,90.28,9,Uturn,N,-4945.22,-5544,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,EBU,Synchro_signal.csv,cluster141_cluster_140_25,EBU,4,166,EB,
+cluster141_cluster_140_25/-5700.63/-5544,cluster141_cluster_140_25,-5700.63,-5544,180.34,18,right,N,-5700.63,-5544,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,SBR,Synchro_signal.csv,cluster141_cluster_140_25,SBR,261,166,SB,742
+cluster141_cluster_140_25/-5700.63/-5546,cluster141_cluster_140_25,-5700.63,-5546,180.34,18,thru,N,-5700.63,-5546,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,SBT,Synchro_signal.csv,cluster141_cluster_140_25,SBT,261,167,SB,743
+cluster141_cluster_140_25/-5700.63/-5068,cluster141_cluster_140_25,-5700.63,-5068,180.34,18,left,N,-5700.63,-5068,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,SBL,Synchro_signal.csv,cluster141_cluster_140_25,SBL,261,56,SB,744
+cluster141_cluster_140_25/-5700.63/-5066,cluster141_cluster_140_25,-5700.63,-5066,180.34,18,Uturn,N,-5700.63,-5066,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,SBU,Synchro_signal.csv,cluster141_cluster_140_25,SBU,261,55,SB,745
+cluster141_cluster_140_25/-5898/-5066,cluster141_cluster_140_25,-5898,-5066,270.85,27,right,N,-5898,-5066,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,WBR,Synchro_signal.csv,cluster141_cluster_140_25,WBR,286,55,WB,733
+cluster141_cluster_140_25/-5898/-5544,cluster141_cluster_140_25,-5898,-5544,270.85,27,thru,N,-5898,-5544,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,WBT,Synchro_signal.csv,cluster141_cluster_140_25,WBT,286,166,WB,734
+cluster141_cluster_140_25/-5898/-5546,cluster141_cluster_140_25,-5898,-5546,270.85,27,left,N,-5898,-5546,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,WBL,Synchro_signal.csv,cluster141_cluster_140_25,WBL,286,167,WB,735
+cluster141_cluster_140_25/-5898/-5068,cluster141_cluster_140_25,-5898,-5068,270.85,27,Uturn,N,-5898,-5068,cluster141_cluster_140_25.xls,03112025,SR 3 @ 11th St,WBU,Synchro_signal.csv,cluster141_cluster_140_25,WBU,286,56,WB,736
+cluster153_394/-5127.21/-5077,cluster153_394,-5127.21,-5077,0.88,0,thru,N,-5127.21,-5077,cluster153_394.xls,03112025,SR 3 @ I-75 SB,NBT,Synchro_signal.csv,cluster153_394,NBT,75,60,NB,747
+cluster153_394/-5506.335/-5513,cluster153_394,-5506.335,-5513,96.11,10,right,N,-5506.335,-5513,cluster153_394.xls,03112025,SR 3 @ I-75 SB,EBR,Synchro_signal.csv,cluster153_394,EBR,136,140,EB,748
+cluster153_394/-5506.335/-5077,cluster153_394,-5506.335,-5077,96.11,10,left,N,-5506.335,-5077,cluster153_394.xls,03112025,SR 3 @ I-75 SB,EBL,Synchro_signal.csv,cluster153_394,EBL,136,60,EB,749
+cluster153_394/-5494/-5513,cluster153_394,-5494,-5513,179.27,18,thru,N,-5494,-5513,cluster153_394.xls,03112025,SR 3 @ I-75 SB,SBT,Synchro_signal.csv,cluster153_394,SBT,128,140,SB,750
+cluster162_cluster158_159_160/-5079.35/-5088,cluster162_cluster158_159_160,-5079.35,-5088,359.35,36,thru,Y,-5079.35,-5088,,,,,Synchro_signal.csv,,,62,65,,751
+cluster162_cluster158_159_160/-5099/-5083,cluster162_cluster158_159_160,-5099,-5083,359.96,36,left,Y,-5099,-5083,,,,,Synchro_signal.csv,,,69,64,,752
+cluster162_cluster158_159_160/-5099/-5492,cluster162_cluster158_159_160,-5099,-5492,359.96,36,Uturn,Y,-5099,-5492,,,,,Synchro_signal.csv,,,69,126,,753
+cluster162_cluster158_159_160/-5726/-5492,cluster162_cluster158_159_160,-5726,-5492,114.97,11,right,Y,-5726,-5492,,,,,Synchro_signal.csv,,,265,126,,754
+cluster162_cluster158_159_160/-5726/-5088,cluster162_cluster158_159_160,-5726,-5088,114.97,11,left,Y,-5726,-5088,,,,,Synchro_signal.csv,,,265,65,,755
+cluster162_cluster158_159_160/-5726/-5083,cluster162_cluster158_159_160,-5726,-5083,114.97,11,Uturn,Y,-5726,-5083,,,,,Synchro_signal.csv,,,265,64,,756
+cluster162_cluster158_159_160/-5002/-5083,cluster162_cluster158_159_160,-5002,-5083,178.25,18,right,Y,-5002,-5083,,,,,Synchro_signal.csv,,,32,64,,757
+cluster162_cluster158_159_160/-5002/-5492,cluster162_cluster158_159_160,-5002,-5492,178.25,18,thru,Y,-5002,-5492,,,,,Synchro_signal.csv,,,32,126,,758
+cluster234_347/-5883/-5386,cluster234_347,-5883,-5386,0.14,0,thru,N,-5883,-5386,cluster234_347.xls,03112025,SR 3 @ 10th Street,NBT,Synchro_signal.csv,cluster234_347,NBT,282,109,NB,763
+cluster234_347/-5883/-5698,cluster234_347,-5883,-5698,0.14,0,left,N,-5883,-5698,cluster234_347.xls,03112025,SR 3 @ 10th Street,NBL,Synchro_signal.csv,cluster234_347,NBL,282,258,NB,764
+cluster234_347/-5883/-5696,cluster234_347,-5883,-5696,0.14,0,Uturn,N,-5883,-5696,cluster234_347.xls,03112025,SR 3 @ 10th Street,NBU,Synchro_signal.csv,cluster234_347,NBU,282,257,NB,765
+cluster234_347/-5734/-5696,cluster234_347,-5734,-5696,90.43,9,right,N,-5734,-5696,cluster234_347.xls,03112025,SR 3 @ 10th Street,EBR,Synchro_signal.csv,cluster234_347,EBR,267,257,EB,766
+cluster234_347/-5734/-5385,cluster234_347,-5734,-5385,90.43,9,thru,N,-5734,-5385,cluster234_347.xls,03112025,SR 3 @ 10th Street,EBT,Synchro_signal.csv,cluster234_347,EBT,267,108,EB,767
+cluster234_347/-5734/-5386,cluster234_347,-5734,-5386,90.43,9,left,N,-5734,-5386,cluster234_347.xls,03112025,SR 3 @ 10th Street,EBL,Synchro_signal.csv,cluster234_347,EBL,267,109,EB,768
+cluster234_347/-5734/-5698,cluster234_347,-5734,-5698,90.43,9,Uturn,N,-5734,-5698,cluster234_347.xls,03112025,SR 3 @ 10th Street,EBU,Synchro_signal.csv,cluster234_347,EBU,267,258,EB,769
+cluster234_347/-5546.13/-5698,cluster234_347,-5546.13,-5698,178.82,18,right,N,-5546.13,-5698,cluster234_347.xls,03112025,SR 3 @ 10th Street,SBR,Synchro_signal.csv,cluster234_347,SBR,168,258,SB,770
+cluster234_347/-5546.13/-5696,cluster234_347,-5546.13,-5696,178.82,18,thru,N,-5546.13,-5696,cluster234_347.xls,03112025,SR 3 @ 10th Street,SBT,Synchro_signal.csv,cluster234_347,SBT,168,257,SB,771
+cluster234_347/-5546.13/-5385,cluster234_347,-5546.13,-5385,178.82,18,left,N,-5546.13,-5385,cluster234_347.xls,03112025,SR 3 @ 10th Street,SBL,Synchro_signal.csv,cluster234_347,SBL,168,108,SB,772
+cluster234_347/-5546.13/-5386,cluster234_347,-5546.13,-5386,178.82,18,Uturn,N,-5546.13,-5386,cluster234_347.xls,03112025,SR 3 @ 10th Street,SBU,Synchro_signal.csv,cluster234_347,SBU,168,109,SB,773
+cluster234_347/-5704/-5386,cluster234_347,-5704,-5386,270.41,27,right,N,-5704,-5386,cluster234_347.xls,03112025,SR 3 @ 10th Street,WBR,Synchro_signal.csv,cluster234_347,WBR,263,109,WB,759
+cluster234_347/-5704/-5698,cluster234_347,-5704,-5698,270.41,27,thru,N,-5704,-5698,cluster234_347.xls,03112025,SR 3 @ 10th Street,WBT,Synchro_signal.csv,cluster234_347,WBT,263,258,WB,760
+cluster234_347/-5704/-5696,cluster234_347,-5704,-5696,270.41,27,left,N,-5704,-5696,cluster234_347.xls,03112025,SR 3 @ 10th Street,WBL,Synchro_signal.csv,cluster234_347,WBL,263,257,WB,761
+cluster234_347/-5704/-5385,cluster234_347,-5704,-5385,270.41,27,Uturn,N,-5704,-5385,cluster234_347.xls,03112025,SR 3 @ 10th Street,WBU,Synchro_signal.csv,cluster234_347,WBU,263,108,WB,762
+cluster66_68_69/-5641/-4981,cluster66_68_69,-5641,-4981,337.88,34,thru,Y,-5641,-4981,,,,,Synchro_signal.csv,,,218,18,,774
+cluster66_68_69/-5641/-5038,cluster66_68_69,-5641,-5038,337.88,34,Uturn,Y,-5641,-5038,,,,,Synchro_signal.csv,,,218,39,,775
+cluster66_68_69/-5062/-4981,cluster66_68_69,-5062,-4981,1.59,0,thru,Y,-5062,-4981,,,,,Synchro_signal.csv,,,53,18,,776
+cluster66_68_69/-5381.386/-4983,cluster66_68_69,-5381.386,-4983,176.95,18,thru,Y,-5381.386,-4983,,,,,Synchro_signal.csv,,,104,19,,777
+cluster66_68_69/-5381.386/-5038,cluster66_68_69,-5381.386,-5038,176.95,18,left,Y,-5381.386,-5038,,,,,Synchro_signal.csv,,,104,39,,778
+cluster66_68_69/-5381.386/-4981,cluster66_68_69,-5381.386,-4981,176.95,18,Uturn,Y,-5381.386,-4981,,,,,Synchro_signal.csv,,,104,18,,779
+clusterJ11_J12/-5077/-5080.22,clusterJ11_J12,-5077,-5080.22,0.5,0,thru,Y,-5077,-5080.22,,,,,Synchro_signal.csv,,,60,63,,782
+clusterJ11_J12/-5077/-5079.23,clusterJ11_J12,-5077,-5079.23,0.5,0,thru,Y,-5077,-5079.23,,,,,Synchro_signal.csv,,,60,61,,783
+clusterJ56_J57_J58/-5036.67/-5034,clusterJ56_J57_J58,-5036.67,-5034,249.03,25,right,Y,-5036.67,-5034,,,,,Synchro_signal.csv,,,38,36,,792
+clusterJ56_J57_J58/-5036.67/-5035,clusterJ56_J57_J58,-5036.67,-5035,249.03,25,thru,Y,-5036.67,-5035,,,,,Synchro_signal.csv,,,38,37,,793
+cluster_123_124_125/-5481/-5046,cluster_123_124_125,-5481,-5046,340.72,34,right,N,-5481,-5046,cluster_123_124_125.xls,03112025,SR 3 @ US 278,NBR,Synchro_signal.csv,cluster_123_124_125,NBR,122,44,NB,801
+cluster_123_124_125/-5481/-5047,cluster_123_124_125,-5481,-5047,340.72,34,thru,N,-5481,-5047,cluster_123_124_125.xls,03112025,SR 3 @ US 278,NBT,Synchro_signal.csv,cluster_123_124_125,NBT,122,45,NB,802
+cluster_123_124_125/-5481/-5043,cluster_123_124_125,-5481,-5043,340.72,34,left,N,-5481,-5043,cluster_123_124_125.xls,03112025,SR 3 @ US 278,NBL,Synchro_signal.csv,cluster_123_124_125,NBL,122,43,NB,803
+cluster_123_124_125/-5481/-5628,cluster_123_124_125,-5481,-5628,340.72,34,Uturn,N,-5481,-5628,cluster_123_124_125.xls,03112025,SR 3 @ US 278,NBU,Synchro_signal.csv,cluster_123_124_125,NBU,122,211,NB,804
+cluster_123_124_125/-5409/-5046,cluster_123_124_125,-5409,-5046,84.8,8,thru,N,-5409,-5046,cluster_123_124_125.xls,03112025,SR 3 @ US 278,EBT,Synchro_signal.csv,cluster_123_124_125,EBT,118,44,EB,805
+cluster_123_124_125/-5409/-5047,cluster_123_124_125,-5409,-5047,84.8,8,left,N,-5409,-5047,cluster_123_124_125.xls,03112025,SR 3 @ US 278,EBL,Synchro_signal.csv,cluster_123_124_125,EBL,118,45,EB,806
+cluster_123_124_125/-5409/-5043,cluster_123_124_125,-5409,-5043,84.8,8,Uturn,N,-5409,-5043,cluster_123_124_125.xls,03112025,SR 3 @ US 278,EBU,Synchro_signal.csv,cluster_123_124_125,EBU,118,43,EB,807
+cluster_123_124_125/-5508/-5043,cluster_123_124_125,-5508,-5043,176.56,18,right,N,-5508,-5043,cluster_123_124_125.xls,03112025,SR 3 @ US 278,SBR,Synchro_signal.csv,cluster_123_124_125,SBR,138,43,SB,808
+cluster_123_124_125/-5508/-5628,cluster_123_124_125,-5508,-5628,176.56,18,thru,N,-5508,-5628,cluster_123_124_125.xls,03112025,SR 3 @ US 278,SBT,Synchro_signal.csv,cluster_123_124_125,SBT,138,211,SB,809
+cluster_123_124_125/-5096/-5047,cluster_123_124_125,-5096,-5047,262.59,26,right,N,-5096,-5047,cluster_123_124_125.xls,03112025,SR 3 @ US 278,WBR,Synchro_signal.csv,cluster_123_124_125,WBR,68,45,WB,796
+cluster_123_124_125/-5096/-5043,cluster_123_124_125,-5096,-5043,262.59,26,thru,N,-5096,-5043,cluster_123_124_125.xls,03112025,SR 3 @ US 278,WBT,Synchro_signal.csv,cluster_123_124_125,WBT,68,43,WB,798
+cluster_123_124_125/-5096/-5628,cluster_123_124_125,-5096,-5628,262.59,26,left,N,-5096,-5628,cluster_123_124_125.xls,03112025,SR 3 @ US 278,WBL,Synchro_signal.csv,cluster_123_124_125,WBL,68,211,WB,799
+cluster_123_124_125/-5096/-5046,cluster_123_124_125,-5096,-5046,262.59,26,Uturn,N,-5096,-5046,cluster_123_124_125.xls,03112025,SR 3 @ US 278,WBU,Synchro_signal.csv,cluster_123_124_125,WBU,68,44,WB,800
+cluster_189_191/-5073/-5793,cluster_189_191,-5073,-5793,2.01,0,right,Y,-5073,-5793,,,,,Synchro_signal.csv,,,59,269,,810
+cluster_189_191/-5073/-5792,cluster_189_191,-5073,-5792,2.01,0,thru,Y,-5073,-5792,,,,,Synchro_signal.csv,,,59,268,,811
+cluster_33_81_82/-5656.21/-4995,cluster_33_81_82,-5656.21,-4995,0.38,0,right,Y,-5656.21,-4995,,,,,Synchro_signal.csv,,,229,26,,815
+cluster_33_81_82/-5656.21/-4998,cluster_33_81_82,-5656.21,-4998,0.38,0,thru,Y,-5656.21,-4998,,,,,Synchro_signal.csv,,,229,27,,816
+cluster_33_81_82/-5053/-5205,cluster_33_81_82,-5053,-5205,181.09,18,thru,Y,-5053,-5205,,,,,Synchro_signal.csv,,,49,80,,817
+cluster_33_81_82/-5053/-4995,cluster_33_81_82,-5053,-4995,181.09,18,left,Y,-5053,-4995,,,,,Synchro_signal.csv,,,49,26,,818
+cluster_33_81_82/-5053/-4998,cluster_33_81_82,-5053,-4998,181.09,18,Uturn,Y,-5053,-4998,,,,,Synchro_signal.csv,,,49,27,,819
+cluster_33_81_82/-4950/-4998,cluster_33_81_82,-4950,-4998,270.56,27,right,Y,-4950,-4998,,,,,Synchro_signal.csv,,,7,27,,812
+cluster_33_81_82/-4950/-5205,cluster_33_81_82,-4950,-5205,270.56,27,left,Y,-4950,-5205,,,,,Synchro_signal.csv,,,7,80,,813
+cluster_33_81_82/-4950/-4995,cluster_33_81_82,-4950,-4995,270.56,27,Uturn,Y,-4950,-4995,,,,,Synchro_signal.csv,,,7,26,,814
+cluster_61_62_71_76/-5069.43/-4985,cluster_61_62_71_76,-5069.43,-4985,0.55,0,right,N,-5069.43,-4985,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,NBR,Synchro_signal.csv,cluster_61_62_71_76,NBR,57,21,NB,824
+cluster_61_62_71_76/-5069.43/-4988,cluster_61_62_71_76,-5069.43,-4988,0.55,0,thru,N,-5069.43,-4988,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,NBT,Synchro_signal.csv,cluster_61_62_71_76,NBT,57,23,NB,825
+cluster_61_62_71_76/-5069.43/-5648,cluster_61_62_71_76,-5069.43,-5648,0.55,0,left,N,-5069.43,-5648,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,NBL,Synchro_signal.csv,cluster_61_62_71_76,NBL,57,223,NB,826
+cluster_61_62_71_76/-5069.43/-4979,cluster_61_62_71_76,-5069.43,-4979,0.55,0,Uturn,N,-5069.43,-4979,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,NBU,Synchro_signal.csv,cluster_61_62_71_76,NBU,57,16,NB,827
+cluster_61_62_71_76/-5382/-4979,cluster_61_62_71_76,-5382,-4979,72.1,7,right,N,-5382,-4979,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,EBR,Synchro_signal.csv,cluster_61_62_71_76,EBR,105,16,EB,828
+cluster_61_62_71_76/-5382/-4985,cluster_61_62_71_76,-5382,-4985,72.1,7,thru,N,-5382,-4985,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,EBT,Synchro_signal.csv,cluster_61_62_71_76,EBT,105,21,EB,829
+cluster_61_62_71_76/-5382/-4988,cluster_61_62_71_76,-5382,-4988,72.1,7,left,N,-5382,-4988,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,EBL,Synchro_signal.csv,cluster_61_62_71_76,EBL,105,23,EB,830
+cluster_61_62_71_76/-5382/-5648,cluster_61_62_71_76,-5382,-5648,72.1,7,Uturn,N,-5382,-5648,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,EBU,Synchro_signal.csv,cluster_61_62_71_76,EBU,105,223,EB,831
+cluster_61_62_71_76/-5542/-5648,cluster_61_62_71_76,-5542,-5648,180.74,18,right,N,-5542,-5648,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,SBR,Synchro_signal.csv,cluster_61_62_71_76,SBR,165,223,SB,832
+cluster_61_62_71_76/-5542/-4979,cluster_61_62_71_76,-5542,-4979,180.74,18,thru,N,-5542,-4979,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,SBT,Synchro_signal.csv,cluster_61_62_71_76,SBT,165,16,SB,833
+cluster_61_62_71_76/-5542/-4985,cluster_61_62_71_76,-5542,-4985,180.74,18,left,N,-5542,-4985,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,SBL,Synchro_signal.csv,cluster_61_62_71_76,SBL,165,21,SB,834
+cluster_61_62_71_76/-5542/-4988,cluster_61_62_71_76,-5542,-4988,180.74,18,Uturn,N,-5542,-4988,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,SBU,Synchro_signal.csv,cluster_61_62_71_76,SBU,165,23,SB,835
+cluster_61_62_71_76/-5035/-4988,cluster_61_62_71_76,-5035,-4988,249.61,25,right,N,-5035,-4988,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,WBR,Synchro_signal.csv,cluster_61_62_71_76,WBR,37,23,WB,820
+cluster_61_62_71_76/-5035/-5648,cluster_61_62_71_76,-5035,-5648,249.61,25,thru,N,-5035,-5648,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,WBT,Synchro_signal.csv,cluster_61_62_71_76,WBT,37,223,WB,821
+cluster_61_62_71_76/-5035/-4979,cluster_61_62_71_76,-5035,-4979,249.61,25,left,N,-5035,-4979,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,WBL,Synchro_signal.csv,cluster_61_62_71_76,WBL,37,16,WB,822
+cluster_61_62_71_76/-5035/-4985,cluster_61_62_71_76,-5035,-4985,249.61,25,Uturn,N,-5035,-4985,cluster_61_62_71_76.xls,03112025,SR 3 @ 17th Street,WBU,Synchro_signal.csv,cluster_61_62_71_76,WBU,37,21,WB,823
+cluster_78_79/-5529/-5533,cluster_78_79,-5529,-5533,0.73,0,right,N,-5529,-5533,cluster_78_79.xls,03112025,SR 3 @ ML King Jr Drive,NBR,Synchro_signal.csv,cluster_78_79,NBR,151,155,NB,840
+cluster_78_79/-5529/-5535,cluster_78_79,-5529,-5535,0.73,0,thru,N,-5529,-5535,cluster_78_79.xls,03112025,SR 3 @ ML King Jr Drive,NBT,Synchro_signal.csv,cluster_78_79,NBT,151,157,NB,841
+cluster_78_79/-5023.145/-5534,cluster_78_79,-5023.145,-5534,90.9,9,right,N,-5023.145,-5534,cluster_78_79.xls,03112025,SR 3 @ ML King Jr Drive,EBR,Synchro_signal.csv,cluster_78_79,EBR,34,156,EB,842
+cluster_78_79/-5023.145/-5535,cluster_78_79,-5023.145,-5535,90.9,9,left,N,-5023.145,-5535,cluster_78_79.xls,03112025,SR 3 @ ML King Jr Drive,EBL,Synchro_signal.csv,cluster_78_79,EBL,34,157,EB,843
+cluster_78_79/-5023.145/-4994,cluster_78_79,-5023.145,-4994,90.9,9,Uturn,N,-5023.145,-4994,cluster_78_79.xls,03112025,SR 3 @ ML King Jr Drive,EBU,Synchro_signal.csv,cluster_78_79,EBU,34,25,EB,844
+cluster_78_79/-5538.145/-4994,cluster_78_79,-5538.145,-4994,180.5,18,right,N,-5538.145,-4994,cluster_78_79.xls,03112025,SR 3 @ ML King Jr Drive,SBR,Synchro_signal.csv,cluster_78_79,SBR,161,25,SB,845
+cluster_78_79/-5538.145/-5534,cluster_78_79,-5538.145,-5534,180.5,18,thru,N,-5538.145,-5534,cluster_78_79.xls,03112025,SR 3 @ ML King Jr Drive,SBT,Synchro_signal.csv,cluster_78_79,SBT,161,156,SB,846
+cluster_78_79/-5538.145/-5533,cluster_78_79,-5538.145,-5533,180.5,18,left,N,-5538.145,-5533,cluster_78_79.xls,03112025,SR 3 @ ML King Jr Drive,SBL,Synchro_signal.csv,cluster_78_79,SBL,161,155,SB,847
+cluster_78_79/-5538.145/-5535,cluster_78_79,-5538.145,-5535,180.5,18,Uturn,N,-5538.145,-5535,cluster_78_79.xls,03112025,SR 3 @ ML King Jr Drive,SBU,Synchro_signal.csv,cluster_78_79,SBU,161,157,SB,848
+cluster_78_79/-5433/-5535,cluster_78_79,-5433,-5535,269.71,27,right,N,-5433,-5535,cluster_78_79.xls,03112025,SR 3 @ ML King Jr Drive,WBR,Synchro_signal.csv,cluster_78_79,WBR,119,157,WB,836
+cluster_78_79/-5433/-4994,cluster_78_79,-5433,-4994,269.71,27,thru,N,-5433,-4994,cluster_78_79.xls,03112025,SR 3 @ ML King Jr Drive,WBT,Synchro_signal.csv,cluster_78_79,WBT,119,25,WB,837
+cluster_78_79/-5433/-5534,cluster_78_79,-5433,-5534,269.71,27,left,N,-5433,-5534,cluster_78_79.xls,03112025,SR 3 @ ML King Jr Drive,WBL,Synchro_signal.csv,cluster_78_79,WBL,119,156,WB,838
+cluster_78_79/-5433/-5533,cluster_78_79,-5433,-5533,269.71,27,Uturn,N,-5433,-5533,cluster_78_79.xls,03112025,SR 3 @ ML King Jr Drive,WBU,Synchro_signal.csv,cluster_78_79,WBU,119,155,WB,839
+cluster_87_90/-5490/-5003,cluster_87_90,-5490,-5003,0.13,0,right,N,-5490,-5003,cluster_87_90.xls,03112025,SR 3 @ I-75 NB,NBR,Synchro_signal.csv,cluster_87_90,NBR,124,33,NB,850
+cluster_87_90/-5490/-5515,cluster_87_90,-5490,-5515,0.13,0,thru,N,-5490,-5515,cluster_87_90.xls,03112025,SR 3 @ I-75 NB,NBT,Synchro_signal.csv,cluster_87_90,NBT,124,141,NB,851
+cluster_87_90/-5701/-5002,cluster_87_90,-5701,-5002,180.71,18,thru,N,-5701,-5002,cluster_87_90.xls,03112025,SR 3 @ I-75 NB,SBT,Synchro_signal.csv,cluster_87_90,SBT,262,32,SB,852
+cluster_87_90/-5701/-5003,cluster_87_90,-5701,-5003,180.71,18,left,N,-5701,-5003,cluster_87_90.xls,03112025,SR 3 @ I-75 NB,SBL,Synchro_signal.csv,cluster_87_90,SBL,262,33,SB,853
+cluster_87_90/-5701/-5515,cluster_87_90,-5701,-5515,180.71,18,Uturn,N,-5701,-5515,cluster_87_90.xls,03112025,SR 3 @ I-75 NB,SBU,Synchro_signal.csv,cluster_87_90,SBU,262,141,SB,854
+cluster_87_90/-5102/-5002,cluster_87_90,-5102,-5002,268.24,27,left,N,-5102,-5002,cluster_87_90.xls,03112025,SR 3 @ I-75 NB,WBL,Synchro_signal.csv,cluster_87_90,WBL,71,32,WB,849

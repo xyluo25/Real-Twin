@@ -1,0 +1,35 @@
+{
+  "dataset": "rt_university_california_irvine",
+  "links": 524,
+  "movements": 836,
+  "controllers": 24,
+  "entry_intervals": 284,
+  "turn_intervals": 3344,
+  "aimsun_rate_errors": 0,
+  "aimsun_turn_errors": 0,
+  "aimsun_offset_errors": 0,
+  "vissim_model": true,
+  "vissim_rate_errors": 0,
+  "vissim_turn_errors": 0,
+  "vissim_offset_errors": 0,
+  "restored_uturns": 0,
+  "sumo_turn_errors": 0,
+  "sumo_offset_errors": 0,
+  "conditioned_decisions": 4,
+  "conditioned_turn_intervals": 32,
+  "lane_pairs": 1541,
+  "road_pairs": 1010,
+  "routes": 830,
+  "routes_aligned": 78,
+  "path_sections_aligned": 78,
+  "vissim_stationary_last_quarter_vehicle_seconds": {
+    "before": {
+      "-11183": 900.0,
+      "-11887.141": 13500.0
+    },
+    "after": {
+      "-11183": 900.0,
+      "-11887.141": 13500.0
+    }
+  }
+}

@@ -1,0 +1,7 @@
+dataset,simulator,seconds,seed,requested,entered,exited,inside,waiting_to_enter,vehicle_km,vehicle_hours,network_kmh,teleports,collisions,braking,not_attempted,run,run_start,run_end,step_seconds,missed_turns,lost_in,lost_out,removed,missed_connector,lane_change_timeout,crossed_entry_counter,crossed_comparable_boundary,comparable_entries,crossed_original_boundary
+rt_chattanooga_mlk,SUMO,3600,812,4020,4020,3960,60,0,1396.712,74.7216,18.69,0,0,2,0,before,08:00,09:00,0.1,,,,,,,,,,
+rt_chattanooga_mlk,SUMO,3600,812,4020,4020,3960,60,0,1396.712,74.7216,18.69,0,0,2,0,after,08:00,09:00,0.1,,,,,,,,,,
+rt_chattanooga_mlk,Aimsun,3600,812,4020,4063,4014,49,0,1423.493,69.4345,20.5,,,,,before,08:00,09:00,0.1,0,0,0,,,,,,,
+rt_chattanooga_mlk,Aimsun,3600,812,4020,4063,4016,47,0,1408.356,69.1748,20.36,,,,,after,08:00,09:00,0.1,0,0,0,,,,,,,
+rt_chattanooga_mlk,Vissim,3600,812,4020,4018,3934,70,2,1422.064,85.2112,16.69,,,,,before,08:00,09:00,0.1,,,,14,0,14,4017,4017,34,
+rt_chattanooga_mlk,Vissim,3600,812,4020,4018,3933,71,2,1492.456,85.9394,17.37,,,,,after,08:00,09:00,0.1,,,,14,0,14,4017,4014,34,4014

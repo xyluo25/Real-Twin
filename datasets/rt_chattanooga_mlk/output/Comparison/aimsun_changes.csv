@@ -1,0 +1,1 @@
+MovementID,FromLinkID,ToLinkID,Turn,ApproachHasData,LengthMetres,SpeedLimitMetresPerSecond,FreeFlowSeconds,ApproachLanes,AimsunOriginLaneMin,AimsunOriginLaneMax,TurnCountBefore,TurnCountAfter,MissedBefore,MissedAfter,Change

@@ -1,0 +1,7 @@
+dataset,simulator,seconds,seed,requested,entered,exited,inside,waiting_to_enter,vehicle_km,vehicle_hours,network_kmh,teleports,collisions,braking,not_attempted,run,run_start,run_end,step_seconds,missed_turns,lost_in,lost_out,removed,missed_connector,lane_change_timeout,crossed_entry_counter,crossed_comparable_boundary,comparable_entries,crossed_original_boundary
+rt_phoenix,SUMO,3600,812,9843,9431,9169,262,412,7322.181,259.6707,28.2,2,0,8,0,before,08:00,09:00,0.1,,,,,,,,,,
+rt_phoenix,SUMO,3600,812,9843,9431,9169,262,412,7322.181,259.6707,28.2,2,0,8,0,after,08:00,09:00,0.1,,,,,,,,,,
+rt_phoenix,Aimsun,3600,812,9843,9904,9710,194,0,6965.597,202.8406,34.34,,,,,before,08:00,09:00,0.1,2,0,0,,,,,,,
+rt_phoenix,Aimsun,3600,812,9843,9904,9718,186,0,7065.679,196.9459,35.88,,,,,after,08:00,09:00,0.1,0,0,0,,,,,,,
+rt_phoenix,Vissim,3600,812,9843,9499,9186,264,344,6756.34,258.0623,26.18,,,,,before,08:00,09:00,0.1,,,,49,1,48,9499,7784,65,
+rt_phoenix,Vissim,3600,812,9843,9643,9318,309,200,7183.498,287.6429,24.97,,,,,after,08:00,09:00,0.1,,,,16,0,16,9642,7901,65,9613

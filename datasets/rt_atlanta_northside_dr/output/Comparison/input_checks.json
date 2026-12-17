@@ -1,0 +1,36 @@
+{
+  "dataset": "rt_atlanta_northside_dr",
+  "links": 286,
+  "movements": 439,
+  "controllers": 22,
+  "entry_intervals": 220,
+  "turn_intervals": 1756,
+  "aimsun_rate_errors": 0,
+  "aimsun_turn_errors": 0,
+  "aimsun_offset_errors": 0,
+  "vissim_model": true,
+  "vissim_rate_errors": 0,
+  "vissim_turn_errors": 0,
+  "vissim_offset_errors": 0,
+  "restored_uturns": 3,
+  "sumo_turn_errors": 0,
+  "sumo_offset_errors": 0,
+  "conditioned_decisions": 2,
+  "conditioned_turn_intervals": 20,
+  "lane_pairs": 796,
+  "road_pairs": 518,
+  "routes": 432,
+  "routes_aligned": 10,
+  "path_sections_aligned": 10,
+  "vissim_stationary_last_quarter_vehicle_seconds": {
+    "before": {
+      "-5549": 900.0,
+      "-5106.12": 6300.0,
+      "-4952": 6300.0
+    },
+    "after": {
+      "-5549": 900.0,
+      "-5106.12": 6300.0
+    }
+  }
+}

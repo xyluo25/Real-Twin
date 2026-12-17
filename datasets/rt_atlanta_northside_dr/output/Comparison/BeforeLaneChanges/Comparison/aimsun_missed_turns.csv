@@ -1,0 +1,5 @@
+MovementID,FromLinkID,ToLinkID,Turn,NativeTurning,TurnCount,Missed,Lost
+267/-5239.22/-5676,-5239.22,-5676,left,2293,319,2,0
+clusterJ11_J12/-5077/-5080.22,-5077,-5080.22,thru,2164,262,1,0
+267/-5239.22/-5675,-5239.22,-5675,right,2295,327,1,0
+83/-5567/-5054,-5567,-5054,left,2527,140,1,0

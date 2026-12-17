@@ -1,0 +1,14 @@
+NativeDecision,Route,Reason,NativeLink,LinkID,MovementID,FromLinkID,ToLinkID,ApproachHasData,UsesLaneFormula,ApproachLengthMetres,ApproachLanes,RemovedBefore,RemovedAfter,Change,AlignedRoute,BeforeNextConnector,BeforeAllowedLanes,BeforeDecisionHere,BeforeDistanceMetres,AfterNextConnector,AfterAllowedLanes,AfterDecisionHere,AfterDistanceMetres
+61,4,Lane change timeout,88,-124517.50,D4466/-124517.50/-117135,-124517.50,-117135,True,False,229.77,3,32,34,2,False,10145,1,False,30.027,10145,1,False,30.027
+38,1,Lane change timeout,81,-121606,D4448/-121606/-119896,-121606,-119896,True,False,117.19,3,29,33,4,False,10125,1,True,99.152,10125,1,False,102.482
+52,2,Lane change timeout,16,-112788.312,D4463/-112788.312/-118821,-112788.312,-118821,True,False,43.13,4,9,7,-2,False,10031,2 3,False,23.812,10031,2 3,False,23.812
+30,4,Lane change timeout,79,-121333,D4425/-121333/-119884,-121333,-119884,True,False,127.14,3,7,7,0,False,10119,3,True,99.135,10119,3,True,99.135
+38,3,Lane change timeout,81,-121606,D4448/-121606/-119898,-121606,-119898,True,False,117.19,3,15,3,-12,False,10126,2,True,99.152,10126,2,False,102.482
+52,3,Lane change timeout,16,-112788.312,D4463/-112788.312/-118822,-112788.312,-118822,True,False,43.13,4,0,3,3,False,10030,1,False,23.812,10030,1,False,23.812
+38,4,Lane change timeout,81,-121606,D4448/-121606/-T12,-121606,-T12,True,False,117.19,3,4,2,-2,False,10127,3,True,99.152,10127,3,False,102.482
+32,3,Lane change timeout,95,-125221.102,D4425/-125221.102/-119883,-125221.102,-119883,True,False,240.02,4,2,2,0,False,10166,4,False,25.613,10166,4,False,25.613
+22,2,Lane change timeout,83,-123851.77,D4414/-123851.77/-119002,-123851.77,-119002,True,False,42.14,3,1,1,0,False,10134,3,False,25.085,10134,3,False,25.085
+60,3,Lane change timeout,17,-115064,D4466/-115064/-117135,-115064,-117135,True,False,46.24,3,1,1,0,False,10034,1 2,True,11.77,10034,1 2,True,11.77
+61,1,Lane change timeout,88,-124517.50,D4466/-124517.50/-117132,-124517.50,-117132,True,False,229.77,3,1,1,0,False,10147,3,False,30.027,10147,3,False,30.027
+17,3,Lane change timeout,30,-117064.516,D4405/-117064.516/-117061,-117064.516,-117061,True,False,77.2,4,8,0,-8,True,10057,3 4,False,38.554,10057,3 4,False,38.554
+39,4,Lane change timeout,92,-124690,D4448/-124690/-T12,-124690,-T12,True,False,99.43,3,1,0,-1,False,10155,1,True,72.825,10155,1,False,76.155

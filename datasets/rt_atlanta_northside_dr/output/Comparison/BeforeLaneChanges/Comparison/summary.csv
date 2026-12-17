@@ -1,0 +1,6 @@
+dataset,simulator,seconds,seed,requested,entered,exited,inside,waiting_to_enter,vehicle_km,vehicle_hours,network_kmh,teleports,collisions,braking,not_attempted,run,missed_turns,lost_in,lost_out,removed,missed_connector,lane_change_timeout
+rt_atlanta_northside_dr,SUMO,3600,812,9109,8898,8695,203,210,5147.513,199.8489,25.76,23,0,8,1,before,,,,,,
+rt_atlanta_northside_dr,SUMO,3600,812,9109,9023,8821,202,85,5231.561,188.1836,27.8,10,0,7,1,final,,,,,,
+rt_atlanta_northside_dr,Aimsun,3600,812,9109,8782,8594,188,375,4999.9,184.9357,27.04,,,,,before,2,0,0,,,
+rt_atlanta_northside_dr,Aimsun,3600,812,9109,8782,8584,198,375,4985.985,180.5343,27.62,,,,,final,5,0,0,,,
+rt_atlanta_northside_dr,Vissim,3600,812,9109,7674,6825,524,1435,3987.775,404.3503,9.86,,,,,final,,,,325,64,261

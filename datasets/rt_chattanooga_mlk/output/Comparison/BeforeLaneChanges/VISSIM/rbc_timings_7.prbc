@@ -1,0 +1,146 @@
+{
+  "Controller": {
+    "ExecutionFrequency": 10,
+    "OffsetReference": "LeadingStartOfGreen",
+    "PatternSchedule": {
+      "PatternScheduleItems": [
+        {
+          "Pattern": 1,
+          "StartTime": 0
+        }
+      ]
+    },
+    "Patterns": [
+      {
+        "CycleLength": 1080,
+        "ID": 1,
+        "MaxGreenMode": "InhibitMaxGreen",
+        "Offset": 840,
+        "PedestrianSignalGroupsInPattern": [],
+        "PermissiveMode": "SingleBand",
+        "UseExplicitForceOffs": false,
+        "UseExplicitPermissivePeriods": false,
+        "VehicleSignalGroupsInPattern": [
+          {
+            "Coordinated": true,
+            "ForceOff": 0,
+            "InhibitMaxGreen": true,
+            "Lead": false,
+            "MaxRecall": false,
+            "MinRecall": false,
+            "OverridingMaxGreen": 0,
+            "OverridingMinGreen": 0,
+            "OverridingVehExtension": 0,
+            "PermissivePeriodEnd": 0,
+            "PermissivePeriodStart": 0,
+            "Split": 780,
+            "UseMaxGreen2": false,
+            "UseMaxGreen3": false,
+            "VehicleSignalGroup": 2
+          },
+          {
+            "Coordinated": false,
+            "ForceOff": 0,
+            "InhibitMaxGreen": true,
+            "Lead": false,
+            "MaxRecall": false,
+            "MinRecall": false,
+            "OverridingMaxGreen": 0,
+            "OverridingMinGreen": 0,
+            "OverridingVehExtension": 0,
+            "PermissivePeriodEnd": 0,
+            "PermissivePeriodStart": 0,
+            "Split": 300,
+            "UseMaxGreen2": false,
+            "UseMaxGreen3": false,
+            "VehicleSignalGroup": 4
+          }
+        ]
+      }
+    ],
+    "PedestrianDetectors": [],
+    "PedestrianSignalGroups": [],
+    "Sequence": {
+      "BarrierGroups": [
+        {
+          "RingGroups": [
+            {
+              "VehicleSignalGroups": [
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "RingGroups": [
+            {
+              "VehicleSignalGroups": [
+                4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "VehicleDetectors": [
+      {
+        "CalledSGs": [
+          2
+        ],
+        "ExtendedSGs": [
+          2
+        ],
+        "ID": 2
+      },
+      {
+        "CalledSGs": [
+          4
+        ],
+        "ExtendedSGs": [
+          4
+        ],
+        "ID": 4
+      }
+    ],
+    "VehicleOverlapSignalGroups": [],
+    "VehicleSignalGroups": [
+      {
+        "DualEntry": true,
+        "ID": 2,
+        "MaxGreen1": 731,
+        "MaxGreen2": 0,
+        "MaxGreen3": 0,
+        "MaxRecall": false,
+        "MinGreen": 100,
+        "MinRecall": false,
+        "Name": "2",
+        "RedClearance": 11,
+        "StartUp": true,
+        "VehExtension": 10,
+        "Yellow": 38
+      },
+      {
+        "DualEntry": true,
+        "ID": 4,
+        "MaxGreen1": 247,
+        "MaxGreen2": 0,
+        "MaxGreen3": 0,
+        "MaxRecall": false,
+        "MinGreen": 150,
+        "MinRecall": false,
+        "Name": "4",
+        "RedClearance": 15,
+        "StartUp": false,
+        "VehExtension": 10,
+        "Yellow": 38
+      }
+    ]
+  },
+  "FormatVersion": [
+    1,
+    1
+  ],
+  "GUI": {
+    "Notes": "RealTwin: OpenDRIVE junction 7, Synchro INTID 7 -- Junction 7"
+  }
+}

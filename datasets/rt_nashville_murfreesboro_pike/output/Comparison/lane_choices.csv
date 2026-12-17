@@ -1,0 +1,1 @@
+NativeDecision,Route,MovementID,FromLinkID,ToLinkID,Lanes,AllowedNativeLanes,DistanceToConnectorMetres,EmergencyStopDistanceMetres,Formula,FirstConnector,VehicleMetresBefore,VehicleMetresAfter

@@ -1,0 +1,7 @@
+dataset,simulator,seconds,seed,requested,entered,exited,inside,waiting_to_enter,vehicle_km,vehicle_hours,network_kmh,teleports,collisions,braking,not_attempted,run,run_start,run_end,step_seconds,missed_turns,lost_in,lost_out,removed,missed_connector,lane_change_timeout,crossed_entry_counter,crossed_comparable_boundary,comparable_entries,crossed_original_boundary
+rt_chicago_roosevelt,SUMO,3600,812,3639,3639,3597,42,0,1431.659,52.1654,27.44,0,0,1,0,before,08:00,09:00,0.1,,,,,,,,,,
+rt_chicago_roosevelt,SUMO,3600,812,3639,3639,3597,42,0,1431.659,52.1654,27.44,0,0,1,0,after,08:00,09:00,0.1,,,,,,,,,,
+rt_chicago_roosevelt,Aimsun,3600,812,3639,3587,3556,31,0,1510.019,47.6579,31.68,,,,,before,08:00,09:00,0.1,42,0,0,,,,,,,
+rt_chicago_roosevelt,Aimsun,3600,812,3639,3587,3549,38,0,1465.33,47.3456,30.95,,,,,after,08:00,09:00,0.1,24,0,0,,,,,,,
+rt_chicago_roosevelt,Vissim,3600,812,3639,3638,3486,72,1,1610.957,73.3913,21.95,,,,,before,08:00,09:00,0.1,,,,80,76,4,3636,2299,25,
+rt_chicago_roosevelt,Vissim,3600,812,3639,3638,3558,80,1,1805.751,75.8019,23.82,,,,,after,08:00,09:00,0.1,,,,0,0,0,3636,2299,25,3624

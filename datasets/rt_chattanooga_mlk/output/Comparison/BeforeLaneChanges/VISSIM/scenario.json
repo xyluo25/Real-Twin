@@ -1,0 +1,8385 @@
+{
+  "network_name": "chattanooga_mlk",
+  "xodr_path": "chattanooga_mlk.xodr",
+  "sim_start_time": 28800,
+  "sim_end_time": 32400,
+  "vehicle_inputs": [
+    {
+      "link_no": 1,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge --19495312"
+    },
+    {
+      "link_no": 2,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge --19507201#4"
+    },
+    {
+      "link_no": 12,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -1156343693#1"
+    },
+    {
+      "link_no": 18,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -1156343815"
+    },
+    {
+      "link_no": 24,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -1156343858#0"
+    },
+    {
+      "link_no": 40,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19505254"
+    },
+    {
+      "link_no": 43,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19507616#1"
+    },
+    {
+      "link_no": 45,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19510583#1"
+    },
+    {
+      "link_no": 46,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19513017#1"
+    },
+    {
+      "link_no": 65,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -582913873#1"
+    },
+    {
+      "link_no": 81,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -861104702#3_g"
+    },
+    {
+      "link_no": 127,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19492933"
+    },
+    {
+      "link_no": 130,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19509553#0"
+    },
+    {
+      "link_no": 133,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19513017#2"
+    },
+    {
+      "link_no": 134,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19513659#0"
+    },
+    {
+      "link_no": 138,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_395353137#0"
+    },
+    {
+      "link_no": 149,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_861104699#1"
+    },
+    {
+      "link_no": 85,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 588.0,
+      "count": 147,
+      "name": "MLK Blvd - Bailey Ave and Central Ave"
+    },
+    {
+      "link_no": 126,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 172.0,
+      "count": 43,
+      "name": "MLK Blvd - Bailey Ave and Central Ave"
+    },
+    {
+      "link_no": 28,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 124.0,
+      "count": 31,
+      "name": "MLK Blvd and Broad St"
+    },
+    {
+      "link_no": 59,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 344.0,
+      "count": 86,
+      "name": "MLK Blvd and Broad St"
+    },
+    {
+      "link_no": 49,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 60.0,
+      "count": 15,
+      "name": "MLK Blvd and Carter/Chestnut St"
+    },
+    {
+      "link_no": 148,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 144.0,
+      "count": 36,
+      "name": "MLK Blvd and Carter/Chestnut St"
+    },
+    {
+      "link_no": 86,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 64.0,
+      "count": 16,
+      "name": "MLK Blvd and Douglas St"
+    },
+    {
+      "link_no": 104,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 36.0,
+      "count": 9,
+      "name": "MLK Blvd and Douglas St"
+    },
+    {
+      "link_no": 140,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 216.0,
+      "count": 54,
+      "name": "MLK Blvd and Georgia Ave"
+    },
+    {
+      "link_no": 117,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 20.0,
+      "count": 5,
+      "name": "MLK Blvd and Lindsay St"
+    },
+    {
+      "link_no": 91,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 36.0,
+      "count": 9,
+      "name": "MLK Blvd and Magnolia St"
+    },
+    {
+      "link_no": 110,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 28.0,
+      "count": 7,
+      "name": "MLK Blvd and Magnolia St"
+    },
+    {
+      "link_no": 30,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 384.0,
+      "count": 96,
+      "name": "MLK Blvd and Market St"
+    },
+    {
+      "link_no": 97,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 312.0,
+      "count": 78,
+      "name": "MLK Blvd and Market St"
+    },
+    {
+      "link_no": 68,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 16.0,
+      "count": 4,
+      "name": "MLK Blvd and Peeples St"
+    },
+    {
+      "link_no": 37,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 692.0,
+      "count": 173,
+      "name": "MLK Blvd and Pine St"
+    },
+    {
+      "link_no": 56,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 940.0,
+      "count": 235,
+      "name": "MLK Blvd and Pine St"
+    },
+    {
+      "link_no": 1,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge --19495312"
+    },
+    {
+      "link_no": 2,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge --19507201#4"
+    },
+    {
+      "link_no": 12,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -1156343693#1"
+    },
+    {
+      "link_no": 18,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -1156343815"
+    },
+    {
+      "link_no": 24,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -1156343858#0"
+    },
+    {
+      "link_no": 40,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19505254"
+    },
+    {
+      "link_no": 43,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19507616#1"
+    },
+    {
+      "link_no": 45,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19510583#1"
+    },
+    {
+      "link_no": 46,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19513017#1"
+    },
+    {
+      "link_no": 65,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -582913873#1"
+    },
+    {
+      "link_no": 81,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -861104702#3_g"
+    },
+    {
+      "link_no": 127,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19492933"
+    },
+    {
+      "link_no": 130,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19509553#0"
+    },
+    {
+      "link_no": 133,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19513017#2"
+    },
+    {
+      "link_no": 134,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19513659#0"
+    },
+    {
+      "link_no": 138,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_395353137#0"
+    },
+    {
+      "link_no": 149,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_861104699#1"
+    },
+    {
+      "link_no": 85,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 444.0,
+      "count": 111,
+      "name": "MLK Blvd - Bailey Ave and Central Ave"
+    },
+    {
+      "link_no": 126,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 256.0,
+      "count": 64,
+      "name": "MLK Blvd - Bailey Ave and Central Ave"
+    },
+    {
+      "link_no": 28,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 252.0,
+      "count": 63,
+      "name": "MLK Blvd and Broad St"
+    },
+    {
+      "link_no": 59,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 308.0,
+      "count": 77,
+      "name": "MLK Blvd and Broad St"
+    },
+    {
+      "link_no": 49,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 80.0,
+      "count": 20,
+      "name": "MLK Blvd and Carter/Chestnut St"
+    },
+    {
+      "link_no": 148,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 156.0,
+      "count": 39,
+      "name": "MLK Blvd and Carter/Chestnut St"
+    },
+    {
+      "link_no": 86,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 84.0,
+      "count": 21,
+      "name": "MLK Blvd and Douglas St"
+    },
+    {
+      "link_no": 104,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 44.0,
+      "count": 11,
+      "name": "MLK Blvd and Douglas St"
+    },
+    {
+      "link_no": 140,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 152.0,
+      "count": 38,
+      "name": "MLK Blvd and Georgia Ave"
+    },
+    {
+      "link_no": 117,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 16.0,
+      "count": 4,
+      "name": "MLK Blvd and Lindsay St"
+    },
+    {
+      "link_no": 91,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 12.0,
+      "count": 3,
+      "name": "MLK Blvd and Magnolia St"
+    },
+    {
+      "link_no": 110,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 12.0,
+      "count": 3,
+      "name": "MLK Blvd and Magnolia St"
+    },
+    {
+      "link_no": 30,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 424.0,
+      "count": 106,
+      "name": "MLK Blvd and Market St"
+    },
+    {
+      "link_no": 97,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 412.0,
+      "count": 103,
+      "name": "MLK Blvd and Market St"
+    },
+    {
+      "link_no": 68,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 16.0,
+      "count": 4,
+      "name": "MLK Blvd and Peeples St"
+    },
+    {
+      "link_no": 37,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 716.0,
+      "count": 179,
+      "name": "MLK Blvd and Pine St"
+    },
+    {
+      "link_no": 56,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 1068.0,
+      "count": 267,
+      "name": "MLK Blvd and Pine St"
+    },
+    {
+      "link_no": 1,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge --19495312"
+    },
+    {
+      "link_no": 2,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge --19507201#4"
+    },
+    {
+      "link_no": 12,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -1156343693#1"
+    },
+    {
+      "link_no": 18,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -1156343815"
+    },
+    {
+      "link_no": 24,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -1156343858#0"
+    },
+    {
+      "link_no": 40,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19505254"
+    },
+    {
+      "link_no": 43,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19507616#1"
+    },
+    {
+      "link_no": 45,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19510583#1"
+    },
+    {
+      "link_no": 46,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19513017#1"
+    },
+    {
+      "link_no": 65,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -582913873#1"
+    },
+    {
+      "link_no": 81,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -861104702#3_g"
+    },
+    {
+      "link_no": 127,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19492933"
+    },
+    {
+      "link_no": 130,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19509553#0"
+    },
+    {
+      "link_no": 133,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19513017#2"
+    },
+    {
+      "link_no": 134,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19513659#0"
+    },
+    {
+      "link_no": 138,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_395353137#0"
+    },
+    {
+      "link_no": 149,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_861104699#1"
+    },
+    {
+      "link_no": 85,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 400.0,
+      "count": 100,
+      "name": "MLK Blvd - Bailey Ave and Central Ave"
+    },
+    {
+      "link_no": 126,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 264.0,
+      "count": 66,
+      "name": "MLK Blvd - Bailey Ave and Central Ave"
+    },
+    {
+      "link_no": 28,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 216.0,
+      "count": 54,
+      "name": "MLK Blvd and Broad St"
+    },
+    {
+      "link_no": 59,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 228.0,
+      "count": 57,
+      "name": "MLK Blvd and Broad St"
+    },
+    {
+      "link_no": 49,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 68.0,
+      "count": 17,
+      "name": "MLK Blvd and Carter/Chestnut St"
+    },
+    {
+      "link_no": 148,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 164.0,
+      "count": 41,
+      "name": "MLK Blvd and Carter/Chestnut St"
+    },
+    {
+      "link_no": 86,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 64.0,
+      "count": 16,
+      "name": "MLK Blvd and Douglas St"
+    },
+    {
+      "link_no": 104,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 16.0,
+      "count": 4,
+      "name": "MLK Blvd and Douglas St"
+    },
+    {
+      "link_no": 140,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 120.0,
+      "count": 30,
+      "name": "MLK Blvd and Georgia Ave"
+    },
+    {
+      "link_no": 117,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 20.0,
+      "count": 5,
+      "name": "MLK Blvd and Lindsay St"
+    },
+    {
+      "link_no": 91,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 24.0,
+      "count": 6,
+      "name": "MLK Blvd and Magnolia St"
+    },
+    {
+      "link_no": 110,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 8.0,
+      "count": 2,
+      "name": "MLK Blvd and Magnolia St"
+    },
+    {
+      "link_no": 30,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 460.0,
+      "count": 115,
+      "name": "MLK Blvd and Market St"
+    },
+    {
+      "link_no": 97,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 324.0,
+      "count": 81,
+      "name": "MLK Blvd and Market St"
+    },
+    {
+      "link_no": 68,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "MLK Blvd and Peeples St"
+    },
+    {
+      "link_no": 37,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 664.0,
+      "count": 166,
+      "name": "MLK Blvd and Pine St"
+    },
+    {
+      "link_no": 56,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 812.0,
+      "count": 203,
+      "name": "MLK Blvd and Pine St"
+    },
+    {
+      "link_no": 1,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge --19495312"
+    },
+    {
+      "link_no": 2,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge --19507201#4"
+    },
+    {
+      "link_no": 12,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -1156343693#1"
+    },
+    {
+      "link_no": 18,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -1156343815"
+    },
+    {
+      "link_no": 24,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -1156343858#0"
+    },
+    {
+      "link_no": 40,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19505254"
+    },
+    {
+      "link_no": 43,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19507616#1"
+    },
+    {
+      "link_no": 45,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19510583#1"
+    },
+    {
+      "link_no": 46,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -19513017#1"
+    },
+    {
+      "link_no": 65,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -582913873#1"
+    },
+    {
+      "link_no": 81,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -861104702#3_g"
+    },
+    {
+      "link_no": 127,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19492933"
+    },
+    {
+      "link_no": 130,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19509553#0"
+    },
+    {
+      "link_no": 133,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19513017#2"
+    },
+    {
+      "link_no": 134,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_19513659#0"
+    },
+    {
+      "link_no": 138,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_395353137#0"
+    },
+    {
+      "link_no": 149,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -pos_861104699#1"
+    },
+    {
+      "link_no": 85,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 484.0,
+      "count": 121,
+      "name": "MLK Blvd - Bailey Ave and Central Ave"
+    },
+    {
+      "link_no": 126,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 340.0,
+      "count": 85,
+      "name": "MLK Blvd - Bailey Ave and Central Ave"
+    },
+    {
+      "link_no": 28,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 264.0,
+      "count": 66,
+      "name": "MLK Blvd and Broad St"
+    },
+    {
+      "link_no": 59,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 240.0,
+      "count": 60,
+      "name": "MLK Blvd and Broad St"
+    },
+    {
+      "link_no": 49,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 68.0,
+      "count": 17,
+      "name": "MLK Blvd and Carter/Chestnut St"
+    },
+    {
+      "link_no": 148,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 132.0,
+      "count": 33,
+      "name": "MLK Blvd and Carter/Chestnut St"
+    },
+    {
+      "link_no": 86,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 52.0,
+      "count": 13,
+      "name": "MLK Blvd and Douglas St"
+    },
+    {
+      "link_no": 104,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 44.0,
+      "count": 11,
+      "name": "MLK Blvd and Douglas St"
+    },
+    {
+      "link_no": 140,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 132.0,
+      "count": 33,
+      "name": "MLK Blvd and Georgia Ave"
+    },
+    {
+      "link_no": 117,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 16.0,
+      "count": 4,
+      "name": "MLK Blvd and Lindsay St"
+    },
+    {
+      "link_no": 91,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 28.0,
+      "count": 7,
+      "name": "MLK Blvd and Magnolia St"
+    },
+    {
+      "link_no": 110,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 24.0,
+      "count": 6,
+      "name": "MLK Blvd and Magnolia St"
+    },
+    {
+      "link_no": 30,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 464.0,
+      "count": 116,
+      "name": "MLK Blvd and Market St"
+    },
+    {
+      "link_no": 97,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 256.0,
+      "count": 64,
+      "name": "MLK Blvd and Market St"
+    },
+    {
+      "link_no": 68,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "MLK Blvd and Peeples St"
+    },
+    {
+      "link_no": 37,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 508.0,
+      "count": 127,
+      "name": "MLK Blvd and Pine St"
+    },
+    {
+      "link_no": 56,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 548.0,
+      "count": 137,
+      "name": "MLK Blvd and Pine St"
+    }
+  ],
+  "routing_decisions": [
+    {
+      "junction_id": "1",
+      "from_link_no": 6,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "34": 7.0,
+        "93": 97.0
+      },
+      "name": "MLK Blvd and Pine St WB"
+    },
+    {
+      "junction_id": "1",
+      "from_link_no": 6,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "34": 10.0,
+        "93": 107.0
+      },
+      "name": "MLK Blvd and Pine St WB"
+    },
+    {
+      "junction_id": "1",
+      "from_link_no": 6,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "34": 12.0,
+        "93": 81.0
+      },
+      "name": "MLK Blvd and Pine St WB"
+    },
+    {
+      "junction_id": "1",
+      "from_link_no": 6,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "34": 6.0,
+        "93": 100.0
+      },
+      "name": "MLK Blvd and Pine St WB"
+    },
+    {
+      "junction_id": "1",
+      "from_link_no": 37,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "34": 34.0,
+        "57": 95.0,
+        "93": 44.0
+      },
+      "name": "MLK Blvd and Pine St NB"
+    },
+    {
+      "junction_id": "1",
+      "from_link_no": 37,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "34": 37.0,
+        "57": 100.0,
+        "93": 42.0
+      },
+      "name": "MLK Blvd and Pine St NB"
+    },
+    {
+      "junction_id": "1",
+      "from_link_no": 37,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "34": 51.0,
+        "57": 63.0,
+        "93": 52.0
+      },
+      "name": "MLK Blvd and Pine St NB"
+    },
+    {
+      "junction_id": "1",
+      "from_link_no": 37,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "34": 23.0,
+        "57": 55.0,
+        "93": 49.0
+      },
+      "name": "MLK Blvd and Pine St NB"
+    },
+    {
+      "junction_id": "1",
+      "from_link_no": 88,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "34": 12.0,
+        "57": 223.0
+      },
+      "name": "MLK Blvd and Pine St EB"
+    },
+    {
+      "junction_id": "1",
+      "from_link_no": 88,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "34": 16.0,
+        "57": 251.0
+      },
+      "name": "MLK Blvd and Pine St EB"
+    },
+    {
+      "junction_id": "1",
+      "from_link_no": 88,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "34": 8.0,
+        "57": 195.0
+      },
+      "name": "MLK Blvd and Pine St EB"
+    },
+    {
+      "junction_id": "1",
+      "from_link_no": 88,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "34": 4.0,
+        "57": 133.0
+      },
+      "name": "MLK Blvd and Pine St EB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 91,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "14": 1.0,
+        "15": 4.0,
+        "114": 4.0,
+        "156": 0.0
+      },
+      "name": "MLK Blvd and Magnolia St SB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 91,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "14": 0.0,
+        "15": 2.0,
+        "114": 1.0,
+        "156": 0.0
+      },
+      "name": "MLK Blvd and Magnolia St SB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 91,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "14": 3.0,
+        "15": 2.0,
+        "114": 1.0,
+        "156": 0.0
+      },
+      "name": "MLK Blvd and Magnolia St SB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 91,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "14": 1.0,
+        "15": 3.0,
+        "114": 3.0,
+        "156": 0.0
+      },
+      "name": "MLK Blvd and Magnolia St SB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 110,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "14": 0.0,
+        "15": 2.0,
+        "114": 0.0,
+        "156": 5.0
+      },
+      "name": "MLK Blvd and Magnolia St NB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 110,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "14": 0.0,
+        "15": 0.0,
+        "114": 0.0,
+        "156": 3.0
+      },
+      "name": "MLK Blvd and Magnolia St NB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 110,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "14": 0.0,
+        "15": 1.0,
+        "114": 0.0,
+        "156": 1.0
+      },
+      "name": "MLK Blvd and Magnolia St NB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 110,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "14": 0.0,
+        "15": 0.0,
+        "114": 1.0,
+        "156": 5.0
+      },
+      "name": "MLK Blvd and Magnolia St NB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 112,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "14": 0.0,
+        "15": 0.0,
+        "114": 95.0,
+        "156": 4.0
+      },
+      "name": "MLK Blvd and Magnolia St EB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 112,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "14": 0.0,
+        "15": 0.0,
+        "114": 118.0,
+        "156": 6.0
+      },
+      "name": "MLK Blvd and Magnolia St EB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 112,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "14": 2.0,
+        "15": 0.0,
+        "114": 111.0,
+        "156": 10.0
+      },
+      "name": "MLK Blvd and Magnolia St EB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 112,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "14": 1.0,
+        "15": 0.0,
+        "114": 97.0,
+        "156": 3.0
+      },
+      "name": "MLK Blvd and Magnolia St EB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 115,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "14": 0.0,
+        "15": 134.0,
+        "114": 0.0,
+        "156": 4.0
+      },
+      "name": "MLK Blvd and Magnolia St WB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 115,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "14": 1.0,
+        "15": 120.0,
+        "114": 0.0,
+        "156": 6.0
+      },
+      "name": "MLK Blvd and Magnolia St WB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 115,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "14": 0.0,
+        "15": 128.0,
+        "114": 0.0,
+        "156": 5.0
+      },
+      "name": "MLK Blvd and Magnolia St WB"
+    },
+    {
+      "junction_id": "10",
+      "from_link_no": 115,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "14": 1.0,
+        "15": 137.0,
+        "114": 0.0,
+        "156": 7.0
+      },
+      "name": "MLK Blvd and Magnolia St WB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 32,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "33": 9.0,
+        "72": 126.0,
+        "125": 1.0,
+        "154": 22.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave WB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 32,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "33": 7.0,
+        "72": 94.0,
+        "125": 0.0,
+        "154": 14.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave WB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 32,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "33": 7.0,
+        "72": 104.0,
+        "125": 0.0,
+        "154": 17.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave WB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 32,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "33": 8.0,
+        "72": 111.0,
+        "125": 0.0,
+        "154": 18.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave WB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 73,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "33": 12.0,
+        "72": 0.0,
+        "125": 92.0,
+        "154": 9.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave EB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 73,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "33": 19.0,
+        "72": 0.0,
+        "125": 97.0,
+        "154": 9.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave EB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 73,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "33": 10.0,
+        "72": 1.0,
+        "125": 95.0,
+        "154": 7.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave EB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 73,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "33": 17.0,
+        "72": 0.0,
+        "125": 77.0,
+        "154": 15.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave EB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 85,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "33": 118.0,
+        "72": 12.0,
+        "125": 17.0,
+        "154": 0.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave NB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 85,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "33": 88.0,
+        "72": 11.0,
+        "125": 12.0,
+        "154": 0.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave NB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 85,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "33": 83.0,
+        "72": 8.0,
+        "125": 9.0,
+        "154": 0.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave NB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 85,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "33": 99.0,
+        "72": 13.0,
+        "125": 9.0,
+        "154": 0.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave NB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 126,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "33": 0.0,
+        "72": 6.0,
+        "125": 3.0,
+        "154": 34.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave SB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 126,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "33": 0.0,
+        "72": 10.0,
+        "125": 1.0,
+        "154": 53.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave SB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 126,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "33": 0.0,
+        "72": 6.0,
+        "125": 5.0,
+        "154": 55.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave SB"
+    },
+    {
+      "junction_id": "11",
+      "from_link_no": 126,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "33": 0.0,
+        "72": 25.0,
+        "125": 4.0,
+        "154": 56.0
+      },
+      "name": "MLK Blvd - Bailey Ave and Central Ave SB"
+    },
+    {
+      "junction_id": "1939230364",
+      "from_link_no": 35,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "7": 1.0,
+        "36": 1.0
+      },
+      "name": "Junction 1939230364"
+    },
+    {
+      "junction_id": "1939230364",
+      "from_link_no": 35,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "7": 1.0,
+        "36": 1.0
+      },
+      "name": "Junction 1939230364"
+    },
+    {
+      "junction_id": "1939230364",
+      "from_link_no": 35,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "7": 1.0,
+        "36": 1.0
+      },
+      "name": "Junction 1939230364"
+    },
+    {
+      "junction_id": "1939230364",
+      "from_link_no": 35,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "7": 1.0,
+        "36": 1.0
+      },
+      "name": "Junction 1939230364"
+    },
+    {
+      "junction_id": "1939230364",
+      "from_link_no": 93,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "7": 1.0,
+        "36": 1.0
+      },
+      "name": "Junction 1939230364"
+    },
+    {
+      "junction_id": "1939230364",
+      "from_link_no": 93,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "7": 1.0,
+        "36": 1.0
+      },
+      "name": "Junction 1939230364"
+    },
+    {
+      "junction_id": "1939230364",
+      "from_link_no": 93,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "7": 1.0,
+        "36": 1.0
+      },
+      "name": "Junction 1939230364"
+    },
+    {
+      "junction_id": "1939230364",
+      "from_link_no": 93,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "7": 1.0,
+        "36": 1.0
+      },
+      "name": "Junction 1939230364"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 11,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "6": 81.0,
+        "75": 20.0,
+        "107": 0.0,
+        "135": 15.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St WB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 11,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "6": 79.0,
+        "75": 8.0,
+        "107": 0.0,
+        "135": 20.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St WB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 11,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "6": 100.0,
+        "75": 17.0,
+        "107": 0.0,
+        "135": 21.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St WB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 11,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "6": 79.0,
+        "75": 19.0,
+        "107": 0.0,
+        "135": 31.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St WB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 50,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "6": 4.0,
+        "75": 8.0,
+        "107": 3.0,
+        "135": 0.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St SB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 50,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "6": 8.0,
+        "75": 10.0,
+        "107": 2.0,
+        "135": 0.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St SB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 50,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "6": 1.0,
+        "75": 12.0,
+        "107": 4.0,
+        "135": 0.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St SB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 50,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "6": 9.0,
+        "75": 7.0,
+        "107": 1.0,
+        "135": 0.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St SB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 58,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "6": 0.0,
+        "75": 31.0,
+        "107": 146.0,
+        "135": 9.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St EB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 58,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "6": 0.0,
+        "75": 88.0,
+        "107": 198.0,
+        "135": 7.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St EB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 58,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "6": 0.0,
+        "75": 97.0,
+        "107": 253.0,
+        "135": 11.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St EB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 58,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "6": 0.0,
+        "75": 81.0,
+        "107": 199.0,
+        "135": 17.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St EB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 148,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "6": 17.0,
+        "75": 0.0,
+        "107": 10.0,
+        "135": 9.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St NB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 148,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "6": 20.0,
+        "75": 0.0,
+        "107": 6.0,
+        "135": 13.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St NB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 148,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "6": 23.0,
+        "75": 0.0,
+        "107": 6.0,
+        "135": 12.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St NB"
+    },
+    {
+      "junction_id": "2",
+      "from_link_no": 148,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "6": 14.0,
+        "75": 0.0,
+        "107": 7.0,
+        "135": 12.0
+      },
+      "name": "MLK Blvd and Carter/Chestnut St NB"
+    },
+    {
+      "junction_id": "202596948",
+      "from_link_no": 4,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "31": 1.0,
+        "38": 1.0,
+        "102": 0.0
+      },
+      "name": "Junction 202596948"
+    },
+    {
+      "junction_id": "202596948",
+      "from_link_no": 4,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "31": 1.0,
+        "38": 1.0,
+        "102": 0.0
+      },
+      "name": "Junction 202596948"
+    },
+    {
+      "junction_id": "202596948",
+      "from_link_no": 4,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "31": 1.0,
+        "38": 1.0,
+        "102": 0.0
+      },
+      "name": "Junction 202596948"
+    },
+    {
+      "junction_id": "202596948",
+      "from_link_no": 4,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "31": 1.0,
+        "38": 1.0,
+        "102": 0.0
+      },
+      "name": "Junction 202596948"
+    },
+    {
+      "junction_id": "202596948",
+      "from_link_no": 124,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "38": 1.0,
+        "102": 1.0
+      },
+      "name": "Junction 202596948"
+    },
+    {
+      "junction_id": "202596948",
+      "from_link_no": 124,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "38": 1.0,
+        "102": 1.0
+      },
+      "name": "Junction 202596948"
+    },
+    {
+      "junction_id": "202596948",
+      "from_link_no": 124,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "38": 1.0,
+        "102": 1.0
+      },
+      "name": "Junction 202596948"
+    },
+    {
+      "junction_id": "202596948",
+      "from_link_no": 124,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "38": 1.0,
+        "102": 1.0
+      },
+      "name": "Junction 202596948"
+    },
+    {
+      "junction_id": "202596948",
+      "from_link_no": 127,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "31": 1.0,
+        "38": 0.0,
+        "102": 1.0
+      },
+      "name": "Junction 202596948"
+    },
+    {
+      "junction_id": "202596948",
+      "from_link_no": 127,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "31": 1.0,
+        "38": 0.0,
+        "102": 1.0
+      },
+      "name": "Junction 202596948"
+    },
+    {
+      "junction_id": "202596948",
+      "from_link_no": 127,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "31": 1.0,
+        "38": 0.0,
+        "102": 1.0
+      },
+      "name": "Junction 202596948"
+    },
+    {
+      "junction_id": "202596948",
+      "from_link_no": 127,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "31": 1.0,
+        "38": 0.0,
+        "102": 1.0
+      },
+      "name": "Junction 202596948"
+    },
+    {
+      "junction_id": "202616961",
+      "from_link_no": 1,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "3": 1.0,
+        "39": 0.0,
+        "129": 1.0
+      },
+      "name": "Junction 202616961"
+    },
+    {
+      "junction_id": "202616961",
+      "from_link_no": 1,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "3": 1.0,
+        "39": 0.0,
+        "129": 1.0
+      },
+      "name": "Junction 202616961"
+    },
+    {
+      "junction_id": "202616961",
+      "from_link_no": 1,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "3": 1.0,
+        "39": 0.0,
+        "129": 1.0
+      },
+      "name": "Junction 202616961"
+    },
+    {
+      "junction_id": "202616961",
+      "from_link_no": 1,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "3": 1.0,
+        "39": 0.0,
+        "129": 1.0
+      },
+      "name": "Junction 202616961"
+    },
+    {
+      "junction_id": "202616961",
+      "from_link_no": 42,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "3": 1.0,
+        "39": 1.0,
+        "129": 0.0
+      },
+      "name": "Junction 202616961"
+    },
+    {
+      "junction_id": "202616961",
+      "from_link_no": 42,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "3": 1.0,
+        "39": 1.0,
+        "129": 0.0
+      },
+      "name": "Junction 202616961"
+    },
+    {
+      "junction_id": "202616961",
+      "from_link_no": 42,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "3": 1.0,
+        "39": 1.0,
+        "129": 0.0
+      },
+      "name": "Junction 202616961"
+    },
+    {
+      "junction_id": "202616961",
+      "from_link_no": 42,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "3": 1.0,
+        "39": 1.0,
+        "129": 0.0
+      },
+      "name": "Junction 202616961"
+    },
+    {
+      "junction_id": "202616961",
+      "from_link_no": 43,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "3": 0.0,
+        "39": 1.0,
+        "129": 1.0
+      },
+      "name": "Junction 202616961"
+    },
+    {
+      "junction_id": "202616961",
+      "from_link_no": 43,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "3": 0.0,
+        "39": 1.0,
+        "129": 1.0
+      },
+      "name": "Junction 202616961"
+    },
+    {
+      "junction_id": "202616961",
+      "from_link_no": 43,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "3": 0.0,
+        "39": 1.0,
+        "129": 1.0
+      },
+      "name": "Junction 202616961"
+    },
+    {
+      "junction_id": "202616961",
+      "from_link_no": 43,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "3": 0.0,
+        "39": 1.0,
+        "129": 1.0
+      },
+      "name": "Junction 202616961"
+    },
+    {
+      "junction_id": "202648611",
+      "from_link_no": 16,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "52": 1.0,
+        "113": 0.0,
+        "116": 1.0
+      },
+      "name": "Junction 202648611"
+    },
+    {
+      "junction_id": "202648611",
+      "from_link_no": 16,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "52": 1.0,
+        "113": 0.0,
+        "116": 1.0
+      },
+      "name": "Junction 202648611"
+    },
+    {
+      "junction_id": "202648611",
+      "from_link_no": 16,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "52": 1.0,
+        "113": 0.0,
+        "116": 1.0
+      },
+      "name": "Junction 202648611"
+    },
+    {
+      "junction_id": "202648611",
+      "from_link_no": 16,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "52": 1.0,
+        "113": 0.0,
+        "116": 1.0
+      },
+      "name": "Junction 202648611"
+    },
+    {
+      "junction_id": "202648611",
+      "from_link_no": 18,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "52": 1.0,
+        "113": 1.0,
+        "116": 0.0
+      },
+      "name": "Junction 202648611"
+    },
+    {
+      "junction_id": "202648611",
+      "from_link_no": 18,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "52": 1.0,
+        "113": 1.0,
+        "116": 0.0
+      },
+      "name": "Junction 202648611"
+    },
+    {
+      "junction_id": "202648611",
+      "from_link_no": 18,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "52": 1.0,
+        "113": 1.0,
+        "116": 0.0
+      },
+      "name": "Junction 202648611"
+    },
+    {
+      "junction_id": "202648611",
+      "from_link_no": 18,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "52": 1.0,
+        "113": 1.0,
+        "116": 0.0
+      },
+      "name": "Junction 202648611"
+    },
+    {
+      "junction_id": "202648611",
+      "from_link_no": 136,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "52": 0.0,
+        "113": 1.0,
+        "116": 1.0
+      },
+      "name": "Junction 202648611"
+    },
+    {
+      "junction_id": "202648611",
+      "from_link_no": 136,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "52": 0.0,
+        "113": 1.0,
+        "116": 1.0
+      },
+      "name": "Junction 202648611"
+    },
+    {
+      "junction_id": "202648611",
+      "from_link_no": 136,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "52": 0.0,
+        "113": 1.0,
+        "116": 1.0
+      },
+      "name": "Junction 202648611"
+    },
+    {
+      "junction_id": "202648611",
+      "from_link_no": 136,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "52": 0.0,
+        "113": 1.0,
+        "116": 1.0
+      },
+      "name": "Junction 202648611"
+    },
+    {
+      "junction_id": "202695945",
+      "from_link_no": 55,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "44": 1.0,
+        "83": 1.0,
+        "139": 0.0
+      },
+      "name": "Junction 202695945"
+    },
+    {
+      "junction_id": "202695945",
+      "from_link_no": 55,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "44": 1.0,
+        "83": 1.0,
+        "139": 0.0
+      },
+      "name": "Junction 202695945"
+    },
+    {
+      "junction_id": "202695945",
+      "from_link_no": 55,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "44": 1.0,
+        "83": 1.0,
+        "139": 0.0
+      },
+      "name": "Junction 202695945"
+    },
+    {
+      "junction_id": "202695945",
+      "from_link_no": 55,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "44": 1.0,
+        "83": 1.0,
+        "139": 0.0
+      },
+      "name": "Junction 202695945"
+    },
+    {
+      "junction_id": "202695945",
+      "from_link_no": 84,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "44": 1.0,
+        "83": 0.0,
+        "139": 1.0
+      },
+      "name": "Junction 202695945"
+    },
+    {
+      "junction_id": "202695945",
+      "from_link_no": 84,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "44": 1.0,
+        "83": 0.0,
+        "139": 1.0
+      },
+      "name": "Junction 202695945"
+    },
+    {
+      "junction_id": "202695945",
+      "from_link_no": 84,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "44": 1.0,
+        "83": 0.0,
+        "139": 1.0
+      },
+      "name": "Junction 202695945"
+    },
+    {
+      "junction_id": "202695945",
+      "from_link_no": 84,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "44": 1.0,
+        "83": 0.0,
+        "139": 1.0
+      },
+      "name": "Junction 202695945"
+    },
+    {
+      "junction_id": "202695945",
+      "from_link_no": 130,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "44": 0.0,
+        "83": 1.0,
+        "139": 1.0
+      },
+      "name": "Junction 202695945"
+    },
+    {
+      "junction_id": "202695945",
+      "from_link_no": 130,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "44": 0.0,
+        "83": 1.0,
+        "139": 1.0
+      },
+      "name": "Junction 202695945"
+    },
+    {
+      "junction_id": "202695945",
+      "from_link_no": 130,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "44": 0.0,
+        "83": 1.0,
+        "139": 1.0
+      },
+      "name": "Junction 202695945"
+    },
+    {
+      "junction_id": "202695945",
+      "from_link_no": 130,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "44": 0.0,
+        "83": 1.0,
+        "139": 1.0
+      },
+      "name": "Junction 202695945"
+    },
+    {
+      "junction_id": "202695950",
+      "from_link_no": 31,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "54": 1.0,
+        "55": 1.0
+      },
+      "name": "Junction 202695950"
+    },
+    {
+      "junction_id": "202695950",
+      "from_link_no": 31,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "54": 1.0,
+        "55": 1.0
+      },
+      "name": "Junction 202695950"
+    },
+    {
+      "junction_id": "202695950",
+      "from_link_no": 31,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "54": 1.0,
+        "55": 1.0
+      },
+      "name": "Junction 202695950"
+    },
+    {
+      "junction_id": "202695950",
+      "from_link_no": 31,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "54": 1.0,
+        "55": 1.0
+      },
+      "name": "Junction 202695950"
+    },
+    {
+      "junction_id": "202695950",
+      "from_link_no": 138,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "54": 0.0,
+        "55": 1.0,
+        "124": 1.0
+      },
+      "name": "Junction 202695950"
+    },
+    {
+      "junction_id": "202695950",
+      "from_link_no": 138,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "54": 0.0,
+        "55": 1.0,
+        "124": 1.0
+      },
+      "name": "Junction 202695950"
+    },
+    {
+      "junction_id": "202695950",
+      "from_link_no": 138,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "54": 0.0,
+        "55": 1.0,
+        "124": 1.0
+      },
+      "name": "Junction 202695950"
+    },
+    {
+      "junction_id": "202695950",
+      "from_link_no": 138,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "54": 0.0,
+        "55": 1.0,
+        "124": 1.0
+      },
+      "name": "Junction 202695950"
+    },
+    {
+      "junction_id": "202695950",
+      "from_link_no": 139,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "54": 1.0,
+        "55": 0.0,
+        "124": 1.0
+      },
+      "name": "Junction 202695950"
+    },
+    {
+      "junction_id": "202695950",
+      "from_link_no": 139,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "54": 1.0,
+        "55": 0.0,
+        "124": 1.0
+      },
+      "name": "Junction 202695950"
+    },
+    {
+      "junction_id": "202695950",
+      "from_link_no": 139,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "54": 1.0,
+        "55": 0.0,
+        "124": 1.0
+      },
+      "name": "Junction 202695950"
+    },
+    {
+      "junction_id": "202695950",
+      "from_link_no": 139,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "54": 1.0,
+        "55": 0.0,
+        "124": 1.0
+      },
+      "name": "Junction 202695950"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 45,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "64": 1.0,
+        "66": 1.0,
+        "131": 0.0,
+        "145": 1.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 45,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "64": 1.0,
+        "66": 1.0,
+        "131": 0.0,
+        "145": 1.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 45,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "64": 1.0,
+        "66": 1.0,
+        "131": 0.0,
+        "145": 1.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 45,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "64": 1.0,
+        "66": 1.0,
+        "131": 0.0,
+        "145": 1.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 65,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "64": 0.0,
+        "66": 1.0,
+        "131": 1.0,
+        "145": 1.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 65,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "64": 0.0,
+        "66": 1.0,
+        "131": 1.0,
+        "145": 1.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 65,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "64": 0.0,
+        "66": 1.0,
+        "131": 1.0,
+        "145": 1.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 65,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "64": 0.0,
+        "66": 1.0,
+        "131": 1.0,
+        "145": 1.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 69,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "64": 1.0,
+        "66": 1.0,
+        "131": 1.0,
+        "145": 0.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 69,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "64": 1.0,
+        "66": 1.0,
+        "131": 1.0,
+        "145": 0.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 69,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "64": 1.0,
+        "66": 1.0,
+        "131": 1.0,
+        "145": 0.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 69,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "64": 1.0,
+        "66": 1.0,
+        "131": 1.0,
+        "145": 0.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 142,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "64": 1.0,
+        "66": 0.0,
+        "131": 1.0,
+        "145": 1.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 142,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "64": 1.0,
+        "66": 0.0,
+        "131": 1.0,
+        "145": 1.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 142,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "64": 1.0,
+        "66": 0.0,
+        "131": 1.0,
+        "145": 1.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695954",
+      "from_link_no": 142,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "64": 1.0,
+        "66": 0.0,
+        "131": 1.0,
+        "145": 1.0
+      },
+      "name": "Junction 202695954"
+    },
+    {
+      "junction_id": "202695959",
+      "from_link_no": 15,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "16": 1.0,
+        "42": 1.0,
+        "111": 0.0
+      },
+      "name": "Junction 202695959"
+    },
+    {
+      "junction_id": "202695959",
+      "from_link_no": 15,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "16": 1.0,
+        "42": 1.0,
+        "111": 0.0
+      },
+      "name": "Junction 202695959"
+    },
+    {
+      "junction_id": "202695959",
+      "from_link_no": 15,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "16": 1.0,
+        "42": 1.0,
+        "111": 0.0
+      },
+      "name": "Junction 202695959"
+    },
+    {
+      "junction_id": "202695959",
+      "from_link_no": 15,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "16": 1.0,
+        "42": 1.0,
+        "111": 0.0
+      },
+      "name": "Junction 202695959"
+    },
+    {
+      "junction_id": "202695959",
+      "from_link_no": 113,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "16": 0.0,
+        "42": 1.0,
+        "111": 1.0
+      },
+      "name": "Junction 202695959"
+    },
+    {
+      "junction_id": "202695959",
+      "from_link_no": 113,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "16": 0.0,
+        "42": 1.0,
+        "111": 1.0
+      },
+      "name": "Junction 202695959"
+    },
+    {
+      "junction_id": "202695959",
+      "from_link_no": 113,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "16": 0.0,
+        "42": 1.0,
+        "111": 1.0
+      },
+      "name": "Junction 202695959"
+    },
+    {
+      "junction_id": "202695959",
+      "from_link_no": 113,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "16": 0.0,
+        "42": 1.0,
+        "111": 1.0
+      },
+      "name": "Junction 202695959"
+    },
+    {
+      "junction_id": "202695959",
+      "from_link_no": 129,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "16": 1.0,
+        "42": 0.0,
+        "111": 1.0
+      },
+      "name": "Junction 202695959"
+    },
+    {
+      "junction_id": "202695959",
+      "from_link_no": 129,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "16": 1.0,
+        "42": 0.0,
+        "111": 1.0
+      },
+      "name": "Junction 202695959"
+    },
+    {
+      "junction_id": "202695959",
+      "from_link_no": 129,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "16": 1.0,
+        "42": 0.0,
+        "111": 1.0
+      },
+      "name": "Junction 202695959"
+    },
+    {
+      "junction_id": "202695959",
+      "from_link_no": 129,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "16": 1.0,
+        "42": 0.0,
+        "111": 1.0
+      },
+      "name": "Junction 202695959"
+    },
+    {
+      "junction_id": "202695962",
+      "from_link_no": 74,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "17": 1.0,
+        "48": 1.0,
+        "147": 0.0
+      },
+      "name": "Junction 202695962"
+    },
+    {
+      "junction_id": "202695962",
+      "from_link_no": 74,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "17": 1.0,
+        "48": 1.0,
+        "147": 0.0
+      },
+      "name": "Junction 202695962"
+    },
+    {
+      "junction_id": "202695962",
+      "from_link_no": 74,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "17": 1.0,
+        "48": 1.0,
+        "147": 0.0
+      },
+      "name": "Junction 202695962"
+    },
+    {
+      "junction_id": "202695962",
+      "from_link_no": 74,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "17": 1.0,
+        "48": 1.0,
+        "147": 0.0
+      },
+      "name": "Junction 202695962"
+    },
+    {
+      "junction_id": "202695962",
+      "from_link_no": 114,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "48": 1.0,
+        "147": 1.0
+      },
+      "name": "Junction 202695962"
+    },
+    {
+      "junction_id": "202695962",
+      "from_link_no": 114,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "48": 1.0,
+        "147": 1.0
+      },
+      "name": "Junction 202695962"
+    },
+    {
+      "junction_id": "202695962",
+      "from_link_no": 114,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "48": 1.0,
+        "147": 1.0
+      },
+      "name": "Junction 202695962"
+    },
+    {
+      "junction_id": "202695962",
+      "from_link_no": 114,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "48": 1.0,
+        "147": 1.0
+      },
+      "name": "Junction 202695962"
+    },
+    {
+      "junction_id": "202695962",
+      "from_link_no": 134,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "17": 1.0,
+        "48": 0.0,
+        "147": 1.0
+      },
+      "name": "Junction 202695962"
+    },
+    {
+      "junction_id": "202695962",
+      "from_link_no": 134,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "17": 1.0,
+        "48": 0.0,
+        "147": 1.0
+      },
+      "name": "Junction 202695962"
+    },
+    {
+      "junction_id": "202695962",
+      "from_link_no": 134,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "17": 1.0,
+        "48": 0.0,
+        "147": 1.0
+      },
+      "name": "Junction 202695962"
+    },
+    {
+      "junction_id": "202695962",
+      "from_link_no": 134,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "17": 1.0,
+        "48": 0.0,
+        "147": 1.0
+      },
+      "name": "Junction 202695962"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 46,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "47": 1.0,
+        "74": 1.0,
+        "132": 0.0,
+        "146": 1.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 46,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "47": 1.0,
+        "74": 1.0,
+        "132": 0.0,
+        "146": 1.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 46,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "47": 1.0,
+        "74": 1.0,
+        "132": 0.0,
+        "146": 1.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 46,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "47": 1.0,
+        "74": 1.0,
+        "132": 0.0,
+        "146": 1.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 72,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "47": 1.0,
+        "74": 1.0,
+        "132": 1.0,
+        "146": 0.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 72,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "47": 1.0,
+        "74": 1.0,
+        "132": 1.0,
+        "146": 0.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 72,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "47": 1.0,
+        "74": 1.0,
+        "132": 1.0,
+        "146": 0.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 72,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "47": 1.0,
+        "74": 1.0,
+        "132": 1.0,
+        "146": 0.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 133,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "47": 0.0,
+        "74": 1.0,
+        "132": 1.0,
+        "146": 1.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 133,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "47": 0.0,
+        "74": 1.0,
+        "132": 1.0,
+        "146": 1.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 133,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "47": 0.0,
+        "74": 1.0,
+        "132": 1.0,
+        "146": 1.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 133,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "47": 0.0,
+        "74": 1.0,
+        "132": 1.0,
+        "146": 1.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 147,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "47": 1.0,
+        "74": 0.0,
+        "132": 1.0,
+        "146": 1.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 147,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "47": 1.0,
+        "74": 0.0,
+        "132": 1.0,
+        "146": 1.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 147,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "47": 1.0,
+        "74": 0.0,
+        "132": 1.0,
+        "146": 1.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "202695965",
+      "from_link_no": 147,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "47": 1.0,
+        "74": 0.0,
+        "132": 1.0,
+        "146": 1.0
+      },
+      "name": "Junction 202695965"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 8,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "10": 94.0,
+        "62": 13.0,
+        "63": 10.0,
+        "105": 0.0
+      },
+      "name": "MLK Blvd and Broad St WB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 8,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "10": 87.0,
+        "62": 16.0,
+        "63": 17.0,
+        "105": 0.0
+      },
+      "name": "MLK Blvd and Broad St WB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 8,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "10": 112.0,
+        "62": 27.0,
+        "63": 15.0,
+        "105": 0.0
+      },
+      "name": "MLK Blvd and Broad St WB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 8,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "10": 95.0,
+        "62": 17.0,
+        "63": 17.0,
+        "105": 0.0
+      },
+      "name": "MLK Blvd and Broad St WB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 29,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "10": 6.0,
+        "62": 21.0,
+        "63": 0.0,
+        "105": 4.0
+      },
+      "name": "MLK Blvd and Broad St SB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 29,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "10": 5.0,
+        "62": 43.0,
+        "63": 2.0,
+        "105": 13.0
+      },
+      "name": "MLK Blvd and Broad St SB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 29,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "10": 12.0,
+        "62": 30.0,
+        "63": 1.0,
+        "105": 11.0
+      },
+      "name": "MLK Blvd and Broad St SB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 29,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "10": 15.0,
+        "62": 36.0,
+        "63": 4.0,
+        "105": 11.0
+      },
+      "name": "MLK Blvd and Broad St SB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 60,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "10": 16.0,
+        "62": 0.0,
+        "63": 49.0,
+        "105": 21.0
+      },
+      "name": "MLK Blvd and Broad St NB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 60,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "10": 10.0,
+        "62": 0.0,
+        "63": 48.0,
+        "105": 19.0
+      },
+      "name": "MLK Blvd and Broad St NB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 60,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "10": 17.0,
+        "62": 0.0,
+        "63": 26.0,
+        "105": 14.0
+      },
+      "name": "MLK Blvd and Broad St NB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 60,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "10": 19.0,
+        "62": 0.0,
+        "63": 32.0,
+        "105": 9.0
+      },
+      "name": "MLK Blvd and Broad St NB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 95,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "10": 1.0,
+        "62": 9.0,
+        "63": 22.0,
+        "105": 143.0
+      },
+      "name": "MLK Blvd and Broad St EB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 95,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "10": 0.0,
+        "62": 25.0,
+        "63": 17.0,
+        "105": 159.0
+      },
+      "name": "MLK Blvd and Broad St EB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 95,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "10": 1.0,
+        "62": 23.0,
+        "63": 39.0,
+        "105": 197.0
+      },
+      "name": "MLK Blvd and Broad St EB"
+    },
+    {
+      "junction_id": "3",
+      "from_link_no": 95,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "10": 0.0,
+        "62": 27.0,
+        "63": 23.0,
+        "105": 167.0
+      },
+      "name": "MLK Blvd and Broad St EB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 30,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "9": 17.0,
+        "96": 59.0,
+        "100": 20.0,
+        "123": 0.0
+      },
+      "name": "MLK Blvd and Market St SB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 30,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "9": 15.0,
+        "96": 73.0,
+        "100": 18.0,
+        "123": 0.0
+      },
+      "name": "MLK Blvd and Market St SB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 30,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "9": 13.0,
+        "96": 79.0,
+        "100": 23.0,
+        "123": 0.0
+      },
+      "name": "MLK Blvd and Market St SB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 30,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "9": 11.0,
+        "96": 73.0,
+        "100": 32.0,
+        "123": 0.0
+      },
+      "name": "MLK Blvd and Market St SB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 97,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "9": 15.0,
+        "96": 0.0,
+        "100": 8.0,
+        "123": 55.0
+      },
+      "name": "MLK Blvd and Market St NB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 97,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "9": 22.0,
+        "96": 0.0,
+        "100": 11.0,
+        "123": 70.0
+      },
+      "name": "MLK Blvd and Market St NB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 97,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "9": 21.0,
+        "96": 0.0,
+        "100": 6.0,
+        "123": 54.0
+      },
+      "name": "MLK Blvd and Market St NB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 97,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "9": 21.0,
+        "96": 0.0,
+        "100": 5.0,
+        "123": 38.0
+      },
+      "name": "MLK Blvd and Market St NB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 99,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "9": 78.0,
+        "96": 26.0,
+        "100": 0.0,
+        "123": 19.0
+      },
+      "name": "MLK Blvd and Market St WB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 99,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "9": 86.0,
+        "96": 22.0,
+        "100": 0.0,
+        "123": 20.0
+      },
+      "name": "MLK Blvd and Market St WB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 99,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "9": 101.0,
+        "96": 34.0,
+        "100": 0.0,
+        "123": 23.0
+      },
+      "name": "MLK Blvd and Market St WB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 99,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "9": 86.0,
+        "96": 38.0,
+        "100": 0.0,
+        "123": 25.0
+      },
+      "name": "MLK Blvd and Market St WB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 106,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "9": 0.0,
+        "96": 12.0,
+        "100": 130.0,
+        "123": 34.0
+      },
+      "name": "MLK Blvd and Market St EB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 106,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "9": 0.0,
+        "96": 20.0,
+        "100": 139.0,
+        "123": 33.0
+      },
+      "name": "MLK Blvd and Market St EB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 106,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "9": 0.0,
+        "96": 19.0,
+        "100": 131.0,
+        "123": 42.0
+      },
+      "name": "MLK Blvd and Market St EB"
+    },
+    {
+      "junction_id": "4",
+      "from_link_no": 106,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "9": 0.0,
+        "96": 16.0,
+        "100": 118.0,
+        "123": 33.0
+      },
+      "name": "MLK Blvd and Market St EB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 13,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "61": 8.0,
+        "89": 43.0,
+        "151": 41.0
+      },
+      "name": "MLK Blvd and Georgia Ave SB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 13,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "61": 12.0,
+        "89": 44.0,
+        "151": 36.0
+      },
+      "name": "MLK Blvd and Georgia Ave SB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 13,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "61": 21.0,
+        "89": 63.0,
+        "151": 39.0
+      },
+      "name": "MLK Blvd and Georgia Ave SB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 13,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "61": 22.0,
+        "89": 71.0,
+        "151": 26.0
+      },
+      "name": "MLK Blvd and Georgia Ave SB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 80,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "61": 0.0,
+        "89": 73.0,
+        "109": 13.0,
+        "151": 0.0
+      },
+      "name": "MLK Blvd and Georgia Ave WB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 80,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "61": 2.0,
+        "89": 87.0,
+        "109": 19.0,
+        "151": 0.0
+      },
+      "name": "MLK Blvd and Georgia Ave WB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 80,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "61": 1.0,
+        "89": 96.0,
+        "109": 25.0,
+        "151": 0.0
+      },
+      "name": "MLK Blvd and Georgia Ave WB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 80,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "61": 2.0,
+        "89": 81.0,
+        "109": 22.0,
+        "151": 0.0
+      },
+      "name": "MLK Blvd and Georgia Ave WB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 90,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "61": 3.0,
+        "89": 0.0,
+        "109": 45.0,
+        "151": 105.0
+      },
+      "name": "MLK Blvd and Georgia Ave EB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 90,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "61": 3.0,
+        "89": 0.0,
+        "109": 47.0,
+        "151": 120.0
+      },
+      "name": "MLK Blvd and Georgia Ave EB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 90,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "61": 3.0,
+        "89": 0.0,
+        "109": 41.0,
+        "151": 130.0
+      },
+      "name": "MLK Blvd and Georgia Ave EB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 90,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "61": 8.0,
+        "89": 0.0,
+        "109": 37.0,
+        "151": 110.0
+      },
+      "name": "MLK Blvd and Georgia Ave EB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 140,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "61": 0.0,
+        "89": 1.0,
+        "109": 48.0,
+        "151": 5.0
+      },
+      "name": "MLK Blvd and Georgia Ave NB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 140,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "61": 0.0,
+        "89": 1.0,
+        "109": 29.0,
+        "151": 8.0
+      },
+      "name": "MLK Blvd and Georgia Ave NB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 140,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "61": 0.0,
+        "89": 2.0,
+        "109": 27.0,
+        "151": 1.0
+      },
+      "name": "MLK Blvd and Georgia Ave NB"
+    },
+    {
+      "junction_id": "5",
+      "from_link_no": 140,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "61": 0.0,
+        "89": 0.0,
+        "109": 28.0,
+        "151": 5.0
+      },
+      "name": "MLK Blvd and Georgia Ave NB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 23,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "19": 6.0,
+        "79": 89.0,
+        "118": 0.0,
+        "122": 4.0
+      },
+      "name": "MLK Blvd and Lindsay St WB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 23,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "19": 8.0,
+        "79": 93.0,
+        "118": 0.0,
+        "122": 9.0
+      },
+      "name": "MLK Blvd and Lindsay St WB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 23,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "19": 2.0,
+        "79": 120.0,
+        "118": 0.0,
+        "122": 4.0
+      },
+      "name": "MLK Blvd and Lindsay St WB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 23,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "19": 4.0,
+        "79": 110.0,
+        "118": 0.0,
+        "122": 9.0
+      },
+      "name": "MLK Blvd and Lindsay St WB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 27,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "19": 21.0,
+        "79": 4.0,
+        "118": 3.0,
+        "122": 0.0
+      },
+      "name": "MLK Blvd and Lindsay St SB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 27,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "19": 14.0,
+        "79": 5.0,
+        "118": 2.0,
+        "122": 0.0
+      },
+      "name": "MLK Blvd and Lindsay St SB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 27,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "19": 21.0,
+        "79": 5.0,
+        "118": 1.0,
+        "122": 0.0
+      },
+      "name": "MLK Blvd and Lindsay St SB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 27,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "19": 12.0,
+        "79": 5.0,
+        "118": 1.0,
+        "122": 0.0
+      },
+      "name": "MLK Blvd and Lindsay St SB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 117,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "19": 0.0,
+        "79": 1.0,
+        "118": 0.0,
+        "122": 4.0
+      },
+      "name": "MLK Blvd and Lindsay St NB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 117,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "19": 0.0,
+        "79": 0.0,
+        "118": 0.0,
+        "122": 4.0
+      },
+      "name": "MLK Blvd and Lindsay St NB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 117,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "19": 0.0,
+        "79": 1.0,
+        "118": 1.0,
+        "122": 3.0
+      },
+      "name": "MLK Blvd and Lindsay St NB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 117,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "19": 0.0,
+        "79": 0.0,
+        "118": 1.0,
+        "122": 3.0
+      },
+      "name": "MLK Blvd and Lindsay St NB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 150,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "19": 11.0,
+        "79": 0.0,
+        "118": 73.0,
+        "122": 10.0
+      },
+      "name": "MLK Blvd and Lindsay St EB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 150,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "19": 7.0,
+        "79": 0.0,
+        "118": 62.0,
+        "122": 21.0
+      },
+      "name": "MLK Blvd and Lindsay St EB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 150,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "19": 6.0,
+        "79": 0.0,
+        "118": 32.0,
+        "122": 15.0
+      },
+      "name": "MLK Blvd and Lindsay St EB"
+    },
+    {
+      "junction_id": "6",
+      "from_link_no": 150,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "19": 4.0,
+        "79": 0.0,
+        "118": 61.0,
+        "122": 19.0
+      },
+      "name": "MLK Blvd and Lindsay St EB"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 20,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "21": 0.0,
+        "76": 1.0,
+        "82": 1.0,
+        "84": 1.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 20,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "21": 0.0,
+        "76": 1.0,
+        "82": 1.0,
+        "84": 1.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 20,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "21": 0.0,
+        "76": 1.0,
+        "82": 1.0,
+        "84": 1.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 20,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "21": 0.0,
+        "76": 1.0,
+        "82": 1.0,
+        "84": 1.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 77,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "21": 1.0,
+        "76": 0.0,
+        "82": 1.0,
+        "84": 1.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 77,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "21": 1.0,
+        "76": 0.0,
+        "82": 1.0,
+        "84": 1.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 77,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "21": 1.0,
+        "76": 0.0,
+        "82": 1.0,
+        "84": 1.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 77,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "21": 1.0,
+        "76": 0.0,
+        "82": 1.0,
+        "84": 1.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 81,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "21": 1.0,
+        "76": 1.0,
+        "82": 0.0,
+        "84": 1.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 81,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "21": 1.0,
+        "76": 1.0,
+        "82": 0.0,
+        "84": 1.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 81,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "21": 1.0,
+        "76": 1.0,
+        "82": 0.0,
+        "84": 1.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 81,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "21": 1.0,
+        "76": 1.0,
+        "82": 0.0,
+        "84": 1.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 153,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "21": 1.0,
+        "76": 1.0,
+        "82": 1.0,
+        "84": 0.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 153,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "21": 1.0,
+        "76": 1.0,
+        "82": 1.0,
+        "84": 0.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 153,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "21": 1.0,
+        "76": 1.0,
+        "82": 1.0,
+        "84": 0.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "7",
+      "from_link_no": 153,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "21": 1.0,
+        "76": 1.0,
+        "82": 1.0,
+        "84": 0.0
+      },
+      "name": "Junction 7"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 67,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "4": 120.0,
+        "5": 0.0,
+        "143": 0.0,
+        "155": 9.0
+      },
+      "name": "MLK Blvd and Douglas St WB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 67,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "4": 120.0,
+        "5": 0.0,
+        "143": 0.0,
+        "155": 4.0
+      },
+      "name": "MLK Blvd and Douglas St WB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 67,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "4": 131.0,
+        "5": 3.0,
+        "143": 0.0,
+        "155": 3.0
+      },
+      "name": "MLK Blvd and Douglas St WB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 67,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "4": 140.0,
+        "5": 4.0,
+        "143": 0.0,
+        "155": 5.0
+      },
+      "name": "MLK Blvd and Douglas St WB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 86,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "4": 6.0,
+        "5": 9.0,
+        "143": 1.0,
+        "155": 0.0
+      },
+      "name": "MLK Blvd and Douglas St SB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 86,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "4": 3.0,
+        "5": 16.0,
+        "143": 2.0,
+        "155": 0.0
+      },
+      "name": "MLK Blvd and Douglas St SB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 86,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "4": 5.0,
+        "5": 5.0,
+        "143": 6.0,
+        "155": 0.0
+      },
+      "name": "MLK Blvd and Douglas St SB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 86,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "4": 6.0,
+        "5": 6.0,
+        "143": 1.0,
+        "155": 0.0
+      },
+      "name": "MLK Blvd and Douglas St SB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 103,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "4": 0.0,
+        "5": 1.0,
+        "143": 122.0,
+        "155": 10.0
+      },
+      "name": "MLK Blvd and Douglas St EB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 103,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "4": 0.0,
+        "5": 3.0,
+        "143": 127.0,
+        "155": 19.0
+      },
+      "name": "MLK Blvd and Douglas St EB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 103,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "4": 0.0,
+        "5": 2.0,
+        "143": 128.0,
+        "155": 10.0
+      },
+      "name": "MLK Blvd and Douglas St EB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 103,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "4": 0.0,
+        "5": 1.0,
+        "143": 117.0,
+        "155": 19.0
+      },
+      "name": "MLK Blvd and Douglas St EB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 104,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "4": 1.0,
+        "5": 0.0,
+        "143": 1.0,
+        "155": 7.0
+      },
+      "name": "MLK Blvd and Douglas St NB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 104,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "4": 0.0,
+        "5": 0.0,
+        "143": 3.0,
+        "155": 8.0
+      },
+      "name": "MLK Blvd and Douglas St NB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 104,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "4": 0.0,
+        "5": 0.0,
+        "143": 1.0,
+        "155": 3.0
+      },
+      "name": "MLK Blvd and Douglas St NB"
+    },
+    {
+      "junction_id": "8",
+      "from_link_no": 104,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "4": 1.0,
+        "5": 0.0,
+        "143": 2.0,
+        "155": 8.0
+      },
+      "name": "MLK Blvd and Douglas St NB"
+    },
+    {
+      "junction_id": "809312722",
+      "from_link_no": 12,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "13": 1.0,
+        "71": 1.0
+      },
+      "name": "Junction 809312722"
+    },
+    {
+      "junction_id": "809312722",
+      "from_link_no": 12,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "13": 1.0,
+        "71": 1.0
+      },
+      "name": "Junction 809312722"
+    },
+    {
+      "junction_id": "809312722",
+      "from_link_no": 12,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "13": 1.0,
+        "71": 1.0
+      },
+      "name": "Junction 809312722"
+    },
+    {
+      "junction_id": "809312722",
+      "from_link_no": 12,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "13": 1.0,
+        "71": 1.0
+      },
+      "name": "Junction 809312722"
+    },
+    {
+      "junction_id": "9",
+      "from_link_no": 53,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "92": 0.0,
+        "94": 133.0,
+        "137": 0.0,
+        "144": 2.0
+      },
+      "name": "MLK Blvd and Peeples St WB"
+    },
+    {
+      "junction_id": "9",
+      "from_link_no": 53,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "92": 0.0,
+        "94": 121.0,
+        "137": 0.0,
+        "144": 2.0
+      },
+      "name": "MLK Blvd and Peeples St WB"
+    },
+    {
+      "junction_id": "9",
+      "from_link_no": 53,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "92": 1.0,
+        "94": 133.0,
+        "137": 0.0,
+        "144": 1.0
+      },
+      "name": "MLK Blvd and Peeples St WB"
+    },
+    {
+      "junction_id": "9",
+      "from_link_no": 53,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "92": 1.0,
+        "94": 155.0,
+        "137": 0.0,
+        "144": 0.0
+      },
+      "name": "MLK Blvd and Peeples St WB"
+    },
+    {
+      "junction_id": "9",
+      "from_link_no": 68,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "92": 2.0,
+        "94": 0.0,
+        "137": 2.0,
+        "144": 0.0
+      },
+      "name": "MLK Blvd and Peeples St NB"
+    },
+    {
+      "junction_id": "9",
+      "from_link_no": 68,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "92": 2.0,
+        "94": 0.0,
+        "137": 2.0,
+        "144": 0.0
+      },
+      "name": "MLK Blvd and Peeples St NB"
+    },
+    {
+      "junction_id": "9",
+      "from_link_no": 68,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "92": 1.0,
+        "94": 1.0,
+        "137": 1.0,
+        "144": 0.0
+      },
+      "name": "MLK Blvd and Peeples St NB"
+    },
+    {
+      "junction_id": "9",
+      "from_link_no": 68,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "92": 1.0,
+        "94": 1.0,
+        "137": 1.0,
+        "144": 0.0
+      },
+      "name": "MLK Blvd and Peeples St NB"
+    },
+    {
+      "junction_id": "9",
+      "from_link_no": 87,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "92": 0.0,
+        "94": 0.0,
+        "137": 102.0,
+        "144": 2.0
+      },
+      "name": "MLK Blvd and Peeples St EB"
+    },
+    {
+      "junction_id": "9",
+      "from_link_no": 87,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "92": 0.0,
+        "94": 0.0,
+        "137": 121.0,
+        "144": 1.0
+      },
+      "name": "MLK Blvd and Peeples St EB"
+    },
+    {
+      "junction_id": "9",
+      "from_link_no": 87,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "92": 2.0,
+        "94": 0.0,
+        "137": 134.0,
+        "144": 0.0
+      },
+      "name": "MLK Blvd and Peeples St EB"
+    },
+    {
+      "junction_id": "9",
+      "from_link_no": 87,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "92": 1.0,
+        "94": 0.0,
+        "137": 149.0,
+        "144": 1.0
+      },
+      "name": "MLK Blvd and Peeples St EB"
+    },
+    {
+      "junction_id": "9671310576",
+      "from_link_no": 56,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "51": 1.0,
+        "88": 1.0
+      },
+      "name": "Junction 9671310576"
+    },
+    {
+      "junction_id": "9671310576",
+      "from_link_no": 56,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "51": 1.0,
+        "88": 1.0
+      },
+      "name": "Junction 9671310576"
+    },
+    {
+      "junction_id": "9671310576",
+      "from_link_no": 56,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "51": 1.0,
+        "88": 1.0
+      },
+      "name": "Junction 9671310576"
+    },
+    {
+      "junction_id": "9671310576",
+      "from_link_no": 56,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "51": 1.0,
+        "88": 1.0
+      },
+      "name": "Junction 9671310576"
+    }
+  ],
+  "signal_plans": [
+    {
+      "sc_no": 1,
+      "junction_id": "1",
+      "synchro_intid": "1",
+      "name": "Junction 1",
+      "cycle_time": 108,
+      "offset": 3,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 1,
+          "phase": "1",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 2.6,
+          "min_green": 5,
+          "max_green": 8.6,
+          "veh_ext": 1.5,
+          "ring": 1,
+          "barrier": 1,
+          "position": 1,
+          "split": 14.999999999999998,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": false,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.8,
+          "min_green": 15,
+          "max_green": 35.4,
+          "veh_ext": 3.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 40.99999999999999,
+          "coordinated": true,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": false,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 6,
+          "phase": "6",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 4.0,
+          "all_red": 1.5,
+          "min_green": 15,
+          "max_green": 50.5,
+          "veh_ext": 3.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 2,
+          "split": 56.0,
+          "coordinated": true,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": false,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 7,
+          "phase": "7",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.8,
+          "min_green": 8,
+          "max_green": 46.4,
+          "veh_ext": 1.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 1,
+          "split": 51.99999999999999,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": false,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 10,
+      "junction_id": "10",
+      "synchro_intid": "10",
+      "name": "Junction 10",
+      "cycle_time": 108,
+      "offset": 1,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.0,
+          "min_green": 10,
+          "max_green": 75.2,
+          "veh_ext": 3.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 80.0,
+          "coordinated": true,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.7,
+          "min_green": 10,
+          "max_green": 22.5,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 28.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 11,
+      "junction_id": "11",
+      "synchro_intid": "11",
+      "name": "Junction 11",
+      "cycle_time": 108,
+      "offset": 88,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 1,
+          "phase": "1",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.3,
+          "min_green": 4,
+          "max_green": 10.9,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 1,
+          "split": 16.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.3,
+          "min_green": 10,
+          "max_green": 38.9,
+          "veh_ext": 3.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 43.99999999999999,
+          "coordinated": true,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 3,
+          "phase": "3",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.5,
+          "min_green": 4,
+          "max_green": 12.7,
+          "veh_ext": 1.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 1,
+          "split": 18.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.9,
+          "min_green": 10,
+          "max_green": 24.3,
+          "veh_ext": 3.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 30.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 5,
+          "phase": "5",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.5,
+          "all_red": 2.0,
+          "min_green": 4,
+          "max_green": 11.5,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 1,
+          "split": 17.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 6,
+          "phase": "6",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 4.5,
+          "all_red": 1.4,
+          "min_green": 10,
+          "max_green": 37.1,
+          "veh_ext": 3.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 2,
+          "split": 43.0,
+          "coordinated": true,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 2,
+      "junction_id": "2",
+      "synchro_intid": "2",
+      "name": "Junction 2",
+      "cycle_time": 108,
+      "offset": 19,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 1,
+          "phase": "1",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 2.2,
+          "min_green": 4,
+          "max_green": 6.0,
+          "veh_ext": 1.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 1,
+          "split": 12.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 2.3,
+          "min_green": 8,
+          "max_green": 27.9,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 34.0,
+          "coordinated": true,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 3,
+          "phase": "3",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 2.2,
+          "min_green": 4,
+          "max_green": 12.0,
+          "veh_ext": 1.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 1,
+          "split": 18.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 2.3,
+          "min_green": 8,
+          "max_green": 37.9,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 43.99999999999999,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 3,
+      "junction_id": "3",
+      "synchro_intid": "3",
+      "name": "Junction 3",
+      "cycle_time": 108,
+      "offset": 4,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 1,
+          "phase": "1",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 2.3,
+          "min_green": 4,
+          "max_green": 6.9,
+          "veh_ext": 1.5,
+          "ring": 1,
+          "barrier": 1,
+          "position": 1,
+          "split": 13.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 2.7,
+          "min_green": 8,
+          "max_green": 36.5,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 43.0,
+          "coordinated": true,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 3,
+          "phase": "3",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 2.2,
+          "min_green": 4,
+          "max_green": 12.0,
+          "veh_ext": 1.5,
+          "ring": 1,
+          "barrier": 2,
+          "position": 1,
+          "split": 18.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 2.3,
+          "min_green": 8,
+          "max_green": 27.9,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 34.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 4,
+      "junction_id": "4",
+      "synchro_intid": "4",
+      "name": "Junction 4",
+      "cycle_time": 108,
+      "offset": 0,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 1,
+          "phase": "1",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 2.0,
+          "min_green": 6,
+          "max_green": 7.2,
+          "veh_ext": 1.5,
+          "ring": 1,
+          "barrier": 1,
+          "position": 1,
+          "split": 13.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 2.7,
+          "min_green": 8,
+          "max_green": 27.5,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 34.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 3,
+          "phase": "3",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 2.0,
+          "min_green": 6,
+          "max_green": 11.2,
+          "veh_ext": 1.5,
+          "ring": 1,
+          "barrier": 2,
+          "position": 1,
+          "split": 17.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 2.3,
+          "min_green": 8,
+          "max_green": 37.9,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 43.99999999999999,
+          "coordinated": true,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 5,
+      "junction_id": "5",
+      "synchro_intid": "5",
+      "name": "Junction 5",
+      "cycle_time": 108,
+      "offset": 4,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 1,
+          "phase": "1",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.6,
+          "min_green": 6,
+          "max_green": 12.6,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 1,
+          "split": 18.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.7,
+          "min_green": 8,
+          "max_green": 42.5,
+          "veh_ext": 3.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 48.0,
+          "coordinated": true,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.9,
+          "min_green": 6,
+          "max_green": 36.3,
+          "veh_ext": 3.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 41.99999999999999,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 6,
+      "junction_id": "6",
+      "synchro_intid": "6",
+      "name": "Junction 6",
+      "cycle_time": 108,
+      "offset": 78,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.1,
+          "min_green": 10,
+          "max_green": 73.1,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 77.99999999999999,
+          "coordinated": true,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.4,
+          "min_green": 10,
+          "max_green": 24.8,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 30.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 7,
+      "junction_id": "7",
+      "synchro_intid": "7",
+      "name": "Junction 7",
+      "cycle_time": 108,
+      "offset": 84,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.1,
+          "min_green": 10,
+          "max_green": 73.1,
+          "veh_ext": 1.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 77.99999999999999,
+          "coordinated": true,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.5,
+          "min_green": 15,
+          "max_green": 24.7,
+          "veh_ext": 1.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 30.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 8,
+      "junction_id": "8",
+      "synchro_intid": "8",
+      "name": "Junction 8",
+      "cycle_time": 108,
+      "offset": 64,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 1,
+          "phase": "1",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.0,
+          "min_green": 6,
+          "max_green": 7.2,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 1,
+          "split": 12.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.1,
+          "min_green": 10,
+          "max_green": 64.1,
+          "veh_ext": 3.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 68.99999999999999,
+          "coordinated": true,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.3,
+          "min_green": 10,
+          "max_green": 21.9,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 27.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 9,
+      "junction_id": "9",
+      "synchro_intid": "9",
+      "name": "Junction 9",
+      "cycle_time": 108,
+      "offset": 16,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.3,
+          "min_green": 10,
+          "max_green": 75.9,
+          "veh_ext": 3.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 81.0,
+          "coordinated": true,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3.8,
+          "all_red": 1.4,
+          "min_green": 8,
+          "max_green": 21.8,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 27.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    }
+  ],
+  "signal_heads": [
+    {
+      "sc_no": 1,
+      "sg_no": 2,
+      "junction_id": "1",
+      "from_link_no": 6,
+      "link_no": 6,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 72.73,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 2,
+      "junction_id": "1",
+      "from_link_no": 6,
+      "link_no": 6,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 72.73,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 2,
+      "junction_id": "1",
+      "from_link_no": 6,
+      "link_no": 6,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 72.73,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 2,
+      "junction_id": "3",
+      "from_link_no": 8,
+      "link_no": 8,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 27.8,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 2,
+      "junction_id": "3",
+      "from_link_no": 8,
+      "link_no": 8,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 27.8,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 1,
+      "junction_id": "3",
+      "from_link_no": 8,
+      "link_no": 8,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 27.8,
+      "scnd_sg_no": 2,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 2,
+      "junction_id": "2",
+      "from_link_no": 11,
+      "link_no": 11,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 17.07,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 2,
+      "junction_id": "2",
+      "from_link_no": 11,
+      "link_no": 11,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 17.07,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 2,
+      "junction_id": "2",
+      "from_link_no": 11,
+      "link_no": 11,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 17.07,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 1,
+      "junction_id": "2",
+      "from_link_no": 11,
+      "link_no": 11,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 17.07,
+      "scnd_sg_no": 2,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 4,
+      "junction_id": "5",
+      "from_link_no": 13,
+      "link_no": 13,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 4.1,
+      "scnd_sg_no": null,
+      "movement": "SBR",
+      "turn": "right",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 4,
+      "junction_id": "5",
+      "from_link_no": 13,
+      "link_no": 13,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 4.1,
+      "scnd_sg_no": null,
+      "movement": "SBT/SBL",
+      "turn": "thru/left",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 2,
+      "junction_id": "7",
+      "from_link_no": 20,
+      "link_no": 20,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 33.09,
+      "scnd_sg_no": null,
+      "movement": "EBR/EBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 2,
+      "junction_id": "7",
+      "from_link_no": 20,
+      "link_no": 20,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 33.09,
+      "scnd_sg_no": null,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 2,
+      "junction_id": "6",
+      "from_link_no": 23,
+      "link_no": 23,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 11.6,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 2,
+      "junction_id": "6",
+      "from_link_no": 23,
+      "link_no": 23,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 11.6,
+      "scnd_sg_no": null,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 4,
+      "junction_id": "6",
+      "from_link_no": 27,
+      "link_no": 27,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 7.1,
+      "scnd_sg_no": null,
+      "movement": "SBR/SBT/SBL/SBU",
+      "turn": "right/thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 4,
+      "junction_id": "3",
+      "from_link_no": 29,
+      "link_no": 29,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 28.05,
+      "scnd_sg_no": null,
+      "movement": "SBR/SBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 4,
+      "junction_id": "3",
+      "from_link_no": 29,
+      "link_no": 29,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 28.05,
+      "scnd_sg_no": null,
+      "movement": "SBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 3,
+      "junction_id": "3",
+      "from_link_no": 29,
+      "link_no": 29,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 28.05,
+      "scnd_sg_no": 4,
+      "movement": "SBL/SBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 2,
+      "junction_id": "4",
+      "from_link_no": 30,
+      "link_no": 30,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 72.69,
+      "scnd_sg_no": null,
+      "movement": "SBR/SBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 2,
+      "junction_id": "4",
+      "from_link_no": 30,
+      "link_no": 30,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 72.69,
+      "scnd_sg_no": null,
+      "movement": "SBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 1,
+      "junction_id": "4",
+      "from_link_no": 30,
+      "link_no": 30,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 72.69,
+      "scnd_sg_no": 2,
+      "movement": "SBL/SBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 11,
+      "sg_no": 6,
+      "junction_id": "11",
+      "from_link_no": 32,
+      "link_no": 32,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 12.98,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 11,
+      "sg_no": 1,
+      "junction_id": "11",
+      "from_link_no": 32,
+      "link_no": 32,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 12.98,
+      "scnd_sg_no": 6,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 7,
+      "junction_id": "1",
+      "from_link_no": 37,
+      "link_no": 37,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 178.75,
+      "scnd_sg_no": null,
+      "movement": "NBR",
+      "turn": "right",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 7,
+      "junction_id": "1",
+      "from_link_no": 37,
+      "link_no": 37,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 178.75,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 7,
+      "junction_id": "1",
+      "from_link_no": 37,
+      "link_no": 37,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 178.75,
+      "scnd_sg_no": null,
+      "movement": "NBL",
+      "turn": "left",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 7,
+      "junction_id": "1",
+      "from_link_no": 37,
+      "link_no": 37,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 178.75,
+      "scnd_sg_no": null,
+      "movement": "NBL",
+      "turn": "left",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 4,
+      "junction_id": "2",
+      "from_link_no": 50,
+      "link_no": 50,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 6.6,
+      "scnd_sg_no": null,
+      "movement": "SBR",
+      "turn": "right",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 4,
+      "junction_id": "2",
+      "from_link_no": 50,
+      "link_no": 50,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 6.6,
+      "scnd_sg_no": null,
+      "movement": "SBT/SBL/SBU",
+      "turn": "thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 9,
+      "sg_no": 2,
+      "junction_id": "9",
+      "from_link_no": 53,
+      "link_no": 53,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 15.1,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 9,
+      "sg_no": 2,
+      "junction_id": "9",
+      "from_link_no": 53,
+      "link_no": 53,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 15.1,
+      "scnd_sg_no": null,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 2,
+      "junction_id": "2",
+      "from_link_no": 58,
+      "link_no": 58,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.53,
+      "scnd_sg_no": null,
+      "movement": "EBR",
+      "turn": "right",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 2,
+      "junction_id": "2",
+      "from_link_no": 58,
+      "link_no": 58,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.53,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 2,
+      "junction_id": "2",
+      "from_link_no": 58,
+      "link_no": 58,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.53,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 1,
+      "junction_id": "2",
+      "from_link_no": 58,
+      "link_no": 58,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.53,
+      "scnd_sg_no": 2,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 4,
+      "junction_id": "3",
+      "from_link_no": 60,
+      "link_no": 60,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 15.26,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 4,
+      "junction_id": "3",
+      "from_link_no": 60,
+      "link_no": 60,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 15.26,
+      "scnd_sg_no": null,
+      "movement": "NBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 3,
+      "junction_id": "3",
+      "from_link_no": 60,
+      "link_no": 60,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 15.26,
+      "scnd_sg_no": 4,
+      "movement": "NBL/NBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 8,
+      "sg_no": 2,
+      "junction_id": "8",
+      "from_link_no": 67,
+      "link_no": 67,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 36.64,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 8,
+      "sg_no": 2,
+      "junction_id": "8",
+      "from_link_no": 67,
+      "link_no": 67,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 36.64,
+      "scnd_sg_no": null,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 9,
+      "sg_no": 4,
+      "junction_id": "9",
+      "from_link_no": 68,
+      "link_no": 68,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 124.6,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT/NBL/NBU",
+      "turn": "right/thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 11,
+      "sg_no": 2,
+      "junction_id": "11",
+      "from_link_no": 73,
+      "link_no": 73,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 51.17,
+      "scnd_sg_no": null,
+      "movement": "EBR/EBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 11,
+      "sg_no": 5,
+      "junction_id": "11",
+      "from_link_no": 73,
+      "link_no": 73,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 51.17,
+      "scnd_sg_no": 2,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 4,
+      "junction_id": "7",
+      "from_link_no": 77,
+      "link_no": 77,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.09,
+      "scnd_sg_no": null,
+      "movement": "SBR/SBT/SBL/SBU",
+      "turn": "right/thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 2,
+      "junction_id": "5",
+      "from_link_no": 80,
+      "link_no": 80,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 38.06,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 2,
+      "junction_id": "5",
+      "from_link_no": 80,
+      "link_no": 80,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 38.06,
+      "scnd_sg_no": null,
+      "movement": "WBT/WBL/WBU",
+      "turn": "thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 4,
+      "junction_id": "7",
+      "from_link_no": 81,
+      "link_no": 81,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 65.1,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 4,
+      "junction_id": "7",
+      "from_link_no": 81,
+      "link_no": 81,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 65.1,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT/NBL/NBU",
+      "turn": "right/thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 11,
+      "sg_no": 4,
+      "junction_id": "11",
+      "from_link_no": 85,
+      "link_no": 85,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 57.15,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 11,
+      "sg_no": 4,
+      "junction_id": "11",
+      "from_link_no": 85,
+      "link_no": 85,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 57.15,
+      "scnd_sg_no": null,
+      "movement": "NBT/NBL/NBU",
+      "turn": "thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 8,
+      "sg_no": 4,
+      "junction_id": "8",
+      "from_link_no": 86,
+      "link_no": 86,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 41.74,
+      "scnd_sg_no": null,
+      "movement": "SBR/SBT/SBL/SBU",
+      "turn": "right/thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 9,
+      "sg_no": 2,
+      "junction_id": "9",
+      "from_link_no": 87,
+      "link_no": 87,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 13.1,
+      "scnd_sg_no": null,
+      "movement": "EBR/EBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 9,
+      "sg_no": 2,
+      "junction_id": "9",
+      "from_link_no": 87,
+      "link_no": 87,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 13.1,
+      "scnd_sg_no": null,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 6,
+      "junction_id": "1",
+      "from_link_no": 88,
+      "link_no": 88,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 29.46,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 6,
+      "junction_id": "1",
+      "from_link_no": 88,
+      "link_no": 88,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 29.46,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 1,
+      "junction_id": "1",
+      "from_link_no": 88,
+      "link_no": 88,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 29.46,
+      "scnd_sg_no": 6,
+      "movement": "EBL",
+      "turn": "left",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 2,
+      "junction_id": "5",
+      "from_link_no": 90,
+      "link_no": 90,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 18.9,
+      "scnd_sg_no": null,
+      "movement": "EBR/EBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 2,
+      "junction_id": "5",
+      "from_link_no": 90,
+      "link_no": 90,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 18.9,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 1,
+      "junction_id": "5",
+      "from_link_no": 90,
+      "link_no": 90,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 18.9,
+      "scnd_sg_no": 2,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 10,
+      "sg_no": 4,
+      "junction_id": "10",
+      "from_link_no": 91,
+      "link_no": 91,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 39.22,
+      "scnd_sg_no": null,
+      "movement": "SBR/SBT/SBL/SBU",
+      "turn": "right/thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 2,
+      "junction_id": "3",
+      "from_link_no": 95,
+      "link_no": 95,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 45.08,
+      "scnd_sg_no": null,
+      "movement": "EBR/EBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 2,
+      "junction_id": "3",
+      "from_link_no": 95,
+      "link_no": 95,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 45.08,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 1,
+      "junction_id": "3",
+      "from_link_no": 95,
+      "link_no": 95,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 45.08,
+      "scnd_sg_no": 2,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 2,
+      "junction_id": "4",
+      "from_link_no": 97,
+      "link_no": 97,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 75.89,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 2,
+      "junction_id": "4",
+      "from_link_no": 97,
+      "link_no": 97,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 75.89,
+      "scnd_sg_no": null,
+      "movement": "NBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 1,
+      "junction_id": "4",
+      "from_link_no": 97,
+      "link_no": 97,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 75.89,
+      "scnd_sg_no": 2,
+      "movement": "NBL/NBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 4,
+      "junction_id": "4",
+      "from_link_no": 99,
+      "link_no": 99,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 28.72,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 4,
+      "junction_id": "4",
+      "from_link_no": 99,
+      "link_no": 99,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 28.72,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 3,
+      "junction_id": "4",
+      "from_link_no": 99,
+      "link_no": 99,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 28.72,
+      "scnd_sg_no": 4,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 8,
+      "sg_no": 2,
+      "junction_id": "8",
+      "from_link_no": 103,
+      "link_no": 103,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 17.61,
+      "scnd_sg_no": null,
+      "movement": "EBR/EBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 8,
+      "sg_no": 1,
+      "junction_id": "8",
+      "from_link_no": 103,
+      "link_no": 103,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 17.61,
+      "scnd_sg_no": null,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 8,
+      "sg_no": 4,
+      "junction_id": "8",
+      "from_link_no": 104,
+      "link_no": 104,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 121.1,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT/NBL/NBU",
+      "turn": "right/thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 4,
+      "junction_id": "4",
+      "from_link_no": 106,
+      "link_no": 106,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 31.1,
+      "scnd_sg_no": null,
+      "movement": "EBR/EBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 4,
+      "junction_id": "4",
+      "from_link_no": 106,
+      "link_no": 106,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 31.1,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 3,
+      "junction_id": "4",
+      "from_link_no": 106,
+      "link_no": 106,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 31.1,
+      "scnd_sg_no": 4,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 10,
+      "sg_no": 4,
+      "junction_id": "10",
+      "from_link_no": 110,
+      "link_no": 110,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 124.6,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT/NBL/NBU",
+      "turn": "right/thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 10,
+      "sg_no": 2,
+      "junction_id": "10",
+      "from_link_no": 112,
+      "link_no": 112,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 5.6,
+      "scnd_sg_no": null,
+      "movement": "EBR/EBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 10,
+      "sg_no": 2,
+      "junction_id": "10",
+      "from_link_no": 112,
+      "link_no": 112,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 5.6,
+      "scnd_sg_no": null,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 10,
+      "sg_no": 2,
+      "junction_id": "10",
+      "from_link_no": 115,
+      "link_no": 115,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 18.09,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 10,
+      "sg_no": 2,
+      "junction_id": "10",
+      "from_link_no": 115,
+      "link_no": 115,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 18.09,
+      "scnd_sg_no": null,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 4,
+      "junction_id": "6",
+      "from_link_no": 117,
+      "link_no": 117,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 26.6,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT/NBL/NBU",
+      "turn": "right/thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 11,
+      "sg_no": 3,
+      "junction_id": "11",
+      "from_link_no": 126,
+      "link_no": 126,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 94.19,
+      "scnd_sg_no": null,
+      "movement": "SBR/SBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 11,
+      "sg_no": 3,
+      "junction_id": "11",
+      "from_link_no": 126,
+      "link_no": 126,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 94.19,
+      "scnd_sg_no": null,
+      "movement": "SBT/SBL/SBU",
+      "turn": "thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 4,
+      "junction_id": "5",
+      "from_link_no": 140,
+      "link_no": 140,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 107.1,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT/NBL/NBU",
+      "turn": "right/thru/left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 3,
+      "junction_id": "2",
+      "from_link_no": 148,
+      "link_no": 148,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 84.79,
+      "scnd_sg_no": null,
+      "movement": "NBR",
+      "turn": "right",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 3,
+      "junction_id": "2",
+      "from_link_no": 148,
+      "link_no": 148,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 84.79,
+      "scnd_sg_no": null,
+      "movement": "NBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 3,
+      "junction_id": "2",
+      "from_link_no": 148,
+      "link_no": 148,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 84.79,
+      "scnd_sg_no": null,
+      "movement": "NBL/NBU",
+      "turn": "left/Uturn",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 2,
+      "junction_id": "6",
+      "from_link_no": 150,
+      "link_no": 150,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 11.07,
+      "scnd_sg_no": null,
+      "movement": "EBR/EBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 2,
+      "junction_id": "6",
+      "from_link_no": 150,
+      "link_no": 150,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 11.07,
+      "scnd_sg_no": null,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 2,
+      "junction_id": "7",
+      "from_link_no": 153,
+      "link_no": 153,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 9.6,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 2,
+      "junction_id": "7",
+      "from_link_no": 153,
+      "link_no": 153,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 9.6,
+      "scnd_sg_no": null,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": true
+    }
+  ],
+  "meta": {
+    "seed": 812,
+    "detectors": [
+      {
+        "sc_no": 1,
+        "sg_no": 2,
+        "junction_id": "1",
+        "link_no": 6,
+        "lane": 1,
+        "pos": 57.49,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 2,
+        "junction_id": "1",
+        "link_no": 6,
+        "lane": 2,
+        "pos": 57.49,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 2,
+        "junction_id": "1",
+        "link_no": 6,
+        "lane": 3,
+        "pos": 57.49,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 2,
+        "junction_id": "3",
+        "link_no": 8,
+        "lane": 1,
+        "pos": 12.56,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 2,
+        "junction_id": "3",
+        "link_no": 8,
+        "lane": 2,
+        "pos": 12.56,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 1,
+        "junction_id": "3",
+        "link_no": 8,
+        "lane": 3,
+        "pos": 20.18,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "WBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 2,
+        "junction_id": "2",
+        "link_no": 11,
+        "lane": 1,
+        "pos": 1.83,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 2,
+        "junction_id": "2",
+        "link_no": 11,
+        "lane": 2,
+        "pos": 1.83,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 2,
+        "junction_id": "2",
+        "link_no": 11,
+        "lane": 3,
+        "pos": 1.83,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 1,
+        "junction_id": "2",
+        "link_no": 11,
+        "lane": 4,
+        "pos": 9.45,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "WBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 4,
+        "junction_id": "5",
+        "link_no": 13,
+        "lane": 2,
+        "pos": 1.0,
+        "length": 3.1,
+        "port_no": 4,
+        "movement": "SBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 2,
+        "junction_id": "7",
+        "link_no": 20,
+        "lane": 1,
+        "pos": 17.85,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 2,
+        "junction_id": "7",
+        "link_no": 20,
+        "lane": 2,
+        "pos": 25.47,
+        "length": 7.62,
+        "port_no": 2,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 2,
+        "junction_id": "6",
+        "link_no": 23,
+        "lane": 1,
+        "pos": 1.0,
+        "length": 10.6,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 2,
+        "junction_id": "6",
+        "link_no": 23,
+        "lane": 2,
+        "pos": 3.98,
+        "length": 7.62,
+        "port_no": 2,
+        "movement": "WBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 4,
+        "junction_id": "6",
+        "link_no": 27,
+        "lane": 1,
+        "pos": 1.0,
+        "length": 6.1,
+        "port_no": 4,
+        "movement": "SBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 4,
+        "junction_id": "3",
+        "link_no": 29,
+        "lane": 1,
+        "pos": 12.81,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 4,
+        "junction_id": "3",
+        "link_no": 29,
+        "lane": 2,
+        "pos": 12.81,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 3,
+        "junction_id": "3",
+        "link_no": 29,
+        "lane": 3,
+        "pos": 20.43,
+        "length": 7.62,
+        "port_no": 3,
+        "movement": "SBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 2,
+        "junction_id": "4",
+        "link_no": 30,
+        "lane": 1,
+        "pos": 57.45,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 2,
+        "junction_id": "4",
+        "link_no": 30,
+        "lane": 2,
+        "pos": 57.45,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 1,
+        "junction_id": "4",
+        "link_no": 30,
+        "lane": 3,
+        "pos": 65.07,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "SBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 11,
+        "sg_no": 6,
+        "junction_id": "11",
+        "link_no": 32,
+        "lane": 1,
+        "pos": 1.0,
+        "length": 11.98,
+        "port_no": 6,
+        "movement": "WBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 11,
+        "sg_no": 1,
+        "junction_id": "11",
+        "link_no": 32,
+        "lane": 2,
+        "pos": 5.36,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "WBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 7,
+        "junction_id": "1",
+        "link_no": 37,
+        "lane": 2,
+        "pos": 163.51,
+        "length": 15.24,
+        "port_no": 7,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 7,
+        "junction_id": "1",
+        "link_no": 37,
+        "lane": 3,
+        "pos": 171.13,
+        "length": 7.62,
+        "port_no": 7,
+        "movement": "NBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 7,
+        "junction_id": "1",
+        "link_no": 37,
+        "lane": 4,
+        "pos": 171.13,
+        "length": 7.62,
+        "port_no": 7,
+        "movement": "NBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 4,
+        "junction_id": "2",
+        "link_no": 50,
+        "lane": 2,
+        "pos": 1.0,
+        "length": 5.6,
+        "port_no": 4,
+        "movement": "SBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 9,
+        "sg_no": 2,
+        "junction_id": "9",
+        "link_no": 53,
+        "lane": 1,
+        "pos": 1.0,
+        "length": 14.1,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 9,
+        "sg_no": 2,
+        "junction_id": "9",
+        "link_no": 53,
+        "lane": 2,
+        "pos": 7.48,
+        "length": 7.62,
+        "port_no": 2,
+        "movement": "WBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 2,
+        "junction_id": "2",
+        "link_no": 58,
+        "lane": 2,
+        "pos": 17.29,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 2,
+        "junction_id": "2",
+        "link_no": 58,
+        "lane": 3,
+        "pos": 17.29,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 1,
+        "junction_id": "2",
+        "link_no": 58,
+        "lane": 4,
+        "pos": 24.91,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 4,
+        "junction_id": "3",
+        "link_no": 60,
+        "lane": 1,
+        "pos": 1.0,
+        "length": 14.26,
+        "port_no": 4,
+        "movement": "NBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 4,
+        "junction_id": "3",
+        "link_no": 60,
+        "lane": 2,
+        "pos": 1.0,
+        "length": 14.26,
+        "port_no": 4,
+        "movement": "NBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 3,
+        "junction_id": "3",
+        "link_no": 60,
+        "lane": 3,
+        "pos": 7.64,
+        "length": 7.62,
+        "port_no": 3,
+        "movement": "NBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 8,
+        "sg_no": 2,
+        "junction_id": "8",
+        "link_no": 67,
+        "lane": 1,
+        "pos": 21.4,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 8,
+        "sg_no": 2,
+        "junction_id": "8",
+        "link_no": 67,
+        "lane": 2,
+        "pos": 29.02,
+        "length": 7.62,
+        "port_no": 2,
+        "movement": "WBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 9,
+        "sg_no": 4,
+        "junction_id": "9",
+        "link_no": 68,
+        "lane": 1,
+        "pos": 109.36,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 11,
+        "sg_no": 2,
+        "junction_id": "11",
+        "link_no": 73,
+        "lane": 1,
+        "pos": 35.93,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 11,
+        "sg_no": 5,
+        "junction_id": "11",
+        "link_no": 73,
+        "lane": 2,
+        "pos": 43.55,
+        "length": 7.62,
+        "port_no": 5,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 4,
+        "junction_id": "7",
+        "link_no": 77,
+        "lane": 1,
+        "pos": 16.85,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 2,
+        "junction_id": "5",
+        "link_no": 80,
+        "lane": 1,
+        "pos": 22.82,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 2,
+        "junction_id": "5",
+        "link_no": 80,
+        "lane": 2,
+        "pos": 22.82,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 4,
+        "junction_id": "7",
+        "link_no": 81,
+        "lane": 1,
+        "pos": 49.86,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 4,
+        "junction_id": "7",
+        "link_no": 81,
+        "lane": 2,
+        "pos": 49.86,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 11,
+        "sg_no": 4,
+        "junction_id": "11",
+        "link_no": 85,
+        "lane": 1,
+        "pos": 41.91,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 11,
+        "sg_no": 4,
+        "junction_id": "11",
+        "link_no": 85,
+        "lane": 2,
+        "pos": 41.91,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 8,
+        "sg_no": 4,
+        "junction_id": "8",
+        "link_no": 86,
+        "lane": 1,
+        "pos": 26.5,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 9,
+        "sg_no": 2,
+        "junction_id": "9",
+        "link_no": 87,
+        "lane": 1,
+        "pos": 1.0,
+        "length": 12.1,
+        "port_no": 2,
+        "movement": "EBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 9,
+        "sg_no": 2,
+        "junction_id": "9",
+        "link_no": 87,
+        "lane": 2,
+        "pos": 5.48,
+        "length": 7.62,
+        "port_no": 2,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 6,
+        "junction_id": "1",
+        "link_no": 88,
+        "lane": 1,
+        "pos": 14.22,
+        "length": 15.24,
+        "port_no": 6,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 6,
+        "junction_id": "1",
+        "link_no": 88,
+        "lane": 2,
+        "pos": 14.22,
+        "length": 15.24,
+        "port_no": 6,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 1,
+        "junction_id": "1",
+        "link_no": 88,
+        "lane": 3,
+        "pos": 21.84,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 2,
+        "junction_id": "5",
+        "link_no": 90,
+        "lane": 1,
+        "pos": 3.66,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 2,
+        "junction_id": "5",
+        "link_no": 90,
+        "lane": 2,
+        "pos": 3.66,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 1,
+        "junction_id": "5",
+        "link_no": 90,
+        "lane": 3,
+        "pos": 11.28,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 10,
+        "sg_no": 4,
+        "junction_id": "10",
+        "link_no": 91,
+        "lane": 1,
+        "pos": 23.98,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 2,
+        "junction_id": "3",
+        "link_no": 95,
+        "lane": 1,
+        "pos": 29.84,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 2,
+        "junction_id": "3",
+        "link_no": 95,
+        "lane": 2,
+        "pos": 29.84,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 1,
+        "junction_id": "3",
+        "link_no": 95,
+        "lane": 3,
+        "pos": 37.46,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 2,
+        "junction_id": "4",
+        "link_no": 97,
+        "lane": 1,
+        "pos": 60.65,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 2,
+        "junction_id": "4",
+        "link_no": 97,
+        "lane": 2,
+        "pos": 60.65,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 1,
+        "junction_id": "4",
+        "link_no": 97,
+        "lane": 3,
+        "pos": 68.27,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "NBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 4,
+        "junction_id": "4",
+        "link_no": 99,
+        "lane": 1,
+        "pos": 13.48,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 4,
+        "junction_id": "4",
+        "link_no": 99,
+        "lane": 2,
+        "pos": 13.48,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 3,
+        "junction_id": "4",
+        "link_no": 99,
+        "lane": 3,
+        "pos": 21.1,
+        "length": 7.62,
+        "port_no": 3,
+        "movement": "WBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 8,
+        "sg_no": 2,
+        "junction_id": "8",
+        "link_no": 103,
+        "lane": 1,
+        "pos": 2.37,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 8,
+        "sg_no": 1,
+        "junction_id": "8",
+        "link_no": 103,
+        "lane": 2,
+        "pos": 9.99,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 8,
+        "sg_no": 4,
+        "junction_id": "8",
+        "link_no": 104,
+        "lane": 1,
+        "pos": 105.86,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 4,
+        "junction_id": "4",
+        "link_no": 106,
+        "lane": 1,
+        "pos": 15.86,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 4,
+        "junction_id": "4",
+        "link_no": 106,
+        "lane": 2,
+        "pos": 15.86,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 3,
+        "junction_id": "4",
+        "link_no": 106,
+        "lane": 3,
+        "pos": 23.48,
+        "length": 7.62,
+        "port_no": 3,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 10,
+        "sg_no": 4,
+        "junction_id": "10",
+        "link_no": 110,
+        "lane": 1,
+        "pos": 109.36,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 10,
+        "sg_no": 2,
+        "junction_id": "10",
+        "link_no": 112,
+        "lane": 1,
+        "pos": 1.0,
+        "length": 4.6,
+        "port_no": 2,
+        "movement": "EBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 10,
+        "sg_no": 2,
+        "junction_id": "10",
+        "link_no": 112,
+        "lane": 2,
+        "pos": 1.0,
+        "length": 4.6,
+        "port_no": 2,
+        "movement": "EBL",
+        "shortened": true
+      },
+      {
+        "sc_no": 10,
+        "sg_no": 2,
+        "junction_id": "10",
+        "link_no": 115,
+        "lane": 1,
+        "pos": 2.85,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 10,
+        "sg_no": 2,
+        "junction_id": "10",
+        "link_no": 115,
+        "lane": 2,
+        "pos": 10.47,
+        "length": 7.62,
+        "port_no": 2,
+        "movement": "WBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 4,
+        "junction_id": "6",
+        "link_no": 117,
+        "lane": 1,
+        "pos": 11.36,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 11,
+        "sg_no": 3,
+        "junction_id": "11",
+        "link_no": 126,
+        "lane": 1,
+        "pos": 78.95,
+        "length": 15.24,
+        "port_no": 3,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 11,
+        "sg_no": 3,
+        "junction_id": "11",
+        "link_no": 126,
+        "lane": 2,
+        "pos": 78.95,
+        "length": 15.24,
+        "port_no": 3,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 4,
+        "junction_id": "5",
+        "link_no": 140,
+        "lane": 1,
+        "pos": 91.86,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 3,
+        "junction_id": "2",
+        "link_no": 148,
+        "lane": 2,
+        "pos": 69.55,
+        "length": 15.24,
+        "port_no": 3,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 3,
+        "junction_id": "2",
+        "link_no": 148,
+        "lane": 3,
+        "pos": 77.17,
+        "length": 7.62,
+        "port_no": 3,
+        "movement": "NBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 2,
+        "junction_id": "6",
+        "link_no": 150,
+        "lane": 1,
+        "pos": 1.0,
+        "length": 10.07,
+        "port_no": 2,
+        "movement": "EBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 2,
+        "junction_id": "6",
+        "link_no": 150,
+        "lane": 2,
+        "pos": 3.45,
+        "length": 7.62,
+        "port_no": 2,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 2,
+        "junction_id": "7",
+        "link_no": 153,
+        "lane": 1,
+        "pos": 1.0,
+        "length": 8.6,
+        "port_no": 2,
+        "movement": "WBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 2,
+        "junction_id": "7",
+        "link_no": 153,
+        "lane": 2,
+        "pos": 1.98,
+        "length": 7.62,
+        "port_no": 2,
+        "movement": "WBL",
+        "shortened": false
+      }
+    ],
+    "entry_links": {},
+    "parallel_paths": [
+      {
+        "from_link": 81,
+        "to_link": 84,
+        "via": [
+          397,
+          400
+        ]
+      },
+      {
+        "from_link": 81,
+        "to_link": 76,
+        "via": [
+          399,
+          401
+        ]
+      },
+      {
+        "from_link": 153,
+        "to_link": 76,
+        "via": [
+          391,
+          393
+        ]
+      },
+      {
+        "from_link": 56,
+        "to_link": 88,
+        "via": [
+          441,
+          442
+        ]
+      }
+    ],
+    "notes": [
+      "Direct Vissim connector for saved U-turn 11/-pos_1216083267/-1216083267.",
+      "Direct Vissim connector for saved U-turn 202695965/-pos_19513017%232/-19513017%232.",
+      "17 approaches have a single exit and were given no routing decision (J10837914097 link 66, J10837914097 link 143, J1354443927 link 26, J1354443927 link 122, J1354443930 link 25, J1354443930 link 121, J1354443934 link 24, J1354443934 link 120, J202695942 link 21, J202695942 link 118, J202695973 link 40, J202695973 link 125, J6591130083 link 76, J6591130083 link 149, J809312722 link 109, JJ27 link 2, JJ27 link 34); vehicles have no choice to make there, and a decision would have hidden the next one from them.",
+      "38 approaches have no counts, so their ordinary movements were given an equal share and their U-turns none (J1939230364 link 35, J1939230364 link 93, J202596948 link 124, J202596948 link 127, J202596948 link 4, J202616961 link 1, J202616961 link 42, J202616961 link 43, J202648611 link 136, J202648611 link 16, J202648611 link 18, J202695945 link 130, J202695945 link 55, J202695945 link 84, J202695950 link 138, J202695950 link 139, J202695950 link 31, J202695954 link 142, J202695954 link 45, J202695954 link 65, J202695954 link 69, J202695959 link 113, J202695959 link 129, J202695959 link 15, J202695962 link 114, J202695962 link 134, J202695962 link 74, J202695965 link 133, J202695965 link 147, J202695965 link 46, J202695965 link 72, J7 link 153, J7 link 20, J7 link 77, J7 link 81, J809312722 link 12, J9 link 68, J9671310576 link 56). Left at zero the decision would have had no effect at all, and Vissim would have distributed those vehicles itself.",
+      "37 approaches have no counts in any interval; their turn split is an equal share, not a measurement.",
+      "Distributed 4 movement weights equally among parallel paths.",
+      "Minimum decision gap 3.33 m (fastest vehicle in one 1/10 s step).",
+      "junction 1939230364: approach is only 7.0 m: decision at 3.5 m after a route end at 2.0 m leaves 1.5 m of gap, under the 3.3 m one time step needs, so some vehicles may miss it",
+      "junction 202596948: approach is only 7.0 m: decision at 3.5 m after a route end at 2.0 m leaves 1.5 m of gap, under the 3.3 m one time step needs, so some vehicles may miss it",
+      "junction 202695950: approach is only 7.0 m: decision at 3.5 m after a route end at 2.0 m leaves 1.5 m of gap, under the 3.3 m one time step needs, so some vehicles may miss it",
+      "junction 5: approach is only 5.5 m: decision at 2.8 m after a route end at 2.0 m leaves 0.8 m of gap, under the 3.3 m one time step needs, so some vehicles may miss it",
+      "29 of 75 decisions moved upstream of their approach, so vehicles are told of the turn earlier.",
+      "Junction 1939230364, link 93: 3.11 m from routing decision to first connector, below the 3.33 m one-step gap. Check the simulation log for missed connections.",
+      "Junction 202596948, link 124: 3.11 m from routing decision to first connector, below the 3.33 m one-step gap. Check the simulation log for missed connections.",
+      "Junction 202695950, link 31: 3.11 m from routing decision to first connector, below the 3.33 m one-step gap. Check the simulation log for missed connections.",
+      "Junction 5, link 13: 2.35 m from routing decision to first connector, below the 3.33 m one-step gap. Check the simulation log for missed connections.",
+      "75 decisions combined and every driving behaviour already had VehRoutDecLookAhead set. Vissim joins a route to the next decision on the same link at simulation start, so vehicles change lanes for the turn after next instead of discovering it at the stop bar.",
+      "14 lanes are protected-permissive and carry an Or signal group; they yield only once a conflict area exists.",
+      "14 lanes are permitted but never protected; they run on the opposing through phase and need a conflict area.",
+      "93/93 signalised lanes have one head per path, 93/93 approach heads upstream of the stop line, 5 lanes without a detector",
+      "14 heads carry an Or signal group, so a protected-permissive turn shows green on either phase. They do not yield until conflict areas exist.",
+      "13 detectors were shrunk to fit a short approach, so they hold a call for less time.",
+      "18 conflict areas are a U-turn conflicting with its own approach, because SUMO models a turnaround as a pivot on the spot and the exit retraces the approach. They were set passive: the bowtie polygon is not an interaction between two streams.",
+      "518 conflict areas are two movements leaving the same approach: both red, so each sees the other and neither yields.",
+      "899 conflict areas are merges or crossings decided by the turns: through, then right, then left, then U-turn.",
+      "47 conflict areas are at an unsignalised junction, where the major road's movement has priority over the minor road's.",
+      "14 conflict areas are a tie at an unsignalised junction -- two movements of equal rank, neither on a major road -- where the vehicle on the right has priority.",
+      "14 conflict areas are a U-turn joining its exit link, where the U-turn yields to the traffic already on it.",
+      "12 conflict areas are a merge outside any intersection, such as a slip lane rejoining the cross street: the road with more lanes has priority and the narrower stream yields.",
+      "108 conflict areas were made passive by Vissim and stay passive.",
+      "88 conflict areas involve a link that belongs to no single movement -- an approach or an exit carries them all -- and keep Vissim's status.",
+      "79 conflict areas are between movements of equal rank, such as two through movements, which a signal separates rather than a yield, or which meet head-on; they keep Vissim's status.",
+      "259 conflict areas changed under the US right-of-way rules.",
+      "21 stop signs let a right turn go on red once it has stopped, which the signal group alone cannot express.",
+      "23 right turns are not allowed on red in Synchro and got no stop sign."
+    ]
+  }
+}

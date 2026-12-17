@@ -1,0 +1,133 @@
+EntryLinkID,IntervalStart,IntervalEnd,EntryCount,FlowRate,NeedCalibration,IntersectionName
+--E6,28800,29700,0,0.0,Y,Calibration for Edge --E6
+-123219,28800,29700,0,0.0,Y,Calibration for Edge -123219
+-124547,28800,29700,0,0.0,Y,Calibration for Edge -124547
+-124705,28800,29700,0,0.0,Y,Calibration for Edge -124705
+-130811,28800,29700,0,0.0,Y,Calibration for Edge -130811
+-134994,28800,29700,0,0.0,Y,Calibration for Edge -134994
+-138544,28800,29700,0,0.0,Y,Calibration for Edge -138544
+-126862,28800,29700,12,48.0,N,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road
+-135376,28800,29700,16,64.0,N,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road
+-121333,28800,29700,37,148.0,N,Edge O Lake Drive and Murfreesboro Pike
+-121337,28800,29700,29,116.0,N,Edge O Lake Drive and Murfreesboro Pike
+-128039,28800,29700,31,124.0,N,Forest View Drive and Murfreesboro Pike
+-138529,28800,29700,20,80.0,N,Forest View Drive and Murfreesboro Pike
+-121606,28800,29700,94,376.0,N,Hamilton Church Road and Murfreesboro Pike
+-124690,28800,29700,60,240.0,N,Hamilton Church Road and Murfreesboro Pike
+-137667,28800,29700,154,616.0,N,Murfreesboro Pike and Bell Road
+-123857,28800,29700,11,44.0,N,Murfreesboro Pike and Brooksboro Terrace
+-124714,28800,29700,158,632.0,N,Murfreesboro Pike and Brooksboro Terrace
+-125252,28800,29700,8,32.0,N,Murfreesboro Pike and Brooksboro Terrace
+-128018,28800,29700,64,256.0,N,Murfreesboro Pike and Lavergne Couchville Pike
+-134086,28800,29700,2,8.0,N,Murfreesboro Pike and Lavergne Couchville Pike
+-B2.51,28800,29700,326,1304.0,N,Murfreesboro Pike and Lavergne Couchville Pike
+-135766,28800,29700,47,188.0,N,Murfreesboro Pike and Mount View Road
+-137233,28800,29700,91,364.0,N,Murfreesboro Pike and Mount View Road
+-130819,28800,29700,19,76.0,N,Murfreesboro Pike and Rural Hill Road
+-138570,28800,29700,37,148.0,N,Murfreesboro Pike and Rural Hill Road
+-127625,28800,29700,34,136.0,N,Old Hickory Blvd and Murfreesboro Rd
+-136635,28800,29700,2,8.0,N,Old Hickory Blvd and Murfreesboro Rd
+-124517,28800,29700,76,304.0,N,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd
+-127693,28800,29700,19,76.0,N,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd
+-136132,28800,29700,108,432.0,N,clusterJ266_J268
+-134696,28800,29700,96,384.0,N,clusterJ274_J276
+-117064.20,28800,29700,95,380.0,N,clusterJ328_J331
+--E6,29700,30600,0,0.0,Y,Calibration for Edge --E6
+-123219,29700,30600,0,0.0,Y,Calibration for Edge -123219
+-124547,29700,30600,0,0.0,Y,Calibration for Edge -124547
+-124705,29700,30600,0,0.0,Y,Calibration for Edge -124705
+-130811,29700,30600,0,0.0,Y,Calibration for Edge -130811
+-134994,29700,30600,0,0.0,Y,Calibration for Edge -134994
+-138544,29700,30600,0,0.0,Y,Calibration for Edge -138544
+-126862,29700,30600,25,100.0,N,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road
+-135376,29700,30600,12,48.0,N,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road
+-121333,29700,30600,53,212.0,N,Edge O Lake Drive and Murfreesboro Pike
+-121337,29700,30600,17,68.0,N,Edge O Lake Drive and Murfreesboro Pike
+-128039,29700,30600,31,124.0,N,Forest View Drive and Murfreesboro Pike
+-138529,29700,30600,16,64.0,N,Forest View Drive and Murfreesboro Pike
+-121606,29700,30600,102,408.0,N,Hamilton Church Road and Murfreesboro Pike
+-124690,29700,30600,46,184.0,N,Hamilton Church Road and Murfreesboro Pike
+-137667,29700,30600,131,524.0,N,Murfreesboro Pike and Bell Road
+-123857,29700,30600,22,88.0,N,Murfreesboro Pike and Brooksboro Terrace
+-124714,29700,30600,163,652.0,N,Murfreesboro Pike and Brooksboro Terrace
+-125252,29700,30600,12,48.0,N,Murfreesboro Pike and Brooksboro Terrace
+-128018,29700,30600,73,292.0,N,Murfreesboro Pike and Lavergne Couchville Pike
+-134086,29700,30600,3,12.0,N,Murfreesboro Pike and Lavergne Couchville Pike
+-B2.51,29700,30600,288,1152.0,N,Murfreesboro Pike and Lavergne Couchville Pike
+-135766,29700,30600,58,232.0,N,Murfreesboro Pike and Mount View Road
+-137233,29700,30600,96,384.0,N,Murfreesboro Pike and Mount View Road
+-130819,29700,30600,14,56.0,N,Murfreesboro Pike and Rural Hill Road
+-138570,29700,30600,34,136.0,N,Murfreesboro Pike and Rural Hill Road
+-127625,29700,30600,36,144.0,N,Old Hickory Blvd and Murfreesboro Rd
+-136635,29700,30600,8,32.0,N,Old Hickory Blvd and Murfreesboro Rd
+-124517,29700,30600,63,252.0,N,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd
+-127693,29700,30600,25,100.0,N,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd
+-136132,29700,30600,101,404.0,N,clusterJ266_J268
+-134696,29700,30600,88,352.0,N,clusterJ274_J276
+-117064.20,29700,30600,108,432.0,N,clusterJ328_J331
+--E6,30600,31500,0,0.0,Y,Calibration for Edge --E6
+-123219,30600,31500,0,0.0,Y,Calibration for Edge -123219
+-124547,30600,31500,0,0.0,Y,Calibration for Edge -124547
+-124705,30600,31500,0,0.0,Y,Calibration for Edge -124705
+-130811,30600,31500,0,0.0,Y,Calibration for Edge -130811
+-134994,30600,31500,0,0.0,Y,Calibration for Edge -134994
+-138544,30600,31500,0,0.0,Y,Calibration for Edge -138544
+-126862,30600,31500,14,56.0,N,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road
+-135376,30600,31500,10,40.0,N,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road
+-121333,30600,31500,46,184.0,N,Edge O Lake Drive and Murfreesboro Pike
+-121337,30600,31500,27,108.0,N,Edge O Lake Drive and Murfreesboro Pike
+-128039,30600,31500,41,164.0,N,Forest View Drive and Murfreesboro Pike
+-138529,30600,31500,19,76.0,N,Forest View Drive and Murfreesboro Pike
+-121606,30600,31500,91,364.0,N,Hamilton Church Road and Murfreesboro Pike
+-124690,30600,31500,47,188.0,N,Hamilton Church Road and Murfreesboro Pike
+-137667,30600,31500,142,568.0,N,Murfreesboro Pike and Bell Road
+-123857,30600,31500,17,68.0,N,Murfreesboro Pike and Brooksboro Terrace
+-124714,30600,31500,154,616.0,N,Murfreesboro Pike and Brooksboro Terrace
+-125252,30600,31500,14,56.0,N,Murfreesboro Pike and Brooksboro Terrace
+-128018,30600,31500,44,176.0,N,Murfreesboro Pike and Lavergne Couchville Pike
+-134086,30600,31500,2,8.0,N,Murfreesboro Pike and Lavergne Couchville Pike
+-B2.51,30600,31500,248,992.0,N,Murfreesboro Pike and Lavergne Couchville Pike
+-135766,30600,31500,82,328.0,N,Murfreesboro Pike and Mount View Road
+-137233,30600,31500,75,300.0,N,Murfreesboro Pike and Mount View Road
+-130819,30600,31500,18,72.0,N,Murfreesboro Pike and Rural Hill Road
+-138570,30600,31500,42,168.0,N,Murfreesboro Pike and Rural Hill Road
+-127625,30600,31500,33,132.0,N,Old Hickory Blvd and Murfreesboro Rd
+-136635,30600,31500,4,16.0,N,Old Hickory Blvd and Murfreesboro Rd
+-124517,30600,31500,74,296.0,N,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd
+-127693,30600,31500,33,132.0,N,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd
+-136132,30600,31500,80,320.0,N,clusterJ266_J268
+-134696,30600,31500,69,276.0,N,clusterJ274_J276
+-117064.20,30600,31500,123,492.0,N,clusterJ328_J331
+--E6,31500,32400,0,0.0,Y,Calibration for Edge --E6
+-123219,31500,32400,0,0.0,Y,Calibration for Edge -123219
+-124547,31500,32400,0,0.0,Y,Calibration for Edge -124547
+-124705,31500,32400,0,0.0,Y,Calibration for Edge -124705
+-130811,31500,32400,0,0.0,Y,Calibration for Edge -130811
+-134994,31500,32400,0,0.0,Y,Calibration for Edge -134994
+-138544,31500,32400,0,0.0,Y,Calibration for Edge -138544
+-126862,31500,32400,18,72.0,N,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road
+-135376,31500,32400,3,12.0,N,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road
+-121333,31500,32400,38,152.0,N,Edge O Lake Drive and Murfreesboro Pike
+-121337,31500,32400,22,88.0,N,Edge O Lake Drive and Murfreesboro Pike
+-128039,31500,32400,29,116.0,N,Forest View Drive and Murfreesboro Pike
+-138529,31500,32400,14,56.0,N,Forest View Drive and Murfreesboro Pike
+-121606,31500,32400,108,432.0,N,Hamilton Church Road and Murfreesboro Pike
+-124690,31500,32400,55,220.0,N,Hamilton Church Road and Murfreesboro Pike
+-137667,31500,32400,155,620.0,N,Murfreesboro Pike and Bell Road
+-123857,31500,32400,9,36.0,N,Murfreesboro Pike and Brooksboro Terrace
+-124714,31500,32400,146,584.0,N,Murfreesboro Pike and Brooksboro Terrace
+-125252,31500,32400,21,84.0,N,Murfreesboro Pike and Brooksboro Terrace
+-128018,31500,32400,51,204.0,N,Murfreesboro Pike and Lavergne Couchville Pike
+-134086,31500,32400,1,4.0,N,Murfreesboro Pike and Lavergne Couchville Pike
+-B2.51,31500,32400,231,924.0,N,Murfreesboro Pike and Lavergne Couchville Pike
+-135766,31500,32400,71,284.0,N,Murfreesboro Pike and Mount View Road
+-137233,31500,32400,75,300.0,N,Murfreesboro Pike and Mount View Road
+-130819,31500,32400,24,96.0,N,Murfreesboro Pike and Rural Hill Road
+-138570,31500,32400,29,116.0,N,Murfreesboro Pike and Rural Hill Road
+-127625,31500,32400,36,144.0,N,Old Hickory Blvd and Murfreesboro Rd
+-136635,31500,32400,11,44.0,N,Old Hickory Blvd and Murfreesboro Rd
+-124517,31500,32400,62,248.0,N,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd
+-127693,31500,32400,22,88.0,N,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd
+-136132,31500,32400,97,388.0,N,clusterJ266_J268
+-134696,31500,32400,65,260.0,N,clusterJ274_J276
+-117064.20,31500,32400,83,332.0,N,clusterJ328_J331

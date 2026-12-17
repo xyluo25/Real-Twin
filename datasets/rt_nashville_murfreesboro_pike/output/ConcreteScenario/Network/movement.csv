@@ -1,0 +1,250 @@
+MovementID,JunctionID,FromLinkID,ToLinkID,Bearing,Numbering,Turn,NeedCalibration,FromRoadID_OpenDrive,ToRoadID_OpenDrive,File_GridSmart,Date_GridSmart,IntersectionName_GridSmart,Turn_GridSmart,File_Synchro,IntersectionID_Synchro,Turn_Synchro
+2734/-123219/-116454,2734,-123219,-116454,49.33,5,right,Y,-123219,-116454,,,,,Synchro_signal.csv,,
+2734/-123219/-116453,2734,-123219,-116453,49.33,5,left,Y,-123219,-116453,,,,,Synchro_signal.csv,,
+2734/-123219/-116452,2734,-123219,-116452,49.33,5,Uturn,Y,-123219,-116452,,,,,Synchro_signal.csv,,
+2734/-B35/-116452,2734,-B35,-116452,137.55,14,right,Y,-B35,-116452,,,,,Synchro_signal.csv,,
+2734/-B35/-116454,2734,-B35,-116454,137.55,14,thru,Y,-B35,-116454,,,,,Synchro_signal.csv,,
+2734/-136319.55/-116453,2734,-136319.55,-116453,316.87,32,thru,Y,-136319.55,-116453,,,,,Synchro_signal.csv,,
+2734/-136319.55/-116452,2734,-136319.55,-116452,316.87,32,left,Y,-136319.55,-116452,,,,,Synchro_signal.csv,,
+2734/-136319.55/-116454,2734,-136319.55,-116454,316.87,32,Uturn,Y,-136319.55,-116454,,,,,Synchro_signal.csv,,
+3438/-138544/-125532,3438,-138544,-125532,47.13,5,right,Y,-138544,-125532,,,,,Synchro_signal.csv,,
+3438/-138544/-125533,3438,-138544,-125533,47.13,5,left,Y,-138544,-125533,,,,,Synchro_signal.csv,,
+3438/-118654/-125534,3438,-118654,-125534,140.03,14,right,Y,-118654,-125534,,,,,Synchro_signal.csv,,
+3438/-118654/-125532,3438,-118654,-125532,140.03,14,thru,Y,-118654,-125532,,,,,Synchro_signal.csv,,
+3438/-117318.73/-125533,3438,-117318.73,-125533,319.24,32,thru,Y,-117318.73,-125533,,,,,Synchro_signal.csv,,
+3438/-117318.73/-125534,3438,-117318.73,-125534,319.24,32,left,Y,-117318.73,-125534,,,,,Synchro_signal.csv,,
+3438/-117318.73/-125532,3438,-117318.73,-125532,319.24,32,Uturn,Y,-117318.73,-125532,,,,,Synchro_signal.csv,,
+5137/-124705/-B14,5137,-124705,-B14,41.52,4,right,Y,-124705,-B14,,,,,Synchro_signal.csv,,
+5137/-124705/-119885,5137,-124705,-119885,41.52,4,left,Y,-124705,-119885,,,,,Synchro_signal.csv,,
+5137/-124705/-119886,5137,-124705,-119886,41.52,4,Uturn,Y,-124705,-119886,,,,,Synchro_signal.csv,,
+5137/-119881/-119886,5137,-119881,-119886,132.98,13,right,Y,-119881,-119886,,,,,Synchro_signal.csv,,
+5137/-119881/-B14,5137,-119881,-B14,132.98,13,thru,Y,-119881,-B14,,,,,Synchro_signal.csv,,
+5137/-B13.150/-119885,5137,-B13.150,-119885,311.5,31,thru,Y,-B13.150,-119885,,,,,Synchro_signal.csv,,
+5137/-B13.150/-119886,5137,-B13.150,-119886,311.5,31,left,Y,-B13.150,-119886,,,,,Synchro_signal.csv,,
+5137/-B13.150/-B14,5137,-B13.150,-B14,311.5,31,Uturn,Y,-B13.150,-B14,,,,,Synchro_signal.csv,,
+7137/--E6/-124544,7137,--E6,-124544,55.86,6,right,Y,--E6,-124544,,,,,Synchro_signal.csv,,
+7137/--E6/-124543,7137,--E6,-124543,55.86,6,thru,Y,--E6,-124543,,,,,Synchro_signal.csv,,
+7137/--E6/--E10,7137,--E6,--E10,55.86,6,left,Y,--E6,--E10,,,,,Synchro_signal.csv,,
+7137/-EE10.68/-EE6,7137,-EE10.68,-EE6,138.62,14,right,Y,-EE10.68,-EE6,,,,,Synchro_signal.csv,,
+7137/-EE10.68/-124544,7137,-EE10.68,-124544,138.62,14,thru,Y,-EE10.68,-124544,,,,,Synchro_signal.csv,,
+7137/-EE10.68/-124543,7137,-EE10.68,-124543,138.62,14,left,Y,-EE10.68,-124543,,,,,Synchro_signal.csv,,
+7137/-EE10.68/--E10,7137,-EE10.68,--E10,138.62,14,Uturn,Y,-EE10.68,--E10,,,,,Synchro_signal.csv,,
+7137/-124547/--E10,7137,-124547,--E10,230.22,23,right,Y,-124547,--E10,,,,,Synchro_signal.csv,,
+7137/-124547/-EE6,7137,-124547,-EE6,230.22,23,thru,Y,-124547,-EE6,,,,,Synchro_signal.csv,,
+7137/-124547/-124544,7137,-124547,-124544,230.22,23,left,Y,-124547,-124544,,,,,Synchro_signal.csv,,
+7137/-124547/-124543,7137,-124547,-124543,230.22,23,Uturn,Y,-124547,-124543,,,,,Synchro_signal.csv,,
+7137/-130739.43/-124543,7137,-130739.43,-124543,320.09,32,right,Y,-130739.43,-124543,,,,,Synchro_signal.csv,,
+7137/-130739.43/--E10,7137,-130739.43,--E10,320.09,32,thru,Y,-130739.43,--E10,,,,,Synchro_signal.csv,,
+7137/-130739.43/-EE6,7137,-130739.43,-EE6,320.09,32,left,Y,-130739.43,-EE6,,,,,Synchro_signal.csv,,
+7137/-130739.43/-124544,7137,-130739.43,-124544,320.09,32,Uturn,Y,-130739.43,-124544,,,,,Synchro_signal.csv,,
+7975/-B18.84/-130810,7975,-B18.84,-130810,140.33,14,thru,Y,-B18.84,-130810,,,,,Synchro_signal.csv,,
+7975/-B18.84/-130809,7975,-B18.84,-130809,140.33,14,left,Y,-B18.84,-130809,,,,,Synchro_signal.csv,,
+7975/-B18.84/-EE14,7975,-B18.84,-EE14,140.33,14,Uturn,Y,-B18.84,-EE14,,,,,Synchro_signal.csv,,
+7975/-130811/-EE14,7975,-130811,-EE14,230.8,23,right,Y,-130811,-EE14,,,,,Synchro_signal.csv,,
+7975/-130811/-130810,7975,-130811,-130810,230.8,23,left,Y,-130811,-130810,,,,,Synchro_signal.csv,,
+7975/-130811/-130809,7975,-130811,-130809,230.8,23,Uturn,Y,-130811,-130809,,,,,Synchro_signal.csv,,
+7975/-119895/-130809,7975,-119895,-130809,322.97,32,right,Y,-119895,-130809,,,,,Synchro_signal.csv,,
+7975/-119895/-EE14,7975,-119895,-EE14,322.97,32,thru,Y,-119895,-EE14,,,,,Synchro_signal.csv,,
+D4405/-117064.516/-117060,D4405,-117064.516,-117060,16.54,2,thru,N,-117064.516,-117060,D4405.xls,03112025,Murfreesboro Pike and Bell Road,NBT,Synchro_signal.csv,D4405,NBT
+D4405/-117064.516/-117061,D4405,-117064.516,-117061,16.54,2,left,N,-117064.516,-117061,D4405.xls,03112025,Murfreesboro Pike and Bell Road,NBL,Synchro_signal.csv,D4405,NBL
+D4405/-117064.516/-117059,D4405,-117064.516,-117059,16.54,2,Uturn,N,-117064.516,-117059,D4405.xls,03112025,Murfreesboro Pike and Bell Road,NBU,Synchro_signal.csv,D4405,NBU
+D4405/-130835.69/-117059,D4405,-130835.69,-117059,141.78,14,right,N,-130835.69,-117059,D4405.xls,03112025,Murfreesboro Pike and Bell Road,EBR,Synchro_signal.csv,D4405,SER
+D4405/-130835.69/-117062,D4405,-130835.69,-117062,141.78,14,thru,N,-130835.69,-117062,D4405.xls,03112025,Murfreesboro Pike and Bell Road,EBT,Synchro_signal.csv,D4405,SET
+D4405/-130835.69/-117060,D4405,-130835.69,-117060,141.78,14,left,N,-130835.69,-117060,D4405.xls,03112025,Murfreesboro Pike and Bell Road,EBL,Synchro_signal.csv,D4405,SEL
+D4405/-130835.69/-117061,D4405,-130835.69,-117061,141.78,14,Uturn,N,-130835.69,-117061,D4405.xls,03112025,Murfreesboro Pike and Bell Road,EBU,Synchro_signal.csv,D4405,SEU
+D4405/-137667/-117061,D4405,-137667,-117061,195.48,20,right,N,-137667,-117061,D4405.xls,03112025,Murfreesboro Pike and Bell Road,SBR,Synchro_signal.csv,D4405,SBR
+D4405/-137667/-117059,D4405,-137667,-117059,195.48,20,thru,N,-137667,-117059,D4405.xls,03112025,Murfreesboro Pike and Bell Road,SBT,Synchro_signal.csv,D4405,SBT
+D4405/-137667/-117062,D4405,-137667,-117062,195.48,20,left,N,-137667,-117062,D4405.xls,03112025,Murfreesboro Pike and Bell Road,SBL,Synchro_signal.csv,D4405,SBL
+D4405/-137667/-117060,D4405,-137667,-117060,195.48,20,Uturn,N,-137667,-117060,D4405.xls,03112025,Murfreesboro Pike and Bell Road,SBU,Synchro_signal.csv,D4405,SBU
+D4405/-B28.313/-117060,D4405,-B28.313,-117060,318.2,32,right,N,-B28.313,-117060,D4405.xls,03112025,Murfreesboro Pike and Bell Road,WBR,Synchro_signal.csv,D4405,NWR
+D4405/-B28.313/-117061,D4405,-B28.313,-117061,318.2,32,thru,N,-B28.313,-117061,D4405.xls,03112025,Murfreesboro Pike and Bell Road,WBT,Synchro_signal.csv,D4405,NWT
+D4405/-B28.313/-117059,D4405,-B28.313,-117059,318.2,32,left,N,-B28.313,-117059,D4405.xls,03112025,Murfreesboro Pike and Bell Road,WBL,Synchro_signal.csv,D4405,NWL
+D4405/-B28.313/-117062,D4405,-B28.313,-117062,318.2,32,Uturn,N,-B28.313,-117062,D4405.xls,03112025,Murfreesboro Pike and Bell Road,WBU,Synchro_signal.csv,D4405,NWU
+D4414/-119880.197/-119002,D4414,-119880.197,-119002,342.21,34,right,N,-119880.197,-119002,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,NBR,Synchro_signal.csv,D4414,NBR
+D4414/-119880.197/-119001,D4414,-119880.197,-119001,342.21,34,thru,N,-119880.197,-119001,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,NBT,Synchro_signal.csv,D4414,NBT
+D4414/-119880.197/-119003,D4414,-119880.197,-119003,342.21,34,left,N,-119880.197,-119003,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,NBL,Synchro_signal.csv,D4414,NBL
+D4414/-119880.197/-119004,D4414,-119880.197,-119004,342.21,34,Uturn,N,-119880.197,-119004,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,NBU,Synchro_signal.csv,D4414,NBU
+D4414/-125252/-119004,D4414,-125252,-119004,76.69,8,right,N,-125252,-119004,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,EBR,Synchro_signal.csv,D4414,EBR
+D4414/-125252/-119002,D4414,-125252,-119002,76.69,8,thru,N,-125252,-119002,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,EBT,Synchro_signal.csv,D4414,EBT
+D4414/-125252/-119001,D4414,-125252,-119001,76.69,8,left,N,-125252,-119001,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,EBL,Synchro_signal.csv,D4414,EBL
+D4414/-125252/-119003,D4414,-125252,-119003,76.69,8,Uturn,N,-125252,-119003,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,EBU,Synchro_signal.csv,D4414,EBU
+D4414/-123851.77/-119003,D4414,-123851.77,-119003,161.85,16,right,N,-123851.77,-119003,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,SBR,Synchro_signal.csv,D4414,SBR
+D4414/-123851.77/-119004,D4414,-123851.77,-119004,161.85,16,thru,N,-123851.77,-119004,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,SBT,Synchro_signal.csv,D4414,SBT
+D4414/-123851.77/-119002,D4414,-123851.77,-119002,161.85,16,left,N,-123851.77,-119002,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,SBL,Synchro_signal.csv,D4414,SBL
+D4414/-123851.77/-119001,D4414,-123851.77,-119001,161.85,16,Uturn,N,-123851.77,-119001,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,SBU,Synchro_signal.csv,D4414,SBU
+D4414/-123857/-119001,D4414,-123857,-119001,252.0,25,right,N,-123857,-119001,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,WBR,Synchro_signal.csv,D4414,SWR
+D4414/-123857/-119003,D4414,-123857,-119003,252.0,25,thru,N,-123857,-119003,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,WBT,Synchro_signal.csv,D4414,SWT
+D4414/-123857/-119004,D4414,-123857,-119004,252.0,25,left,N,-123857,-119004,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,WBL,Synchro_signal.csv,D4414,SWL
+D4414/-123857/-119002,D4414,-123857,-119002,252.0,25,Uturn,N,-123857,-119002,D4414.xls,03112025,Murfreesboro Pike and Brooksboro Terrace,WBU,Synchro_signal.csv,D4414,SWU
+D4422/-126862/-119891,D4422,-126862,-119891,47.17,5,right,N,-126862,-119891,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBR,Synchro_signal.csv,D4422,NER
+D4422/-126862/-119889,D4422,-126862,-119889,47.17,5,thru,N,-126862,-119889,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBT,Synchro_signal.csv,D4422,NET
+D4422/-126862/-B13,D4422,-126862,-B13,47.17,5,left,N,-126862,-B13,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBL,Synchro_signal.csv,D4422,NEL
+D4422/-126862/-119888,D4422,-126862,-119888,47.17,5,Uturn,N,-126862,-119888,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBU,Synchro_signal.csv,D4422,NEU
+D4422/-B14.136/-119888,D4422,-B14.136,-119888,131.56,13,right,N,-B14.136,-119888,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBR,Synchro_signal.csv,D4422,SER
+D4422/-B14.136/-119891,D4422,-B14.136,-119891,131.56,13,thru,N,-B14.136,-119891,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBT,Synchro_signal.csv,D4422,SET
+D4422/-B14.136/-119889,D4422,-B14.136,-119889,131.56,13,left,N,-B14.136,-119889,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBL,Synchro_signal.csv,D4422,SEL
+D4422/-B14.136/-B13,D4422,-B14.136,-B13,131.56,13,Uturn,N,-B14.136,-B13,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBU,Synchro_signal.csv,D4422,SEU
+D4422/-135376/-B13,D4422,-135376,-B13,221.09,22,right,N,-135376,-B13,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBR,Synchro_signal.csv,D4422,SWR
+D4422/-135376/-119888,D4422,-135376,-119888,221.09,22,thru,N,-135376,-119888,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBT,Synchro_signal.csv,D4422,SWT
+D4422/-135376/-119891,D4422,-135376,-119891,221.09,22,left,N,-135376,-119891,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBL,Synchro_signal.csv,D4422,SWL
+D4422/-135376/-119889,D4422,-135376,-119889,221.09,22,Uturn,N,-135376,-119889,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBU,Synchro_signal.csv,D4422,SWU
+D4422/-EE14.160/-119889,D4422,-EE14.160,-119889,317.68,32,right,N,-EE14.160,-119889,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBR,Synchro_signal.csv,D4422,NWR
+D4422/-EE14.160/-B13,D4422,-EE14.160,-B13,317.68,32,thru,N,-EE14.160,-B13,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBT,Synchro_signal.csv,D4422,NWT
+D4422/-EE14.160/-119888,D4422,-EE14.160,-119888,317.68,32,left,N,-EE14.160,-119888,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBL,Synchro_signal.csv,D4422,NWL
+D4422/-EE14.160/-119891,D4422,-EE14.160,-119891,317.68,32,Uturn,N,-EE14.160,-119891,D4422.xls,03112025,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBU,Synchro_signal.csv,D4422,NWU
+D4425/-121333/-119881,D4425,-121333,-119881,41.32,4,right,N,-121333,-119881,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,NBR,Synchro_signal.csv,D4425,NER
+D4425/-121333/-119883,D4425,-121333,-119883,41.32,4,thru,N,-121333,-119883,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,NBT,Synchro_signal.csv,D4425,NET
+D4425/-121333/-119884,D4425,-121333,-119884,41.32,4,left,N,-121333,-119884,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,NBL,Synchro_signal.csv,D4425,NEL
+D4425/-121333/-119882,D4425,-121333,-119882,41.32,4,Uturn,N,-121333,-119882,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,NBU,Synchro_signal.csv,D4425,NEU
+D4425/-125221.102/-119882,D4425,-125221.102,-119882,135.34,14,right,N,-125221.102,-119882,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,EBR,Synchro_signal.csv,D4425,SER
+D4425/-125221.102/-119881,D4425,-125221.102,-119881,135.34,14,thru,N,-125221.102,-119881,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,EBT,Synchro_signal.csv,D4425,SET
+D4425/-125221.102/-119883,D4425,-125221.102,-119883,135.34,14,left,N,-125221.102,-119883,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,EBL,Synchro_signal.csv,D4425,SEL
+D4425/-125221.102/-119884,D4425,-125221.102,-119884,135.34,14,Uturn,N,-125221.102,-119884,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,EBU,Synchro_signal.csv,D4425,SEU
+D4425/-121337/-119884,D4425,-121337,-119884,223.6,22,right,N,-121337,-119884,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,SBR,Synchro_signal.csv,D4425,SWR
+D4425/-121337/-119882,D4425,-121337,-119882,223.6,22,thru,N,-121337,-119882,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,SBT,Synchro_signal.csv,D4425,SWT
+D4425/-121337/-119881,D4425,-121337,-119881,223.6,22,left,N,-121337,-119881,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,SBL,Synchro_signal.csv,D4425,SWL
+D4425/-121337/-119883,D4425,-121337,-119883,223.6,22,Uturn,N,-121337,-119883,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,SBU,Synchro_signal.csv,D4425,SWU
+D4425/-119885.151/-119883,D4425,-119885.151,-119883,313.0,31,right,N,-119885.151,-119883,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,WBR,Synchro_signal.csv,D4425,NWR
+D4425/-119885.151/-119884,D4425,-119885.151,-119884,313.0,31,thru,N,-119885.151,-119884,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,WBT,Synchro_signal.csv,D4425,NWT
+D4425/-119885.151/-119882,D4425,-119885.151,-119882,313.0,31,left,N,-119885.151,-119882,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,WBL,Synchro_signal.csv,D4425,NWL
+D4425/-119885.151/-119881,D4425,-119885.151,-119881,313.0,31,Uturn,N,-119885.151,-119881,D4425.xls,03112025,Edge O Lake Drive and Murfreesboro Pike,WBU,Synchro_signal.csv,D4425,NWU
+D4446/-138529/-118654,D4446,-138529,-118654,43.28,4,right,N,-138529,-118654,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,EBR,Synchro_signal.csv,D4446,NER
+D4446/-138529/-118655,D4446,-138529,-118655,43.28,4,thru,N,-138529,-118655,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,EBT,Synchro_signal.csv,D4446,NET
+D4446/-138529/-118656,D4446,-138529,-118656,43.28,4,left,N,-138529,-118656,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,EBL,Synchro_signal.csv,D4446,NEL
+D4446/-138529/-118657,D4446,-138529,-118657,43.28,4,Uturn,N,-138529,-118657,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,EBU,Synchro_signal.csv,D4446,NEU
+D4446/-B29.202/-118657,D4446,-B29.202,-118657,139.05,14,right,N,-B29.202,-118657,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,SBR,Synchro_signal.csv,D4446,SER
+D4446/-B29.202/-118654,D4446,-B29.202,-118654,139.05,14,thru,N,-B29.202,-118654,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,SBT,Synchro_signal.csv,D4446,SET
+D4446/-B29.202/-118655,D4446,-B29.202,-118655,139.05,14,left,N,-B29.202,-118655,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,SBL,Synchro_signal.csv,D4446,SEL
+D4446/-B29.202/-118656,D4446,-B29.202,-118656,139.05,14,Uturn,N,-B29.202,-118656,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,SBU,Synchro_signal.csv,D4446,SEU
+D4446/-128039/-118656,D4446,-128039,-118656,228.55,23,right,N,-128039,-118656,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,WBR,Synchro_signal.csv,D4446,SWR
+D4446/-128039/-118657,D4446,-128039,-118657,228.55,23,thru,N,-128039,-118657,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,WBT,Synchro_signal.csv,D4446,SWT
+D4446/-128039/-118654,D4446,-128039,-118654,228.55,23,left,N,-128039,-118654,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,WBL,Synchro_signal.csv,D4446,SWL
+D4446/-128039/-118655,D4446,-128039,-118655,228.55,23,Uturn,N,-128039,-118655,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,WBU,Synchro_signal.csv,D4446,SWU
+D4446/-125533.59/-118655,D4446,-125533.59,-118655,319.77,32,right,N,-125533.59,-118655,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,NBR,Synchro_signal.csv,D4446,NWR
+D4446/-125533.59/-118656,D4446,-125533.59,-118656,319.77,32,thru,N,-125533.59,-118656,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,NBT,Synchro_signal.csv,D4446,NWT
+D4446/-125533.59/-118657,D4446,-125533.59,-118657,319.77,32,left,N,-125533.59,-118657,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,NBL,Synchro_signal.csv,D4446,NWL
+D4446/-125533.59/-118654,D4446,-125533.59,-118654,319.77,32,Uturn,N,-125533.59,-118654,D4446.xls,03112025,Forest View Drive and Murfreesboro Pike,NBU,Synchro_signal.csv,D4446,NWU
+D4448/-124690/-T12,D4448,-124690,-T12,39.89,4,right,N,-124690,-T12,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,EBR,Synchro_signal.csv,D4448,NER
+D4448/-124690/-119897,D4448,-124690,-119897,39.89,4,thru,N,-124690,-119897,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,EBT,Synchro_signal.csv,D4448,NET
+D4448/-124690/-119896,D4448,-124690,-119896,39.89,4,left,N,-124690,-119896,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,EBL,Synchro_signal.csv,D4448,NEL
+D4448/-124690/-119898,D4448,-124690,-119898,39.89,4,Uturn,N,-124690,-119898,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,EBU,Synchro_signal.csv,D4448,NEU
+D4448/-117316.87/-119898,D4448,-117316.87,-119898,139.34,14,right,N,-117316.87,-119898,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,SBR,Synchro_signal.csv,D4448,SER
+D4448/-117316.87/-T12,D4448,-117316.87,-T12,139.34,14,thru,N,-117316.87,-T12,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,SBT,Synchro_signal.csv,D4448,SET
+D4448/-117316.87/-119897,D4448,-117316.87,-119897,139.34,14,left,N,-117316.87,-119897,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,SBL,Synchro_signal.csv,D4448,SEL
+D4448/-117316.87/-119896,D4448,-117316.87,-119896,139.34,14,Uturn,N,-117316.87,-119896,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,SBU,Synchro_signal.csv,D4448,SEU
+D4448/-121606/-119896,D4448,-121606,-119896,234.11,23,right,N,-121606,-119896,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,WBR,Synchro_signal.csv,D4448,SWR
+D4448/-121606/-119898,D4448,-121606,-119898,234.11,23,thru,N,-121606,-119898,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,WBT,Synchro_signal.csv,D4448,SWT
+D4448/-121606/-T12,D4448,-121606,-T12,234.11,23,left,N,-121606,-T12,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,WBL,Synchro_signal.csv,D4448,SWL
+D4448/-121606/-119897,D4448,-121606,-119897,234.11,23,Uturn,N,-121606,-119897,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,WBU,Synchro_signal.csv,D4448,SWU
+D4448/-T11.211/-119897,D4448,-T11.211,-119897,317.73,32,right,N,-T11.211,-119897,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,NBR,Synchro_signal.csv,D4448,NWR
+D4448/-T11.211/-119896,D4448,-T11.211,-119896,317.73,32,thru,N,-T11.211,-119896,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,NBT,Synchro_signal.csv,D4448,NWT
+D4448/-T11.211/-119898,D4448,-T11.211,-119898,317.73,32,left,N,-T11.211,-119898,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,NBL,Synchro_signal.csv,D4448,NWL
+D4448/-T11.211/-T12,D4448,-T11.211,-T12,317.73,32,Uturn,N,-T11.211,-T12,D4448.xls,03112025,Hamilton Church Road and Murfreesboro Pike,NBU,Synchro_signal.csv,D4448,NWU
+D4454/-112704.122.85/-119906,D4454,-112704.122.85,-119906,55.33,6,thru,N,-112704.122.85,-119906,D4454.xls,03112025,Hobson Pike and Murfreesboro Pike,EBT,Synchro_signal.csv,D4454,NET
+D4454/-112704.122.85/-119905,D4454,-112704.122.85,-119905,55.33,6,left,N,-112704.122.85,-119905,D4454.xls,03112025,Hobson Pike and Murfreesboro Pike,EBL,Synchro_signal.csv,D4454,NEL
+D4454/-112704.122.85/-119903,D4454,-112704.122.85,-119903,55.33,6,Uturn,N,-112704.122.85,-119903,D4454.xls,03112025,Hobson Pike and Murfreesboro Pike,EBU,Synchro_signal.csv,D4454,NEU
+D4454/-112346.35/-119904,D4454,-112346.35,-119904,144.63,14,thru,N,-112346.35,-119904,D4454.xls,03112025,Hobson Pike and Murfreesboro Pike,SBT,Synchro_signal.csv,D4454,SET
+D4454/-112346.35/-119906,D4454,-112346.35,-119906,144.63,14,left,N,-112346.35,-119906,D4454.xls,03112025,Hobson Pike and Murfreesboro Pike,SBL,Synchro_signal.csv,D4454,SEL
+D4454/-112346.35/-119905,D4454,-112346.35,-119905,144.63,14,Uturn,N,-112346.35,-119905,D4454.xls,03112025,Hobson Pike and Murfreesboro Pike,SBU,Synchro_signal.csv,D4454,SEU
+D4454/-134696.200/-119903,D4454,-134696.200,-119903,232.94,23,thru,N,-134696.200,-119903,D4454.xls,03112025,Hobson Pike and Murfreesboro Pike,WBT,Synchro_signal.csv,D4454,SWT
+D4454/-134696.200/-119904,D4454,-134696.200,-119904,232.94,23,left,N,-134696.200,-119904,D4454.xls,03112025,Hobson Pike and Murfreesboro Pike,WBL,Synchro_signal.csv,D4454,SWL
+D4454/-134696.200/-119906,D4454,-134696.200,-119906,232.94,23,Uturn,N,-134696.200,-119906,D4454.xls,03112025,Hobson Pike and Murfreesboro Pike,WBU,Synchro_signal.csv,D4454,SWU
+D4454/-112343/-119905,D4454,-112343,-119905,324.87,32,thru,N,-112343,-119905,D4454.xls,03112025,Hobson Pike and Murfreesboro Pike,NBT,Synchro_signal.csv,D4454,NWT
+D4454/-112343/-119903,D4454,-112343,-119903,324.87,32,left,N,-112343,-119903,D4454.xls,03112025,Hobson Pike and Murfreesboro Pike,NBL,Synchro_signal.csv,D4454,NWL
+D4454/-112343/-119904,D4454,-112343,-119904,324.87,32,Uturn,N,-112343,-119904,D4454.xls,03112025,Hobson Pike and Murfreesboro Pike,NBU,Synchro_signal.csv,D4454,NWU
+D4456/-134994/-B35.2,D4456,-134994,-B35.2,55.18,6,right,Y,-134994,-B35.2,,,,,Synchro_signal.csv,,
+D4456/-134994/-132995,D4456,-134994,-132995,55.18,6,left,Y,-134994,-132995,,,,,Synchro_signal.csv,,
+D4456/-115066.284/-132997,D4456,-115066.284,-132997,135.82,14,right,Y,-115066.284,-132997,,,,,Synchro_signal.csv,,
+D4456/-115066.284/-B35.2,D4456,-115066.284,-B35.2,135.82,14,thru,Y,-115066.284,-B35.2,,,,,Synchro_signal.csv,,
+D4456/-B34.158/-132995,D4456,-B34.158,-132995,317.53,32,thru,Y,-B34.158,-132995,,,,,Synchro_signal.csv,,
+D4456/-B34.158/-132997,D4456,-B34.158,-132997,317.53,32,left,Y,-B34.158,-132997,,,,,Synchro_signal.csv,,
+D4456/-B34.158/-B35.2,D4456,-B34.158,-B35.2,317.53,32,Uturn,Y,-B34.158,-B35.2,,,,,Synchro_signal.csv,,
+D4457/-134086/-B1,D4457,-134086,-B1,35.73,4,right,N,-134086,-B1,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,EBR,Synchro_signal.csv,D4457,NER
+D4457/-134086/-119913,D4457,-134086,-119913,35.73,4,thru,N,-134086,-119913,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,EBT,Synchro_signal.csv,D4457,NET
+D4457/-134086/-119914,D4457,-134086,-119914,35.73,4,left,N,-134086,-119914,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,EBL,Synchro_signal.csv,D4457,NEL
+D4457/-134086/-119915,D4457,-134086,-119915,35.73,4,Uturn,N,-134086,-119915,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,EBU,Synchro_signal.csv,D4457,NEU
+D4457/-131732.104/-119915,D4457,-131732.104,-119915,137.64,14,right,N,-131732.104,-119915,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,SBR,Synchro_signal.csv,D4457,SER
+D4457/-131732.104/-B1,D4457,-131732.104,-B1,137.64,14,thru,N,-131732.104,-B1,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,SBT,Synchro_signal.csv,D4457,SET
+D4457/-131732.104/-119913,D4457,-131732.104,-119913,137.64,14,left,N,-131732.104,-119913,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,SBL,Synchro_signal.csv,D4457,SEL
+D4457/-131732.104/-119914,D4457,-131732.104,-119914,137.64,14,Uturn,N,-131732.104,-119914,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,SBU,Synchro_signal.csv,D4457,SEU
+D4457/-128018/-119914,D4457,-128018,-119914,216.22,22,right,N,-128018,-119914,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,WBR,Synchro_signal.csv,D4457,SWR
+D4457/-128018/-119915,D4457,-128018,-119915,216.22,22,thru,N,-128018,-119915,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,WBT,Synchro_signal.csv,D4457,SWT
+D4457/-128018/-B1,D4457,-128018,-B1,216.22,22,left,N,-128018,-B1,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,WBL,Synchro_signal.csv,D4457,SWL
+D4457/-128018/-119913,D4457,-128018,-119913,216.22,22,Uturn,N,-128018,-119913,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,WBU,Synchro_signal.csv,D4457,SWU
+D4457/-B2.51/-119913,D4457,-B2.51,-119913,317.81,32,right,N,-B2.51,-119913,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,NBR,Synchro_signal.csv,D4457,NWR
+D4457/-B2.51/-119914,D4457,-B2.51,-119914,317.81,32,thru,N,-B2.51,-119914,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,NBT,Synchro_signal.csv,D4457,NWT
+D4457/-B2.51/-119915,D4457,-B2.51,-119915,317.81,32,left,N,-B2.51,-119915,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,NBL,Synchro_signal.csv,D4457,NWL
+D4457/-B2.51/-B1,D4457,-B2.51,-B1,317.81,32,Uturn,N,-B2.51,-B1,D4457.xls,03112025,Murfreesboro Pike and Lavergne Couchville Pike,NBU,Synchro_signal.csv,D4457,NWU
+D4463/-135766/-118821,D4463,-135766,-118821,47.58,5,right,N,-135766,-118821,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,EBR,Synchro_signal.csv,D4463,NER
+D4463/-135766/-118823,D4463,-135766,-118823,47.58,5,thru,N,-135766,-118823,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,EBT,Synchro_signal.csv,D4463,NET
+D4463/-135766/-118820,D4463,-135766,-118820,47.58,5,left,N,-135766,-118820,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,EBL,Synchro_signal.csv,D4463,NEL
+D4463/-135766/-118822,D4463,-135766,-118822,47.58,5,Uturn,N,-135766,-118822,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,EBU,Synchro_signal.csv,D4463,NEU
+D4463/-112788.312/-118822,D4463,-112788.312,-118822,145.55,15,right,N,-112788.312,-118822,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,SBR,Synchro_signal.csv,D4463,SER
+D4463/-112788.312/-118821,D4463,-112788.312,-118821,145.55,15,thru,N,-112788.312,-118821,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,SBT,Synchro_signal.csv,D4463,SET
+D4463/-112788.312/-118823,D4463,-112788.312,-118823,145.55,15,left,N,-112788.312,-118823,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,SBL,Synchro_signal.csv,D4463,SEL
+D4463/-112788.312/-118820,D4463,-112788.312,-118820,145.55,15,Uturn,N,-112788.312,-118820,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,SBU,Synchro_signal.csv,D4463,SEU
+D4463/-137233/-118820,D4463,-137233,-118820,225.66,23,right,N,-137233,-118820,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,WBR,Synchro_signal.csv,D4463,SWR
+D4463/-137233/-118822,D4463,-137233,-118822,225.66,23,thru,N,-137233,-118822,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,WBT,Synchro_signal.csv,D4463,SWT
+D4463/-137233/-118821,D4463,-137233,-118821,225.66,23,left,N,-137233,-118821,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,WBL,Synchro_signal.csv,D4463,SWL
+D4463/-137233/-118823,D4463,-137233,-118823,225.66,23,Uturn,N,-137233,-118823,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,WBU,Synchro_signal.csv,D4463,SWU
+D4463/-137224.68/-118823,D4463,-137224.68,-118823,319.36,32,right,N,-137224.68,-118823,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,NBR,Synchro_signal.csv,D4463,NWR
+D4463/-137224.68/-118820,D4463,-137224.68,-118820,319.36,32,thru,N,-137224.68,-118820,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,NBT,Synchro_signal.csv,D4463,NWT
+D4463/-137224.68/-118822,D4463,-137224.68,-118822,319.36,32,left,N,-137224.68,-118822,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,NBL,Synchro_signal.csv,D4463,NWL
+D4463/-137224.68/-118821,D4463,-137224.68,-118821,319.36,32,Uturn,N,-137224.68,-118821,D4463.xls,03112025,Murfreesboro Pike and Mount View Road,NBU,Synchro_signal.csv,D4463,NWU
+D4464/-136635/-B7,D4464,-136635,-B7,41.29,4,right,N,-136635,-B7,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,EBR,Synchro_signal.csv,D4464,NER
+D4464/-136635/-124486,D4464,-136635,-124486,41.29,4,left,N,-136635,-124486,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,EBL,Synchro_signal.csv,D4464,NEL
+D4464/-136635/-119909,D4464,-136635,-119909,41.29,4,Uturn,N,-136635,-119909,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,EBU,Synchro_signal.csv,D4464,NEU
+D4464/-135639.51/-119909,D4464,-135639.51,-119909,137.71,14,right,N,-135639.51,-119909,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,SBR,Synchro_signal.csv,D4464,SER
+D4464/-135639.51/-B7,D4464,-135639.51,-B7,137.71,14,thru,N,-135639.51,-B7,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,SBT,Synchro_signal.csv,D4464,SET
+D4464/-135639.51/-124485,D4464,-135639.51,-124485,137.71,14,left,N,-135639.51,-124485,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,SBL,Synchro_signal.csv,D4464,SEL
+D4464/-135639.51/-124486,D4464,-135639.51,-124486,137.71,14,Uturn,N,-135639.51,-124486,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,SBU,Synchro_signal.csv,D4464,SEU
+D4464/-127625/-124486,D4464,-127625,-124486,232.65,23,right,N,-127625,-124486,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,WBR,Synchro_signal.csv,D4464,SWR
+D4464/-127625/-B7,D4464,-127625,-B7,232.65,23,left,N,-127625,-B7,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,WBL,Synchro_signal.csv,D4464,SWL
+D4464/-127625/-124485,D4464,-127625,-124485,232.65,23,Uturn,N,-127625,-124485,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,WBU,Synchro_signal.csv,D4464,SWU
+D4464/-B8.306/-124485,D4464,-B8.306,-124485,317.62,32,right,N,-B8.306,-124485,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,NBR,Synchro_signal.csv,D4464,NWR
+D4464/-B8.306/-124486,D4464,-B8.306,-124486,317.62,32,thru,N,-B8.306,-124486,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,NBT,Synchro_signal.csv,D4464,NWT
+D4464/-B8.306/-119909,D4464,-B8.306,-119909,317.62,32,left,N,-B8.306,-119909,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,NBL,Synchro_signal.csv,D4464,NWL
+D4464/-B8.306/-B7,D4464,-B8.306,-B7,317.62,32,Uturn,N,-B8.306,-B7,D4464.xls,03112025,Old Hickory Blvd and Murfreesboro Rd,NBU,Synchro_signal.csv,D4464,NWU
+D4466/-127693/-117132,D4466,-127693,-117132,55.45,6,right,N,-127693,-117132,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBR,Synchro_signal.csv,D4466,NER
+D4466/-127693/-117133,D4466,-127693,-117133,55.45,6,thru,N,-127693,-117133,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBT,Synchro_signal.csv,D4466,NET
+D4466/-127693/-117135,D4466,-127693,-117135,55.45,6,left,N,-127693,-117135,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBL,Synchro_signal.csv,D4466,NEL
+D4466/-127693/-117134,D4466,-127693,-117134,55.45,6,Uturn,N,-127693,-117134,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBU,Synchro_signal.csv,D4466,NEU
+D4466/-136204.61/-117134,D4466,-136204.61,-117134,140.06,14,right,N,-136204.61,-117134,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBR,Synchro_signal.csv,D4466,SER
+D4466/-136204.61/-117132,D4466,-136204.61,-117132,140.06,14,thru,N,-136204.61,-117132,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBT,Synchro_signal.csv,D4466,SET
+D4466/-136204.61/-117133,D4466,-136204.61,-117133,140.06,14,left,N,-136204.61,-117133,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBL,Synchro_signal.csv,D4466,SEL
+D4466/-136204.61/-117135,D4466,-136204.61,-117135,140.06,14,Uturn,N,-136204.61,-117135,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBU,Synchro_signal.csv,D4466,SEU
+D4466/-124517.50/-117135,D4466,-124517.50,-117135,243.04,24,right,N,-124517.50,-117135,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBR,Synchro_signal.csv,D4466,SWR
+D4466/-124517.50/-117134,D4466,-124517.50,-117134,243.04,24,thru,N,-124517.50,-117134,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBT,Synchro_signal.csv,D4466,SWT
+D4466/-124517.50/-117132,D4466,-124517.50,-117132,243.04,24,left,N,-124517.50,-117132,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBL,Synchro_signal.csv,D4466,SWL
+D4466/-124517.50/-117133,D4466,-124517.50,-117133,243.04,24,Uturn,N,-124517.50,-117133,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBU,Synchro_signal.csv,D4466,SWU
+D4466/-115064/-117135,D4466,-115064,-117135,319.48,32,thru,N,-115064,-117135,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBT,Synchro_signal.csv,D4466,NWT
+D4466/-115064/-117134,D4466,-115064,-117134,319.48,32,left,N,-115064,-117134,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBL,Synchro_signal.csv,D4466,NWL
+D4466/-115064/-117132,D4466,-115064,-117132,319.48,32,Uturn,N,-115064,-117132,D4466.xls,03112025,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBU,Synchro_signal.csv,D4466,NWU
+D4477/-138570/-B20,D4477,-138570,-B20,34.94,3,right,N,-138570,-B20,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,EBR,Synchro_signal.csv,D4477,NER
+D4477/-138570/-119892,D4477,-138570,-119892,34.94,3,thru,N,-138570,-119892,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,EBT,Synchro_signal.csv,D4477,NET
+D4477/-138570/-119895,D4477,-138570,-119895,34.94,3,left,N,-138570,-119895,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,EBL,Synchro_signal.csv,D4477,NEL
+D4477/-138570/-119894,D4477,-138570,-119894,34.94,3,Uturn,N,-138570,-119894,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,EBU,Synchro_signal.csv,D4477,NEU
+D4477/-130810.136/-119894,D4477,-130810.136,-119894,142.51,14,right,N,-130810.136,-119894,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,SBR,Synchro_signal.csv,D4477,SER
+D4477/-130810.136/-B20,D4477,-130810.136,-B20,142.51,14,thru,N,-130810.136,-B20,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,SBT,Synchro_signal.csv,D4477,SET
+D4477/-130810.136/-119892,D4477,-130810.136,-119892,142.51,14,left,N,-130810.136,-119892,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,SBL,Synchro_signal.csv,D4477,SEL
+D4477/-130810.136/-119895,D4477,-130810.136,-119895,142.51,14,Uturn,N,-130810.136,-119895,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,SBU,Synchro_signal.csv,D4477,SEU
+D4477/-130819/-119895,D4477,-130819,-119895,230.37,23,right,N,-130819,-119895,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,WBR,Synchro_signal.csv,D4477,SWR
+D4477/-130819/-119894,D4477,-130819,-119894,230.37,23,thru,N,-130819,-119894,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,WBT,Synchro_signal.csv,D4477,SWT
+D4477/-130819/-B20,D4477,-130819,-B20,230.37,23,left,N,-130819,-B20,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,WBL,Synchro_signal.csv,D4477,SWL
+D4477/-130819/-119892,D4477,-130819,-119892,230.37,23,Uturn,N,-130819,-119892,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,WBU,Synchro_signal.csv,D4477,SWU
+D4477/-117061.289/-119892,D4477,-117061.289,-119892,322.71,32,right,N,-117061.289,-119892,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,NBR,Synchro_signal.csv,D4477,NWR
+D4477/-117061.289/-119895,D4477,-117061.289,-119895,322.71,32,thru,N,-117061.289,-119895,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,NBT,Synchro_signal.csv,D4477,NWT
+D4477/-117061.289/-119894,D4477,-117061.289,-119894,322.71,32,left,N,-117061.289,-119894,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,NBL,Synchro_signal.csv,D4477,NWL
+D4477/-117061.289/-B20,D4477,-117061.289,-B20,322.71,32,Uturn,N,-117061.289,-B20,D4477.xls,03112025,Murfreesboro Pike and Rural Hill Road,NBU,Synchro_signal.csv,D4477,NWU
+clusterJ261_J262_J263/-116454/-112345,clusterJ261_J262_J263,-116454,-112345,142.95,14,right,N,-116454,-112345,clusterJ261_J262_J263.xls,03112025,clusterJ261_J262_J263,SBR,Synchro_signal.csv,,
+clusterJ261_J262_J263/-116454/-112346,clusterJ261_J262_J263,-116454,-112346,142.95,14,thru,N,-116454,-112346,clusterJ261_J262_J263.xls,03112025,clusterJ261_J262_J263,SBT,Synchro_signal.csv,,
+clusterJ266_J268/-112704.122/-112338,clusterJ266_J268,-112704.122,-112338,57.5,6,right,N,-112704.122,-112338,clusterJ266_J268.xls,03112025,clusterJ266_J268,EBR,Synchro_signal.csv,,
+clusterJ266_J268/-112704.122/-112704.122.85,clusterJ266_J268,-112704.122,-112704.122.85,57.5,6,thru,N,-112704.122,-112704.122.85,clusterJ266_J268.xls,03112025,clusterJ266_J268,EBT,Synchro_signal.csv,,
+clusterJ274_J276/-134696/-112348,clusterJ274_J276,-134696,-112348,231.93,23,right,N,-134696,-112348,clusterJ274_J276.xls,03112025,clusterJ274_J276,WBR,Synchro_signal.csv,,
+clusterJ274_J276/-134696/-134696.200,clusterJ274_J276,-134696,-134696.200,231.93,23,thru,N,-134696,-134696.200,clusterJ274_J276.xls,03112025,clusterJ274_J276,WBT,Synchro_signal.csv,,
+clusterJ279_J283_J284/-124486/-112341,clusterJ279_J283_J284,-124486,-112341,322.73,32,right,N,-124486,-112341,clusterJ279_J283_J284.xls,03112025,clusterJ279_J283_J284,NBR,Synchro_signal.csv,,
+clusterJ279_J283_J284/-124486/-112343,clusterJ279_J283_J284,-124486,-112343,322.73,32,thru,N,-124486,-112343,clusterJ279_J283_J284.xls,03112025,clusterJ279_J283_J284,NBT,Synchro_signal.csv,,
+clusterJ303_J306_J307/-132995/-115065,clusterJ303_J306_J307,-132995,-115065,320.69,32,right,N,-132995,-115065,clusterJ303_J306_J307.xls,03112025,clusterJ303_J306_J307,NBR,Synchro_signal.csv,,
+clusterJ303_J306_J307/-132995/-115064,clusterJ303_J306_J307,-132995,-115064,320.69,32,thru,N,-132995,-115064,clusterJ303_J306_J307.xls,03112025,clusterJ303_J306_J307,NBT,Synchro_signal.csv,,
+clusterJ328_J331/-117064.20/-138419,clusterJ328_J331,-117064.20,-138419,16.68,2,thru,Y,-117064.20,-138419,clusterJ328_J331.xls,03112025,clusterJ328_J331,,Synchro_signal.csv,,
+clusterJ328_J331/-117064.20/-117064.479,clusterJ328_J331,-117064.20,-117064.479,16.68,2,thru,Y,-117064.20,-117064.479,clusterJ328_J331.xls,03112025,clusterJ328_J331,NBT,Synchro_signal.csv,,

@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "network_name": "phoenix",
+  "location": {
+    "netOffset": "-400352.46,-3704833.76",
+    "convBoundary": "45.91,0.00,2509.60,2086.66",
+    "origBoundary": "0.000000,0.000000,0.000000,0.000000",
+    "projParameter": "+proj=utm +zone=12 +ellps=WGS84 +datum=WGS84 +units=m +no_defs          "
+  },
+  "time_window": {
+    "start": 28800,
+    "end": 32400
+  },
+  "units": {
+    "distance": "m",
+    "speed": "m/s",
+    "time": "s after midnight",
+    "duration": "s",
+    "bearing": "degrees clockwise from north",
+    "flow": "vehicles/h"
+  },
+  "is_control_data": true,
+  "tables": {
+    "Supply.Node": "Network/node.csv",
+    "Supply.Link": "Network/link.csv",
+    "Supply.Lane": "Network/lane.csv",
+    "Supply.Movement": "Network/movement.csv",
+    "Supply.LaneConnection": "Network/lane_connection.csv",
+    "Demand.Observation": "Demand/observation.csv",
+    "Demand.ApproachVolume": "Demand/approach_volume.csv",
+    "Demand.Inflow": "Demand/inflow.csv",
+    "Route.TurningRatio": "Demand/turning_ratio.csv",
+    "TrafficControl.SignalPlan": "Signal/signal_plan.csv",
+    "TrafficControl.Phase": "Signal/phase.csv",
+    "TrafficControl.MovementControl": "Signal/movement_control.csv",
+    "TrafficControl.Detector": "Signal/detector.csv"
+  },
+  "assets": {
+    "Network/source.net.xml": "93959f985b188ae95afebdb23dd20782278915803ecf61bd231a83c5ad13d72b",
+    "Network/source.xodr": "688aa3668ac79138eaec91302bd5e616e21f2d9e2ed562a03cc3d29868f2a1eb"
+  }
+}

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-17 14:26:57 by Eclipse SUMO sumo Version 1.21.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="phoenix.net.xml"/>
+        <route-files value="phoenix.rou.xml"/>
+        <additional-files value="measure.add.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="trips.xml"/>
+        <tripinfo-output.write-unfinished value="true"/>
+        <vehroute-output value="routes.xml"/>
+        <vehroute-output.exit-times value="true"/>
+        <vehroute-output.write-unfinished value="true"/>
+        <statistic-output value="run_statistics.xml"/>
+    </output>
+
+    <time>
+        <begin value="28800"/>
+        <end value="32400"/>
+        <step-length value="0.1"/>
+    </time>
+
+    <report>
+        <no-warnings value="false"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <random_number>
+        <seed value="812"/>
+    </random_number>
+
+    <gui_only>
+        <start value="t"/>
+    </gui_only>
+
+</sumoConfiguration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <performance clockBegin="106889.87" clockEnd="106966.69" clockDuration="76.82" traciDuration="349.08" realTimeFactor="46.86" vehicleUpdatesPerSecond="121687.38" personUpdatesPerSecond="0.00" begin="28800.00" end="32400.00" duration="3600.00"/>
+    <vehicles loaded="9843" inserted="9431" running="262" waiting="412"/>
+    <teleports total="2" jam="0" yield="2" wrongLane="0"/>
+    <safety collisions="0" emergencyStops="0" emergencyBraking="8"/>
+    <persons loaded="0" running="0" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+    <vehicleTripStatistics count="9431" routeLength="776.39" speed="9.35" duration="99.12" waitingTime="26.92" timeLoss="45.61" departDelay="52.02" departDelayWaiting="808.20" totalTravelTime="934814.60" totalDepartDelay="823539.47"/>
+    <pedestrianStatistics number="0" routeLength="0.00" duration="0.00" timeLoss="0.00"/>
+    <rideStatistics number="0"/>
+    <transportStatistics number="0"/>
+</statistics>

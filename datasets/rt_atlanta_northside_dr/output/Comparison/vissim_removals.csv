@@ -1,0 +1,9 @@
+NativeDecision,Route,Reason,NativeLink,LinkID,Vehicles
+14,2,Next connector missed,65,-5088,30
+37,4,Lane change timeout,96,-5281,17
+47,2,Lane change timeout,224,-5649.47,8
+37,1,Lane change timeout,96,-5281,4
+14,1,Next connector missed,65,-5088,2
+107,1,Lane change timeout,136,-5506.335,2
+113,1,Lane change timeout,267,-5734,1
+92,2,Next connector missed,11,-4974,1

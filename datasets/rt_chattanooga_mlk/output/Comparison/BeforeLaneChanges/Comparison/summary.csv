@@ -1,0 +1,5 @@
+dataset,simulator,seconds,seed,requested,entered,exited,inside,waiting_to_enter,vehicle_km,vehicle_hours,network_kmh,teleports,collisions,braking,not_attempted,run,missed_turns,lost_in,lost_out,removed,missed_connector,lane_change_timeout
+rt_chattanooga_mlk,SUMO,3600,812,4020,4020,3960,60,0,1396.629,73.7157,18.95,0,0,2,0,before,,,,,,
+rt_chattanooga_mlk,SUMO,3600,812,4020,4020,3960,60,0,1396.712,74.7216,18.69,0,0,2,0,final,,,,,,
+rt_chattanooga_mlk,Aimsun,3600,812,4020,4063,4014,49,0,1423.493,69.4345,20.5,,,,,final,0,0,0,,,
+rt_chattanooga_mlk,Vissim,3600,812,4020,4018,3934,70,2,1422.064,85.2112,16.69,,,,,final,,,,14,0,14

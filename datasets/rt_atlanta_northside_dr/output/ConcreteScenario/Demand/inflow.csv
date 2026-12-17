@@ -1,0 +1,221 @@
+EntryLinkID,IntervalStart,IntervalEnd,EntryCount,FlowRate,NeedCalibration,IntersectionName
+-4950,28800,29700,0,0.0,Y,Calibration for Edge -4950
+-5095,28800,29700,0,0.0,Y,Calibration for Edge -5095
+-5147,28800,29700,0,0.0,Y,Calibration for Edge -5147
+-5152,28800,29700,0,0.0,Y,Calibration for Edge -5152
+-5207,28800,29700,0,0.0,Y,Calibration for Edge -5207
+-5224,28800,29700,0,0.0,Y,Calibration for Edge -5224
+-5268,28800,29700,0,0.0,Y,Calibration for Edge -5268
+-5277,28800,29700,0,0.0,Y,Calibration for Edge -5277
+-5280,28800,29700,0,0.0,Y,Calibration for Edge -5280
+-5290,28800,29700,0,0.0,Y,Calibration for Edge -5290
+-5360,28800,29700,0,0.0,Y,Calibration for Edge -5360
+-5600,28800,29700,0,0.0,Y,Calibration for Edge -5600
+-5650.104,28800,29700,0,0.0,Y,Calibration for Edge -5650.104
+-5655.40,28800,29700,0,0.0,Y,Calibration for Edge -5655.40
+-5726,28800,29700,0,0.0,Y,Calibration for Edge -5726
+-5801,28800,29700,0,0.0,Y,Calibration for Edge -5801
+-5805.98,28800,29700,0,0.0,Y,Calibration for Edge -5805.98
+-5704,28800,29700,44,176.0,N,SR 3 @ 10th Street
+-5734,28800,29700,129,516.0,N,SR 3 @ 10th Street
+-4945,28800,29700,17,68.0,N,SR 3 @ 11th St
+-5898,28800,29700,1,4.0,N,SR 3 @ 11th St
+-5887,28800,29700,0,0.0,N,SR 3 @ 14th Street - Hemphill
+-4980,28800,29700,134,536.0,N,SR 3 @ 17th Street
+-5036.67,28800,29700,63,252.0,N,SR 3 @ 17th Street
+-5109.26,28800,29700,74,296.0,N,SR 3 @ Bellemeade Avenue
+-5794.85,28800,29700,1,4.0,N,SR 3 @ Bellemeade Avenue
+-5303,28800,29700,10,40.0,N,SR 3 @ Cameron Madison Alexander Boulevard
+-5601,28800,29700,5,20.0,N,SR 3 @ Cameron Madison Alexander Boulevard
+-5509,28800,29700,6,24.0,N,SR 3 @ Carter Street
+-5269,28800,29700,0,0.0,N,SR 3 @ Deering Road
+-5281,28800,29700,89,356.0,N,SR 3 @ Deering Road
+--5596,28800,29700,12,48.0,N,SR 3 @ Fair St
+-5167,28800,29700,11,44.0,N,SR 3 @ Fair St
+-5549,28800,29700,3,12.0,N,SR 3 @ Hampton Street
+-5701,28800,29700,258,1032.0,N,SR 3 @ I-75 NB
+-5729,28800,29700,46,184.0,N,SR 3 @ I-75 NB
+-5506.335,28800,29700,251,1004.0,N,SR 3 @ I-75 SB
+-5048.48,28800,29700,79,316.0,N,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone
+-5233,28800,29700,79,316.0,N,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone
+-5023.145,28800,29700,66,264.0,N,SR 3 @ ML King Jr Drive
+-5433,28800,29700,0,0.0,N,SR 3 @ ML King Jr Drive
+-5434,28800,29700,0,0.0,N,SR 3 @ Magnolia Street
+-5651,28800,29700,5,20.0,N,SR 3 @ Magnolia Street
+-5106.12,28800,29700,2,8.0,N,SR 3 @ Marietta Street
+-5592,28800,29700,345,1380.0,N,SR 3 @ McDaniel Street / Greensferry Avenue
+-5637,28800,29700,12,48.0,N,SR 3 @ McDaniel Street / Greensferry Avenue
+-5847,28800,29700,112,448.0,N,SR 3 @ McDaniel Street / Greensferry Avenue
+-5349,28800,29700,57,228.0,N,SR 3 @ Mitchell Street
+-5649.47,28800,29700,56,224.0,N,SR 3 @ Mitchell Street
+-5401,28800,29700,14,56.0,N,SR 3 @ North Avenue
+-5559,28800,29700,35,140.0,N,SR 3 @ North Avenue
+-5572,28800,29700,8,32.0,N,SR 3 @ Tatnall Street/Chapel Street
+-5871,28800,29700,2,8.0,N,SR 3 @ Thurmond Street
+-5041,28800,29700,210,840.0,N,SR 3 @ US 278
+-5096,28800,29700,0,0.0,N,SR 3 @ US 278
+-4950,29700,30600,0,0.0,Y,Calibration for Edge -4950
+-5095,29700,30600,0,0.0,Y,Calibration for Edge -5095
+-5147,29700,30600,0,0.0,Y,Calibration for Edge -5147
+-5152,29700,30600,0,0.0,Y,Calibration for Edge -5152
+-5207,29700,30600,0,0.0,Y,Calibration for Edge -5207
+-5224,29700,30600,0,0.0,Y,Calibration for Edge -5224
+-5268,29700,30600,0,0.0,Y,Calibration for Edge -5268
+-5277,29700,30600,0,0.0,Y,Calibration for Edge -5277
+-5280,29700,30600,0,0.0,Y,Calibration for Edge -5280
+-5290,29700,30600,0,0.0,Y,Calibration for Edge -5290
+-5360,29700,30600,0,0.0,Y,Calibration for Edge -5360
+-5600,29700,30600,0,0.0,Y,Calibration for Edge -5600
+-5650.104,29700,30600,0,0.0,Y,Calibration for Edge -5650.104
+-5655.40,29700,30600,0,0.0,Y,Calibration for Edge -5655.40
+-5726,29700,30600,0,0.0,Y,Calibration for Edge -5726
+-5801,29700,30600,0,0.0,Y,Calibration for Edge -5801
+-5805.98,29700,30600,0,0.0,Y,Calibration for Edge -5805.98
+-5704,29700,30600,53,212.0,N,SR 3 @ 10th Street
+-5734,29700,30600,119,476.0,N,SR 3 @ 10th Street
+-4945,29700,30600,21,84.0,N,SR 3 @ 11th St
+-5898,29700,30600,1,4.0,N,SR 3 @ 11th St
+-5887,29700,30600,0,0.0,N,SR 3 @ 14th Street - Hemphill
+-4980,29700,30600,137,548.0,N,SR 3 @ 17th Street
+-5036.67,29700,30600,61,244.0,N,SR 3 @ 17th Street
+-5109.26,29700,30600,81,324.0,N,SR 3 @ Bellemeade Avenue
+-5794.85,29700,30600,0,0.0,N,SR 3 @ Bellemeade Avenue
+-5303,29700,30600,10,40.0,N,SR 3 @ Cameron Madison Alexander Boulevard
+-5601,29700,30600,4,16.0,N,SR 3 @ Cameron Madison Alexander Boulevard
+-5509,29700,30600,4,16.0,N,SR 3 @ Carter Street
+-5269,29700,30600,0,0.0,N,SR 3 @ Deering Road
+-5281,29700,30600,81,324.0,N,SR 3 @ Deering Road
+--5596,29700,30600,13,52.0,N,SR 3 @ Fair St
+-5167,29700,30600,16,64.0,N,SR 3 @ Fair St
+-5549,29700,30600,6,24.0,N,SR 3 @ Hampton Street
+-5701,29700,30600,257,1028.0,N,SR 3 @ I-75 NB
+-5729,29700,30600,36,144.0,N,SR 3 @ I-75 NB
+-5506.335,29700,30600,244,976.0,N,SR 3 @ I-75 SB
+-5048.48,29700,30600,73,292.0,N,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone
+-5233,29700,30600,76,304.0,N,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone
+-5023.145,29700,30600,67,268.0,N,SR 3 @ ML King Jr Drive
+-5433,29700,30600,0,0.0,N,SR 3 @ ML King Jr Drive
+-5434,29700,30600,0,0.0,N,SR 3 @ Magnolia Street
+-5651,29700,30600,5,20.0,N,SR 3 @ Magnolia Street
+-5106.12,29700,30600,2,8.0,N,SR 3 @ Marietta Street
+-5592,29700,30600,338,1352.0,N,SR 3 @ McDaniel Street / Greensferry Avenue
+-5637,29700,30600,10,40.0,N,SR 3 @ McDaniel Street / Greensferry Avenue
+-5847,29700,30600,121,484.0,N,SR 3 @ McDaniel Street / Greensferry Avenue
+-5349,29700,30600,60,240.0,N,SR 3 @ Mitchell Street
+-5649.47,29700,30600,62,248.0,N,SR 3 @ Mitchell Street
+-5401,29700,30600,14,56.0,N,SR 3 @ North Avenue
+-5559,29700,30600,31,124.0,N,SR 3 @ North Avenue
+-5572,29700,30600,8,32.0,N,SR 3 @ Tatnall Street/Chapel Street
+-5871,29700,30600,2,8.0,N,SR 3 @ Thurmond Street
+-5041,29700,30600,213,852.0,N,SR 3 @ US 278
+-5096,29700,30600,0,0.0,N,SR 3 @ US 278
+-4950,30600,31500,0,0.0,Y,Calibration for Edge -4950
+-5095,30600,31500,0,0.0,Y,Calibration for Edge -5095
+-5147,30600,31500,0,0.0,Y,Calibration for Edge -5147
+-5152,30600,31500,0,0.0,Y,Calibration for Edge -5152
+-5207,30600,31500,0,0.0,Y,Calibration for Edge -5207
+-5224,30600,31500,0,0.0,Y,Calibration for Edge -5224
+-5268,30600,31500,0,0.0,Y,Calibration for Edge -5268
+-5277,30600,31500,0,0.0,Y,Calibration for Edge -5277
+-5280,30600,31500,0,0.0,Y,Calibration for Edge -5280
+-5290,30600,31500,0,0.0,Y,Calibration for Edge -5290
+-5360,30600,31500,0,0.0,Y,Calibration for Edge -5360
+-5600,30600,31500,0,0.0,Y,Calibration for Edge -5600
+-5650.104,30600,31500,0,0.0,Y,Calibration for Edge -5650.104
+-5655.40,30600,31500,0,0.0,Y,Calibration for Edge -5655.40
+-5726,30600,31500,0,0.0,Y,Calibration for Edge -5726
+-5801,30600,31500,0,0.0,Y,Calibration for Edge -5801
+-5805.98,30600,31500,0,0.0,Y,Calibration for Edge -5805.98
+-5704,30600,31500,61,244.0,N,SR 3 @ 10th Street
+-5734,30600,31500,116,464.0,N,SR 3 @ 10th Street
+-4945,30600,31500,23,92.0,N,SR 3 @ 11th St
+-5898,30600,31500,2,8.0,N,SR 3 @ 11th St
+-5887,30600,31500,0,0.0,N,SR 3 @ 14th Street - Hemphill
+-4980,30600,31500,134,536.0,N,SR 3 @ 17th Street
+-5036.67,30600,31500,73,292.0,N,SR 3 @ 17th Street
+-5109.26,30600,31500,91,364.0,N,SR 3 @ Bellemeade Avenue
+-5794.85,30600,31500,0,0.0,N,SR 3 @ Bellemeade Avenue
+-5303,30600,31500,12,48.0,N,SR 3 @ Cameron Madison Alexander Boulevard
+-5601,30600,31500,9,36.0,N,SR 3 @ Cameron Madison Alexander Boulevard
+-5509,30600,31500,6,24.0,N,SR 3 @ Carter Street
+-5269,30600,31500,0,0.0,N,SR 3 @ Deering Road
+-5281,30600,31500,87,348.0,N,SR 3 @ Deering Road
+--5596,30600,31500,17,68.0,N,SR 3 @ Fair St
+-5167,30600,31500,15,60.0,N,SR 3 @ Fair St
+-5549,30600,31500,2,8.0,N,SR 3 @ Hampton Street
+-5701,30600,31500,207,828.0,N,SR 3 @ I-75 NB
+-5729,30600,31500,59,236.0,N,SR 3 @ I-75 NB
+-5506.335,30600,31500,266,1064.0,N,SR 3 @ I-75 SB
+-5048.48,30600,31500,85,340.0,N,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone
+-5233,30600,31500,77,308.0,N,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone
+-5023.145,30600,31500,74,296.0,N,SR 3 @ ML King Jr Drive
+-5433,30600,31500,0,0.0,N,SR 3 @ ML King Jr Drive
+-5434,30600,31500,0,0.0,N,SR 3 @ Magnolia Street
+-5651,30600,31500,5,20.0,N,SR 3 @ Magnolia Street
+-5106.12,30600,31500,3,12.0,N,SR 3 @ Marietta Street
+-5592,30600,31500,343,1372.0,N,SR 3 @ McDaniel Street / Greensferry Avenue
+-5637,30600,31500,11,44.0,N,SR 3 @ McDaniel Street / Greensferry Avenue
+-5847,30600,31500,129,516.0,N,SR 3 @ McDaniel Street / Greensferry Avenue
+-5349,30600,31500,62,248.0,N,SR 3 @ Mitchell Street
+-5649.47,30600,31500,66,264.0,N,SR 3 @ Mitchell Street
+-5401,30600,31500,16,64.0,N,SR 3 @ North Avenue
+-5559,30600,31500,35,140.0,N,SR 3 @ North Avenue
+-5572,30600,31500,9,36.0,N,SR 3 @ Tatnall Street/Chapel Street
+-5871,30600,31500,2,8.0,N,SR 3 @ Thurmond Street
+-5041,30600,31500,221,884.0,N,SR 3 @ US 278
+-5096,30600,31500,0,0.0,N,SR 3 @ US 278
+-4950,31500,32400,0,0.0,Y,Calibration for Edge -4950
+-5095,31500,32400,0,0.0,Y,Calibration for Edge -5095
+-5147,31500,32400,0,0.0,Y,Calibration for Edge -5147
+-5152,31500,32400,0,0.0,Y,Calibration for Edge -5152
+-5207,31500,32400,0,0.0,Y,Calibration for Edge -5207
+-5224,31500,32400,0,0.0,Y,Calibration for Edge -5224
+-5268,31500,32400,0,0.0,Y,Calibration for Edge -5268
+-5277,31500,32400,0,0.0,Y,Calibration for Edge -5277
+-5280,31500,32400,0,0.0,Y,Calibration for Edge -5280
+-5290,31500,32400,0,0.0,Y,Calibration for Edge -5290
+-5360,31500,32400,0,0.0,Y,Calibration for Edge -5360
+-5600,31500,32400,0,0.0,Y,Calibration for Edge -5600
+-5650.104,31500,32400,0,0.0,Y,Calibration for Edge -5650.104
+-5655.40,31500,32400,0,0.0,Y,Calibration for Edge -5655.40
+-5726,31500,32400,0,0.0,Y,Calibration for Edge -5726
+-5801,31500,32400,0,0.0,Y,Calibration for Edge -5801
+-5805.98,31500,32400,0,0.0,Y,Calibration for Edge -5805.98
+-5704,31500,32400,71,284.0,N,SR 3 @ 10th Street
+-5734,31500,32400,117,468.0,N,SR 3 @ 10th Street
+-4945,31500,32400,27,108.0,N,SR 3 @ 11th St
+-5898,31500,32400,3,12.0,N,SR 3 @ 11th St
+-5887,31500,32400,0,0.0,N,SR 3 @ 14th Street - Hemphill
+-4980,31500,32400,145,580.0,N,SR 3 @ 17th Street
+-5036.67,31500,32400,84,336.0,N,SR 3 @ 17th Street
+-5109.26,31500,32400,81,324.0,N,SR 3 @ Bellemeade Avenue
+-5794.85,31500,32400,1,4.0,N,SR 3 @ Bellemeade Avenue
+-5303,31500,32400,10,40.0,N,SR 3 @ Cameron Madison Alexander Boulevard
+-5601,31500,32400,5,20.0,N,SR 3 @ Cameron Madison Alexander Boulevard
+-5509,31500,32400,6,24.0,N,SR 3 @ Carter Street
+-5269,31500,32400,0,0.0,N,SR 3 @ Deering Road
+-5281,31500,32400,95,380.0,N,SR 3 @ Deering Road
+--5596,31500,32400,20,80.0,N,SR 3 @ Fair St
+-5167,31500,32400,22,88.0,N,SR 3 @ Fair St
+-5549,31500,32400,4,16.0,N,SR 3 @ Hampton Street
+-5701,31500,32400,213,852.0,N,SR 3 @ I-75 NB
+-5729,31500,32400,62,248.0,N,SR 3 @ I-75 NB
+-5506.335,31500,32400,254,1016.0,N,SR 3 @ I-75 SB
+-5048.48,31500,32400,86,344.0,N,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone
+-5233,31500,32400,72,288.0,N,SR 3 @ Ivan Allen Jr Blvd / Joseph Boone
+-5023.145,31500,32400,72,288.0,N,SR 3 @ ML King Jr Drive
+-5433,31500,32400,0,0.0,N,SR 3 @ ML King Jr Drive
+-5434,31500,32400,0,0.0,N,SR 3 @ Magnolia Street
+-5651,31500,32400,4,16.0,N,SR 3 @ Magnolia Street
+-5106.12,31500,32400,0,0.0,N,SR 3 @ Marietta Street
+-5592,31500,32400,326,1304.0,N,SR 3 @ McDaniel Street / Greensferry Avenue
+-5637,31500,32400,15,60.0,N,SR 3 @ McDaniel Street / Greensferry Avenue
+-5847,31500,32400,135,540.0,N,SR 3 @ McDaniel Street / Greensferry Avenue
+-5349,31500,32400,63,252.0,N,SR 3 @ Mitchell Street
+-5649.47,31500,32400,72,288.0,N,SR 3 @ Mitchell Street
+-5401,31500,32400,16,64.0,N,SR 3 @ North Avenue
+-5559,31500,32400,36,144.0,N,SR 3 @ North Avenue
+-5572,31500,32400,9,36.0,N,SR 3 @ Tatnall Street/Chapel Street
+-5871,31500,32400,4,16.0,N,SR 3 @ Thurmond Street
+-5041,31500,32400,199,796.0,N,SR 3 @ US 278
+-5096,31500,32400,0,0.0,N,SR 3 @ US 278

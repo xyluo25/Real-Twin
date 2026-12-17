@@ -1,0 +1,8 @@
+SignalID,OffsetSeconds_SUMO,OffsetSeconds_Aimsun,OffsetSeconds_VissimJob,VissimControllerFile,OffsetSeconds_VissimController
+cluster_1105879188_1105879277_1105879560_1105879625_#8more,50.0,50.0,50,rbc_timings_1.prbc,50.0
+cluster_1655457006_1655457009_5906917264_5913542432_#4more,76.0,76.0,76,rbc_timings_2.prbc,76.0
+cluster_1655457007_1655457008_5913700311_5913700312_#4more,88.0,88.0,88,rbc_timings_3.prbc,88.0
+cluster_1923791237_2203813886_2231137214_5913291209_#3more,54.0,54.0,54,rbc_timings_4.prbc,54.0
+cluster_2565193678_2565193679_256631215_2817519892_#8more,1.0,1.0,1,rbc_timings_5.prbc,1.0
+cluster_2787305554_2787305555_2787305601_2787305603_#7more,0.0,0.0,0,rbc_timings_6.prbc,0.0
+cluster_33781534_4806706815_4806706816_4806706819_#4more,0.0,0.0,0,rbc_timings_7.prbc,0.0

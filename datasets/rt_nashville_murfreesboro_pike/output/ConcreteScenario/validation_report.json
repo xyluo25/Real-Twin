@@ -1,0 +1,19 @@
+{
+  "valid": true,
+  "rows": {
+    "Supply.Node": 104,
+    "Supply.Link": 156,
+    "Supply.Lane": 348,
+    "Supply.Movement": 249,
+    "Supply.LaneConnection": 303,
+    "Demand.Observation": 780,
+    "Demand.ApproachVolume": 216,
+    "Demand.Inflow": 132,
+    "Route.TurningRatio": 780,
+    "TrafficControl.SignalPlan": 12,
+    "TrafficControl.Phase": 86,
+    "TrafficControl.MovementControl": 214,
+    "TrafficControl.Detector": 94
+  },
+  "unmeasured_movements": 54
+}

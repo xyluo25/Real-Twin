@@ -1,0 +1,5 @@
+NativeDecision,Route,Reason,NativeLink,LinkID,MovementID,FromLinkID,ToLinkID,ApproachHasData,UsesLaneFormula,ApproachLengthMetres,ApproachLanes,RemovedBefore,RemovedAfter,Change,AlignedRoute,BeforeNextConnector,BeforeAllowedLanes,BeforeDecisionHere,BeforeDistanceMetres,AfterNextConnector,AfterAllowedLanes,AfterDecisionHere,AfterDistanceMetres
+39,1,Next connector missed,8,-e105,cluster_1961538074_9672052329/-e105/-e108,-e105,-e108,False,True,6.41,3,63,0,-63,False,10020,1,True,2.348,10020,1,True,2.348
+39,3,Next connector missed,8,-e105,cluster_1961538074_9672052329/-e105/-e111,-e105,-e111,False,True,6.41,3,13,0,-13,False,10022,3,True,2.348,10022,3,True,2.348
+22,1,Lane change timeout,80,-e63,cluster_1105879188_1105879277_1105879560_1105879625_%238more/-e63/-e56,-e63,-e56,True,False,31.63,3,2,0,-2,True,10150,3,False,30.283,10150,3,False,30.283
+47,2,Lane change timeout,23,-e119,cluster_2787305554_2787305555_2787305601_2787305603_%237more/-e119/-e114,-e119,-e114,True,False,52.47,4,2,0,-2,False,10049,1,False,51.055,10049,1,False,51.055

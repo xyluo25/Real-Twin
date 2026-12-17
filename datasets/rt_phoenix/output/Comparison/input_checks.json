@@ -1,0 +1,29 @@
+{
+  "dataset": "rt_phoenix",
+  "links": 348,
+  "movements": 764,
+  "controllers": 13,
+  "entry_intervals": 268,
+  "turn_intervals": 3056,
+  "aimsun_rate_errors": 0,
+  "aimsun_turn_errors": 0,
+  "aimsun_offset_errors": 0,
+  "vissim_model": true,
+  "vissim_rate_errors": 0,
+  "vissim_turn_errors": 0,
+  "vissim_offset_errors": 0,
+  "restored_uturns": 2,
+  "sumo_turn_errors": 0,
+  "sumo_offset_errors": 0,
+  "conditioned_decisions": 0,
+  "conditioned_turn_intervals": 0,
+  "lane_pairs": 1045,
+  "road_pairs": 801,
+  "routes": 754,
+  "routes_aligned": 18,
+  "path_sections_aligned": 18,
+  "vissim_stationary_last_quarter_vehicle_seconds": {
+    "before": {},
+    "after": {}
+  }
+}

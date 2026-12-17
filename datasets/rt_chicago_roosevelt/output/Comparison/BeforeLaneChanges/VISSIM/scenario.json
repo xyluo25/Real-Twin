@@ -1,0 +1,7105 @@
+{
+  "network_name": "chicago_roosevelt",
+  "xodr_path": "chicago_roosevelt.xodr",
+  "sim_start_time": 28800,
+  "sim_end_time": 32400,
+  "vehicle_inputs": [
+    {
+      "link_no": 9,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e106"
+    },
+    {
+      "link_no": 12,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e109"
+    },
+    {
+      "link_no": 22,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e118"
+    },
+    {
+      "link_no": 31,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e18"
+    },
+    {
+      "link_no": 34,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e20"
+    },
+    {
+      "link_no": 42,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e28"
+    },
+    {
+      "link_no": 45,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e30"
+    },
+    {
+      "link_no": 47,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e32"
+    },
+    {
+      "link_no": 50,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e35"
+    },
+    {
+      "link_no": 53,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e38"
+    },
+    {
+      "link_no": 58,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e42"
+    },
+    {
+      "link_no": 92,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e74"
+    },
+    {
+      "link_no": 94,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e76"
+    },
+    {
+      "link_no": 101,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e82"
+    },
+    {
+      "link_no": 103,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e84"
+    },
+    {
+      "link_no": 111,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e91"
+    },
+    {
+      "link_no": 116,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e96"
+    },
+    {
+      "link_no": 118,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e98"
+    },
+    {
+      "link_no": 44,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 708.0,
+      "count": 177,
+      "name": "Clinton-Roosevelt"
+    },
+    {
+      "link_no": 66,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 280.0,
+      "count": 70,
+      "name": "Clinton-Roosevelt"
+    },
+    {
+      "link_no": 98,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 108.0,
+      "count": 27,
+      "name": "Clinton-Roosevelt"
+    },
+    {
+      "link_no": 68,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 32.0,
+      "count": 8,
+      "name": "Delano-Roosevelt"
+    },
+    {
+      "link_no": 17,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 500.0,
+      "count": 125,
+      "name": "Michigan-Rooseve"
+    },
+    {
+      "link_no": 23,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 988.0,
+      "count": 247,
+      "name": "Michigan-Rooseve"
+    },
+    {
+      "link_no": 77,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 376.0,
+      "count": 94,
+      "name": "Roosevelt and Clark"
+    },
+    {
+      "link_no": 81,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 236.0,
+      "count": 59,
+      "name": "Roosevelt and Clark"
+    },
+    {
+      "link_no": 88,
+      "interval_start": 28800,
+      "interval_end": 29700,
+      "volume": 296.0,
+      "count": 74,
+      "name": "State-Roosevelt"
+    },
+    {
+      "link_no": 9,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e106"
+    },
+    {
+      "link_no": 12,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e109"
+    },
+    {
+      "link_no": 22,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e118"
+    },
+    {
+      "link_no": 31,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e18"
+    },
+    {
+      "link_no": 34,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e20"
+    },
+    {
+      "link_no": 42,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e28"
+    },
+    {
+      "link_no": 45,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e30"
+    },
+    {
+      "link_no": 47,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e32"
+    },
+    {
+      "link_no": 50,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e35"
+    },
+    {
+      "link_no": 53,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e38"
+    },
+    {
+      "link_no": 58,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e42"
+    },
+    {
+      "link_no": 92,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e74"
+    },
+    {
+      "link_no": 94,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e76"
+    },
+    {
+      "link_no": 101,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e82"
+    },
+    {
+      "link_no": 103,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e84"
+    },
+    {
+      "link_no": 111,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e91"
+    },
+    {
+      "link_no": 116,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e96"
+    },
+    {
+      "link_no": 118,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e98"
+    },
+    {
+      "link_no": 44,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 588.0,
+      "count": 147,
+      "name": "Clinton-Roosevelt"
+    },
+    {
+      "link_no": 66,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 252.0,
+      "count": 63,
+      "name": "Clinton-Roosevelt"
+    },
+    {
+      "link_no": 98,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 88.0,
+      "count": 22,
+      "name": "Clinton-Roosevelt"
+    },
+    {
+      "link_no": 68,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 44.0,
+      "count": 11,
+      "name": "Delano-Roosevelt"
+    },
+    {
+      "link_no": 17,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 476.0,
+      "count": 119,
+      "name": "Michigan-Rooseve"
+    },
+    {
+      "link_no": 23,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 1032.0,
+      "count": 258,
+      "name": "Michigan-Rooseve"
+    },
+    {
+      "link_no": 77,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 500.0,
+      "count": 125,
+      "name": "Roosevelt and Clark"
+    },
+    {
+      "link_no": 81,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 340.0,
+      "count": 85,
+      "name": "Roosevelt and Clark"
+    },
+    {
+      "link_no": 88,
+      "interval_start": 29700,
+      "interval_end": 30600,
+      "volume": 320.0,
+      "count": 80,
+      "name": "State-Roosevelt"
+    },
+    {
+      "link_no": 9,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e106"
+    },
+    {
+      "link_no": 12,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e109"
+    },
+    {
+      "link_no": 22,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e118"
+    },
+    {
+      "link_no": 31,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e18"
+    },
+    {
+      "link_no": 34,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e20"
+    },
+    {
+      "link_no": 42,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e28"
+    },
+    {
+      "link_no": 45,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e30"
+    },
+    {
+      "link_no": 47,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e32"
+    },
+    {
+      "link_no": 50,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e35"
+    },
+    {
+      "link_no": 53,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e38"
+    },
+    {
+      "link_no": 58,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e42"
+    },
+    {
+      "link_no": 92,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e74"
+    },
+    {
+      "link_no": 94,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e76"
+    },
+    {
+      "link_no": 101,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e82"
+    },
+    {
+      "link_no": 103,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e84"
+    },
+    {
+      "link_no": 111,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e91"
+    },
+    {
+      "link_no": 116,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e96"
+    },
+    {
+      "link_no": 118,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e98"
+    },
+    {
+      "link_no": 44,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 636.0,
+      "count": 159,
+      "name": "Clinton-Roosevelt"
+    },
+    {
+      "link_no": 66,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 300.0,
+      "count": 75,
+      "name": "Clinton-Roosevelt"
+    },
+    {
+      "link_no": 98,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 112.0,
+      "count": 28,
+      "name": "Clinton-Roosevelt"
+    },
+    {
+      "link_no": 68,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 36.0,
+      "count": 9,
+      "name": "Delano-Roosevelt"
+    },
+    {
+      "link_no": 17,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 560.0,
+      "count": 140,
+      "name": "Michigan-Rooseve"
+    },
+    {
+      "link_no": 23,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 1204.0,
+      "count": 301,
+      "name": "Michigan-Rooseve"
+    },
+    {
+      "link_no": 77,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 392.0,
+      "count": 98,
+      "name": "Roosevelt and Clark"
+    },
+    {
+      "link_no": 81,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 304.0,
+      "count": 76,
+      "name": "Roosevelt and Clark"
+    },
+    {
+      "link_no": 88,
+      "interval_start": 30600,
+      "interval_end": 31500,
+      "volume": 264.0,
+      "count": 66,
+      "name": "State-Roosevelt"
+    },
+    {
+      "link_no": 9,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e106"
+    },
+    {
+      "link_no": 12,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e109"
+    },
+    {
+      "link_no": 22,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e118"
+    },
+    {
+      "link_no": 31,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e18"
+    },
+    {
+      "link_no": 34,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e20"
+    },
+    {
+      "link_no": 42,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e28"
+    },
+    {
+      "link_no": 45,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e30"
+    },
+    {
+      "link_no": 47,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e32"
+    },
+    {
+      "link_no": 50,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e35"
+    },
+    {
+      "link_no": 53,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e38"
+    },
+    {
+      "link_no": 58,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e42"
+    },
+    {
+      "link_no": 92,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e74"
+    },
+    {
+      "link_no": 94,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e76"
+    },
+    {
+      "link_no": 101,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e82"
+    },
+    {
+      "link_no": 103,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e84"
+    },
+    {
+      "link_no": 111,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e91"
+    },
+    {
+      "link_no": 116,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e96"
+    },
+    {
+      "link_no": 118,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 0.0,
+      "count": 0,
+      "name": "Calibration for Edge -e98"
+    },
+    {
+      "link_no": 44,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 608.0,
+      "count": 152,
+      "name": "Clinton-Roosevelt"
+    },
+    {
+      "link_no": 66,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 332.0,
+      "count": 83,
+      "name": "Clinton-Roosevelt"
+    },
+    {
+      "link_no": 98,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 128.0,
+      "count": 32,
+      "name": "Clinton-Roosevelt"
+    },
+    {
+      "link_no": 68,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 24.0,
+      "count": 6,
+      "name": "Delano-Roosevelt"
+    },
+    {
+      "link_no": 17,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 564.0,
+      "count": 141,
+      "name": "Michigan-Rooseve"
+    },
+    {
+      "link_no": 23,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 960.0,
+      "count": 240,
+      "name": "Michigan-Rooseve"
+    },
+    {
+      "link_no": 77,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 444.0,
+      "count": 111,
+      "name": "Roosevelt and Clark"
+    },
+    {
+      "link_no": 81,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 316.0,
+      "count": 79,
+      "name": "Roosevelt and Clark"
+    },
+    {
+      "link_no": 88,
+      "interval_start": 31500,
+      "interval_end": 32400,
+      "volume": 208.0,
+      "count": 52,
+      "name": "State-Roosevelt"
+    }
+  ],
+  "routing_decisions": [
+    {
+      "junction_id": "2231157628",
+      "from_link_no": 110,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "112": 1.0,
+        "114": 1.0
+      },
+      "name": "Junction 2231157628"
+    },
+    {
+      "junction_id": "2231157628",
+      "from_link_no": 110,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "112": 1.0,
+        "114": 1.0
+      },
+      "name": "Junction 2231157628"
+    },
+    {
+      "junction_id": "2231157628",
+      "from_link_no": 110,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "112": 1.0,
+        "114": 1.0
+      },
+      "name": "Junction 2231157628"
+    },
+    {
+      "junction_id": "2231157628",
+      "from_link_no": 110,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "112": 1.0,
+        "114": 1.0
+      },
+      "name": "Junction 2231157628"
+    },
+    {
+      "junction_id": "2231157628",
+      "from_link_no": 113,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "108": 1.0,
+        "112": 1.0
+      },
+      "name": "Junction 2231157628"
+    },
+    {
+      "junction_id": "2231157628",
+      "from_link_no": 113,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "108": 1.0,
+        "112": 1.0
+      },
+      "name": "Junction 2231157628"
+    },
+    {
+      "junction_id": "2231157628",
+      "from_link_no": 113,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "108": 1.0,
+        "112": 1.0
+      },
+      "name": "Junction 2231157628"
+    },
+    {
+      "junction_id": "2231157628",
+      "from_link_no": 113,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "108": 1.0,
+        "112": 1.0
+      },
+      "name": "Junction 2231157628"
+    },
+    {
+      "junction_id": "5638144537",
+      "from_link_no": 107,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "3": 1.0,
+        "119": 1.0
+      },
+      "name": "Junction 5638144537"
+    },
+    {
+      "junction_id": "5638144537",
+      "from_link_no": 107,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "3": 1.0,
+        "119": 1.0
+      },
+      "name": "Junction 5638144537"
+    },
+    {
+      "junction_id": "5638144537",
+      "from_link_no": 107,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "3": 1.0,
+        "119": 1.0
+      },
+      "name": "Junction 5638144537"
+    },
+    {
+      "junction_id": "5638144537",
+      "from_link_no": 107,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "3": 1.0,
+        "119": 1.0
+      },
+      "name": "Junction 5638144537"
+    },
+    {
+      "junction_id": "cluster10088633497_2565193676",
+      "from_link_no": 94,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "91": 1.0,
+        "93": 1.0
+      },
+      "name": "Junction cluster10088633497_2565193676"
+    },
+    {
+      "junction_id": "cluster10088633497_2565193676",
+      "from_link_no": 94,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "91": 1.0,
+        "93": 1.0
+      },
+      "name": "Junction cluster10088633497_2565193676"
+    },
+    {
+      "junction_id": "cluster10088633497_2565193676",
+      "from_link_no": 94,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "91": 1.0,
+        "93": 1.0
+      },
+      "name": "Junction cluster10088633497_2565193676"
+    },
+    {
+      "junction_id": "cluster10088633497_2565193676",
+      "from_link_no": 94,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "91": 1.0,
+        "93": 1.0
+      },
+      "name": "Junction cluster10088633497_2565193676"
+    },
+    {
+      "junction_id": "cluster10112297888_cluster_2231157610_2231157618",
+      "from_link_no": 114,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "115": 1.0,
+        "117": 1.0
+      },
+      "name": "Junction cluster10112297888_cluster_2231157610_2231157618"
+    },
+    {
+      "junction_id": "cluster10112297888_cluster_2231157610_2231157618",
+      "from_link_no": 114,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "115": 1.0,
+        "117": 1.0
+      },
+      "name": "Junction cluster10112297888_cluster_2231157610_2231157618"
+    },
+    {
+      "junction_id": "cluster10112297888_cluster_2231157610_2231157618",
+      "from_link_no": 114,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "115": 1.0,
+        "117": 1.0
+      },
+      "name": "Junction cluster10112297888_cluster_2231157610_2231157618"
+    },
+    {
+      "junction_id": "cluster10112297888_cluster_2231157610_2231157618",
+      "from_link_no": 114,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "115": 1.0,
+        "117": 1.0
+      },
+      "name": "Junction cluster10112297888_cluster_2231157610_2231157618"
+    },
+    {
+      "junction_id": "cluster10112297888_cluster_2231157610_2231157618",
+      "from_link_no": 116,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "113": 1.0,
+        "117": 1.0
+      },
+      "name": "Junction cluster10112297888_cluster_2231157610_2231157618"
+    },
+    {
+      "junction_id": "cluster10112297888_cluster_2231157610_2231157618",
+      "from_link_no": 116,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "113": 1.0,
+        "117": 1.0
+      },
+      "name": "Junction cluster10112297888_cluster_2231157610_2231157618"
+    },
+    {
+      "junction_id": "cluster10112297888_cluster_2231157610_2231157618",
+      "from_link_no": 116,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "113": 1.0,
+        "117": 1.0
+      },
+      "name": "Junction cluster10112297888_cluster_2231157610_2231157618"
+    },
+    {
+      "junction_id": "cluster10112297888_cluster_2231157610_2231157618",
+      "from_link_no": 116,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "113": 1.0,
+        "117": 1.0
+      },
+      "name": "Junction cluster10112297888_cluster_2231157610_2231157618"
+    },
+    {
+      "junction_id": "cluster10112297888_cluster_2231157610_2231157618",
+      "from_link_no": 118,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "113": 1.0,
+        "115": 1.0
+      },
+      "name": "Junction cluster10112297888_cluster_2231157610_2231157618"
+    },
+    {
+      "junction_id": "cluster10112297888_cluster_2231157610_2231157618",
+      "from_link_no": 118,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "113": 1.0,
+        "115": 1.0
+      },
+      "name": "Junction cluster10112297888_cluster_2231157610_2231157618"
+    },
+    {
+      "junction_id": "cluster10112297888_cluster_2231157610_2231157618",
+      "from_link_no": 118,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "113": 1.0,
+        "115": 1.0
+      },
+      "name": "Junction cluster10112297888_cluster_2231157610_2231157618"
+    },
+    {
+      "junction_id": "cluster10112297888_cluster_2231157610_2231157618",
+      "from_link_no": 118,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "113": 1.0,
+        "115": 1.0
+      },
+      "name": "Junction cluster10112297888_cluster_2231157610_2231157618"
+    },
+    {
+      "junction_id": "cluster10842139397_10842139398",
+      "from_link_no": 38,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "48": 1.0,
+        "49": 1.0
+      },
+      "name": "Junction cluster10842139397_10842139398"
+    },
+    {
+      "junction_id": "cluster10842139397_10842139398",
+      "from_link_no": 38,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "48": 1.0,
+        "49": 1.0
+      },
+      "name": "Junction cluster10842139397_10842139398"
+    },
+    {
+      "junction_id": "cluster10842139397_10842139398",
+      "from_link_no": 38,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "48": 1.0,
+        "49": 1.0
+      },
+      "name": "Junction cluster10842139397_10842139398"
+    },
+    {
+      "junction_id": "cluster10842139397_10842139398",
+      "from_link_no": 38,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "48": 1.0,
+        "49": 1.0
+      },
+      "name": "Junction cluster10842139397_10842139398"
+    },
+    {
+      "junction_id": "cluster10842139397_10842139398",
+      "from_link_no": 47,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "39": 1.0,
+        "49": 1.0
+      },
+      "name": "Junction cluster10842139397_10842139398"
+    },
+    {
+      "junction_id": "cluster10842139397_10842139398",
+      "from_link_no": 47,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "39": 1.0,
+        "49": 1.0
+      },
+      "name": "Junction cluster10842139397_10842139398"
+    },
+    {
+      "junction_id": "cluster10842139397_10842139398",
+      "from_link_no": 47,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "39": 1.0,
+        "49": 1.0
+      },
+      "name": "Junction cluster10842139397_10842139398"
+    },
+    {
+      "junction_id": "cluster10842139397_10842139398",
+      "from_link_no": 47,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "39": 1.0,
+        "49": 1.0
+      },
+      "name": "Junction cluster10842139397_10842139398"
+    },
+    {
+      "junction_id": "cluster10842139397_10842139398",
+      "from_link_no": 50,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "39": 1.0,
+        "48": 1.0
+      },
+      "name": "Junction cluster10842139397_10842139398"
+    },
+    {
+      "junction_id": "cluster10842139397_10842139398",
+      "from_link_no": 50,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "39": 1.0,
+        "48": 1.0
+      },
+      "name": "Junction cluster10842139397_10842139398"
+    },
+    {
+      "junction_id": "cluster10842139397_10842139398",
+      "from_link_no": 50,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "39": 1.0,
+        "48": 1.0
+      },
+      "name": "Junction cluster10842139397_10842139398"
+    },
+    {
+      "junction_id": "cluster10842139397_10842139398",
+      "from_link_no": 50,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "39": 1.0,
+        "48": 1.0
+      },
+      "name": "Junction cluster10842139397_10842139398"
+    },
+    {
+      "junction_id": "cluster12070882025_cluster_12074267602_2231157639",
+      "from_link_no": 101,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "100": 1.0,
+        "104": 1.0
+      },
+      "name": "Junction cluster12070882025_cluster_12074267602_2231157639"
+    },
+    {
+      "junction_id": "cluster12070882025_cluster_12074267602_2231157639",
+      "from_link_no": 101,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "100": 1.0,
+        "104": 1.0
+      },
+      "name": "Junction cluster12070882025_cluster_12074267602_2231157639"
+    },
+    {
+      "junction_id": "cluster12070882025_cluster_12074267602_2231157639",
+      "from_link_no": 101,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "100": 1.0,
+        "104": 1.0
+      },
+      "name": "Junction cluster12070882025_cluster_12074267602_2231157639"
+    },
+    {
+      "junction_id": "cluster12070882025_cluster_12074267602_2231157639",
+      "from_link_no": 101,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "100": 1.0,
+        "104": 1.0
+      },
+      "name": "Junction cluster12070882025_cluster_12074267602_2231157639"
+    },
+    {
+      "junction_id": "cluster12070882025_cluster_12074267602_2231157639",
+      "from_link_no": 103,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "100": 1.0,
+        "102": 1.0
+      },
+      "name": "Junction cluster12070882025_cluster_12074267602_2231157639"
+    },
+    {
+      "junction_id": "cluster12070882025_cluster_12074267602_2231157639",
+      "from_link_no": 103,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "100": 1.0,
+        "102": 1.0
+      },
+      "name": "Junction cluster12070882025_cluster_12074267602_2231157639"
+    },
+    {
+      "junction_id": "cluster12070882025_cluster_12074267602_2231157639",
+      "from_link_no": 103,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "100": 1.0,
+        "102": 1.0
+      },
+      "name": "Junction cluster12070882025_cluster_12074267602_2231157639"
+    },
+    {
+      "junction_id": "cluster12070882025_cluster_12074267602_2231157639",
+      "from_link_no": 103,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "100": 1.0,
+        "102": 1.0
+      },
+      "name": "Junction cluster12070882025_cluster_12074267602_2231157639"
+    },
+    {
+      "junction_id": "cluster12070882025_cluster_12074267602_2231157639",
+      "from_link_no": 105,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "102": 1.0,
+        "104": 1.0
+      },
+      "name": "Junction cluster12070882025_cluster_12074267602_2231157639"
+    },
+    {
+      "junction_id": "cluster12070882025_cluster_12074267602_2231157639",
+      "from_link_no": 105,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "102": 1.0,
+        "104": 1.0
+      },
+      "name": "Junction cluster12070882025_cluster_12074267602_2231157639"
+    },
+    {
+      "junction_id": "cluster12070882025_cluster_12074267602_2231157639",
+      "from_link_no": 105,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "102": 1.0,
+        "104": 1.0
+      },
+      "name": "Junction cluster12070882025_cluster_12074267602_2231157639"
+    },
+    {
+      "junction_id": "cluster12070882025_cluster_12074267602_2231157639",
+      "from_link_no": 105,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "102": 1.0,
+        "104": 1.0
+      },
+      "name": "Junction cluster12070882025_cluster_12074267602_2231157639"
+    },
+    {
+      "junction_id": "cluster2207479881_5913357343_704695657",
+      "from_link_no": 56,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "51": 1.0,
+        "54": 1.0
+      },
+      "name": "Junction cluster2207479881_5913357343_704695657"
+    },
+    {
+      "junction_id": "cluster2207479881_5913357343_704695657",
+      "from_link_no": 56,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "51": 1.0,
+        "54": 1.0
+      },
+      "name": "Junction cluster2207479881_5913357343_704695657"
+    },
+    {
+      "junction_id": "cluster2207479881_5913357343_704695657",
+      "from_link_no": 56,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "51": 1.0,
+        "54": 1.0
+      },
+      "name": "Junction cluster2207479881_5913357343_704695657"
+    },
+    {
+      "junction_id": "cluster2207479881_5913357343_704695657",
+      "from_link_no": 56,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "51": 1.0,
+        "54": 1.0
+      },
+      "name": "Junction cluster2207479881_5913357343_704695657"
+    },
+    {
+      "junction_id": "cluster3813046358_8117713224",
+      "from_link_no": 32,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "26": 1.0,
+        "35": 1.0
+      },
+      "name": "Junction cluster3813046358_8117713224"
+    },
+    {
+      "junction_id": "cluster3813046358_8117713224",
+      "from_link_no": 32,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "26": 1.0,
+        "35": 1.0
+      },
+      "name": "Junction cluster3813046358_8117713224"
+    },
+    {
+      "junction_id": "cluster3813046358_8117713224",
+      "from_link_no": 32,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "26": 1.0,
+        "35": 1.0
+      },
+      "name": "Junction cluster3813046358_8117713224"
+    },
+    {
+      "junction_id": "cluster3813046358_8117713224",
+      "from_link_no": 32,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "26": 1.0,
+        "35": 1.0
+      },
+      "name": "Junction cluster3813046358_8117713224"
+    },
+    {
+      "junction_id": "cluster5913357342_704695655_704695706",
+      "from_link_no": 52,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "57": 1.0,
+        "59": 1.0
+      },
+      "name": "Junction cluster5913357342_704695655_704695706"
+    },
+    {
+      "junction_id": "cluster5913357342_704695655_704695706",
+      "from_link_no": 52,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "57": 1.0,
+        "59": 1.0
+      },
+      "name": "Junction cluster5913357342_704695655_704695706"
+    },
+    {
+      "junction_id": "cluster5913357342_704695655_704695706",
+      "from_link_no": 52,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "57": 1.0,
+        "59": 1.0
+      },
+      "name": "Junction cluster5913357342_704695655_704695706"
+    },
+    {
+      "junction_id": "cluster5913357342_704695655_704695706",
+      "from_link_no": 52,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "57": 1.0,
+        "59": 1.0
+      },
+      "name": "Junction cluster5913357342_704695655_704695706"
+    },
+    {
+      "junction_id": "cluster5913357342_704695655_704695706",
+      "from_link_no": 58,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "56": 1.0,
+        "59": 1.0
+      },
+      "name": "Junction cluster5913357342_704695655_704695706"
+    },
+    {
+      "junction_id": "cluster5913357342_704695655_704695706",
+      "from_link_no": 58,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "56": 1.0,
+        "59": 1.0
+      },
+      "name": "Junction cluster5913357342_704695655_704695706"
+    },
+    {
+      "junction_id": "cluster5913357342_704695655_704695706",
+      "from_link_no": 58,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "56": 1.0,
+        "59": 1.0
+      },
+      "name": "Junction cluster5913357342_704695655_704695706"
+    },
+    {
+      "junction_id": "cluster5913357342_704695655_704695706",
+      "from_link_no": 58,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "56": 1.0,
+        "59": 1.0
+      },
+      "name": "Junction cluster5913357342_704695655_704695706"
+    },
+    {
+      "junction_id": "cluster5913357342_704695655_704695706",
+      "from_link_no": 60,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "56": 1.0,
+        "57": 1.0
+      },
+      "name": "Junction cluster5913357342_704695655_704695706"
+    },
+    {
+      "junction_id": "cluster5913357342_704695655_704695706",
+      "from_link_no": 60,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "56": 1.0,
+        "57": 1.0
+      },
+      "name": "Junction cluster5913357342_704695655_704695706"
+    },
+    {
+      "junction_id": "cluster5913357342_704695655_704695706",
+      "from_link_no": 60,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "56": 1.0,
+        "57": 1.0
+      },
+      "name": "Junction cluster5913357342_704695655_704695706"
+    },
+    {
+      "junction_id": "cluster5913357342_704695655_704695706",
+      "from_link_no": 60,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "56": 1.0,
+        "57": 1.0
+      },
+      "name": "Junction cluster5913357342_704695655_704695706"
+    },
+    {
+      "junction_id": "cluster5913700334_5913700336",
+      "from_link_no": 2,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "24": 1.0,
+        "28": 1.0
+      },
+      "name": "Junction cluster5913700334_5913700336"
+    },
+    {
+      "junction_id": "cluster5913700334_5913700336",
+      "from_link_no": 2,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "24": 1.0,
+        "28": 1.0
+      },
+      "name": "Junction cluster5913700334_5913700336"
+    },
+    {
+      "junction_id": "cluster5913700334_5913700336",
+      "from_link_no": 2,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "24": 1.0,
+        "28": 1.0
+      },
+      "name": "Junction cluster5913700334_5913700336"
+    },
+    {
+      "junction_id": "cluster5913700334_5913700336",
+      "from_link_no": 2,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "24": 1.0,
+        "28": 1.0
+      },
+      "name": "Junction cluster5913700334_5913700336"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 74,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "72": 0.0,
+        "78": 24.0,
+        "79": 19.0,
+        "83": 155.0
+      },
+      "name": "Roosevelt and Clark EB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 74,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "72": 0.0,
+        "78": 29.0,
+        "79": 15.0,
+        "83": 156.0
+      },
+      "name": "Roosevelt and Clark EB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 74,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "72": 0.0,
+        "78": 17.0,
+        "79": 14.0,
+        "83": 142.0
+      },
+      "name": "Roosevelt and Clark EB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 74,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "72": 0.0,
+        "78": 10.0,
+        "79": 15.0,
+        "83": 153.0
+      },
+      "name": "Roosevelt and Clark EB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 75,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "72": 23.0,
+        "78": 0.0,
+        "79": 56.0,
+        "83": 15.0
+      },
+      "name": "Roosevelt and Clark SB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 75,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "72": 18.0,
+        "78": 0.0,
+        "79": 91.0,
+        "83": 16.0
+      },
+      "name": "Roosevelt and Clark SB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 75,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "72": 15.0,
+        "78": 0.0,
+        "79": 67.0,
+        "83": 16.0
+      },
+      "name": "Roosevelt and Clark SB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 75,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "72": 16.0,
+        "78": 0.0,
+        "79": 74.0,
+        "83": 21.0
+      },
+      "name": "Roosevelt and Clark SB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 80,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "72": 34.0,
+        "78": 0.0,
+        "79": 0.0,
+        "83": 25.0
+      },
+      "name": "Roosevelt and Clark NB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 80,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "72": 49.0,
+        "78": 0.0,
+        "79": 0.0,
+        "83": 36.0
+      },
+      "name": "Roosevelt and Clark NB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 80,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "72": 45.0,
+        "78": 0.0,
+        "79": 0.0,
+        "83": 31.0
+      },
+      "name": "Roosevelt and Clark NB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 80,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "72": 46.0,
+        "78": 0.0,
+        "79": 0.0,
+        "83": 33.0
+      },
+      "name": "Roosevelt and Clark NB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 82,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "72": 189.0,
+        "78": 39.0,
+        "79": 29.0,
+        "83": 0.0
+      },
+      "name": "Roosevelt and Clark WB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 82,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "72": 183.0,
+        "78": 28.0,
+        "79": 15.0,
+        "83": 0.0
+      },
+      "name": "Roosevelt and Clark WB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 82,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "72": 216.0,
+        "78": 37.0,
+        "79": 9.0,
+        "83": 0.0
+      },
+      "name": "Roosevelt and Clark WB"
+    },
+    {
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 82,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "72": 171.0,
+        "78": 29.0,
+        "79": 12.0,
+        "83": 0.0
+      },
+      "name": "Roosevelt and Clark WB"
+    },
+    {
+      "junction_id": "cluster_12070882012_12070882220_12070882269_1961538051",
+      "from_link_no": 14,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "7": 1.0,
+        "10": 1.0
+      },
+      "name": "Junction cluster_12070882012_12070882220_12070882269_1961538051"
+    },
+    {
+      "junction_id": "cluster_12070882012_12070882220_12070882269_1961538051",
+      "from_link_no": 14,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "7": 1.0,
+        "10": 1.0
+      },
+      "name": "Junction cluster_12070882012_12070882220_12070882269_1961538051"
+    },
+    {
+      "junction_id": "cluster_12070882012_12070882220_12070882269_1961538051",
+      "from_link_no": 14,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "7": 1.0,
+        "10": 1.0
+      },
+      "name": "Junction cluster_12070882012_12070882220_12070882269_1961538051"
+    },
+    {
+      "junction_id": "cluster_12070882012_12070882220_12070882269_1961538051",
+      "from_link_no": 14,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "7": 1.0,
+        "10": 1.0
+      },
+      "name": "Junction cluster_12070882012_12070882220_12070882269_1961538051"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 27,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "32": 0.0,
+        "37": 29.0,
+        "38": 9.0,
+        "41": 138.0
+      },
+      "name": "Canal-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 27,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "32": 0.0,
+        "37": 20.0,
+        "38": 9.0,
+        "41": 120.0
+      },
+      "name": "Canal-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 27,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "32": 0.0,
+        "37": 25.0,
+        "38": 14.0,
+        "41": 123.0
+      },
+      "name": "Canal-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 27,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "32": 0.0,
+        "37": 21.0,
+        "38": 18.0,
+        "41": 113.0
+      },
+      "name": "Canal-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 36,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "32": 9.0,
+        "37": 0.0,
+        "38": 28.0,
+        "41": 12.0
+      },
+      "name": "Canal-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 36,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "32": 8.0,
+        "37": 0.0,
+        "38": 29.0,
+        "41": 11.0
+      },
+      "name": "Canal-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 36,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "32": 8.0,
+        "37": 0.0,
+        "38": 19.0,
+        "41": 8.0
+      },
+      "name": "Canal-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 36,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "32": 9.0,
+        "37": 0.0,
+        "38": 23.0,
+        "41": 8.0
+      },
+      "name": "Canal-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 39,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "32": 50.0,
+        "37": 198.0,
+        "38": 0.0,
+        "41": 26.0
+      },
+      "name": "Canal-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 39,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "32": 47.0,
+        "37": 160.0,
+        "38": 0.0,
+        "41": 29.0
+      },
+      "name": "Canal-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 39,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "32": 50.0,
+        "37": 182.0,
+        "38": 0.0,
+        "41": 22.0
+      },
+      "name": "Canal-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 39,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "32": 29.0,
+        "37": 160.0,
+        "38": 0.0,
+        "41": 19.0
+      },
+      "name": "Canal-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 40,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "32": 154.0,
+        "37": 30.0,
+        "38": 12.0,
+        "41": 0.0
+      },
+      "name": "Canal-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 40,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "32": 142.0,
+        "37": 22.0,
+        "38": 20.0,
+        "41": 0.0
+      },
+      "name": "Canal-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 40,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "32": 184.0,
+        "37": 29.0,
+        "38": 16.0,
+        "41": 0.0
+      },
+      "name": "Canal-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 40,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "32": 156.0,
+        "37": 22.0,
+        "38": 17.0,
+        "41": 0.0
+      },
+      "name": "Canal-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 55,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "2": 158.0,
+        "33": 0.0,
+        "76": 4.0,
+        "87": 15.0
+      },
+      "name": "Clinton-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 55,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "2": 130.0,
+        "33": 0.0,
+        "76": 3.0,
+        "87": 14.0
+      },
+      "name": "Clinton-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 55,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "2": 140.0,
+        "33": 0.0,
+        "76": 5.0,
+        "87": 14.0
+      },
+      "name": "Clinton-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 55,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "2": 130.0,
+        "33": 0.0,
+        "76": 6.0,
+        "87": 16.0
+      },
+      "name": "Clinton-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 66,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "2": 24.0,
+        "33": 26.0,
+        "76": 0.0,
+        "87": 20.0
+      },
+      "name": "Clinton-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 66,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "2": 21.0,
+        "33": 22.0,
+        "76": 0.0,
+        "87": 20.0
+      },
+      "name": "Clinton-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 66,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "2": 27.0,
+        "33": 29.0,
+        "76": 0.0,
+        "87": 19.0
+      },
+      "name": "Clinton-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 66,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "2": 35.0,
+        "33": 28.0,
+        "76": 0.0,
+        "87": 20.0
+      },
+      "name": "Clinton-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 98,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "2": 3.0,
+        "33": 16.0,
+        "76": 8.0,
+        "87": 0.0
+      },
+      "name": "Clinton-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 98,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "2": 3.0,
+        "33": 13.0,
+        "76": 6.0,
+        "87": 0.0
+      },
+      "name": "Clinton-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 98,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "2": 4.0,
+        "33": 15.0,
+        "76": 9.0,
+        "87": 0.0
+      },
+      "name": "Clinton-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 98,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "2": 6.0,
+        "33": 18.0,
+        "76": 8.0,
+        "87": 0.0
+      },
+      "name": "Clinton-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 109,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "2": 0.0,
+        "33": 199.0,
+        "76": 22.0,
+        "87": 14.0
+      },
+      "name": "Clinton-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 109,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "2": 0.0,
+        "33": 167.0,
+        "76": 21.0,
+        "87": 13.0
+      },
+      "name": "Clinton-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 109,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "2": 0.0,
+        "33": 223.0,
+        "76": 18.0,
+        "87": 13.0
+      },
+      "name": "Clinton-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 109,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "2": 0.0,
+        "33": 176.0,
+        "76": 17.0,
+        "87": 16.0
+      },
+      "name": "Clinton-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_1679536346_9309565650",
+      "from_link_no": 37,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "43": 1.0,
+        "46": 1.0
+      },
+      "name": "Junction cluster_1679536346_9309565650"
+    },
+    {
+      "junction_id": "cluster_1679536346_9309565650",
+      "from_link_no": 37,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "43": 1.0,
+        "46": 1.0
+      },
+      "name": "Junction cluster_1679536346_9309565650"
+    },
+    {
+      "junction_id": "cluster_1679536346_9309565650",
+      "from_link_no": 37,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "43": 1.0,
+        "46": 1.0
+      },
+      "name": "Junction cluster_1679536346_9309565650"
+    },
+    {
+      "junction_id": "cluster_1679536346_9309565650",
+      "from_link_no": 37,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "43": 1.0,
+        "46": 1.0
+      },
+      "name": "Junction cluster_1679536346_9309565650"
+    },
+    {
+      "junction_id": "cluster_1679536346_9309565650",
+      "from_link_no": 42,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "36": 1.0,
+        "46": 1.0
+      },
+      "name": "Junction cluster_1679536346_9309565650"
+    },
+    {
+      "junction_id": "cluster_1679536346_9309565650",
+      "from_link_no": 42,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "36": 1.0,
+        "46": 1.0
+      },
+      "name": "Junction cluster_1679536346_9309565650"
+    },
+    {
+      "junction_id": "cluster_1679536346_9309565650",
+      "from_link_no": 42,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "36": 1.0,
+        "46": 1.0
+      },
+      "name": "Junction cluster_1679536346_9309565650"
+    },
+    {
+      "junction_id": "cluster_1679536346_9309565650",
+      "from_link_no": 42,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "36": 1.0,
+        "46": 1.0
+      },
+      "name": "Junction cluster_1679536346_9309565650"
+    },
+    {
+      "junction_id": "cluster_1679536346_9309565650",
+      "from_link_no": 45,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "36": 1.0,
+        "43": 1.0
+      },
+      "name": "Junction cluster_1679536346_9309565650"
+    },
+    {
+      "junction_id": "cluster_1679536346_9309565650",
+      "from_link_no": 45,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "36": 1.0,
+        "43": 1.0
+      },
+      "name": "Junction cluster_1679536346_9309565650"
+    },
+    {
+      "junction_id": "cluster_1679536346_9309565650",
+      "from_link_no": 45,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "36": 1.0,
+        "43": 1.0
+      },
+      "name": "Junction cluster_1679536346_9309565650"
+    },
+    {
+      "junction_id": "cluster_1679536346_9309565650",
+      "from_link_no": 45,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "36": 1.0,
+        "43": 1.0
+      },
+      "name": "Junction cluster_1679536346_9309565650"
+    },
+    {
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 65,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "64": 0.0,
+        "71": 7.0,
+        "73": 200.0
+      },
+      "name": "Delano-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 65,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "64": 0.0,
+        "71": 6.0,
+        "73": 190.0
+      },
+      "name": "Delano-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 65,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "64": 0.0,
+        "71": 5.0,
+        "73": 174.0
+      },
+      "name": "Delano-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 65,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "64": 0.0,
+        "71": 5.0,
+        "73": 173.0
+      },
+      "name": "Delano-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 67,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "64": 3.0,
+        "71": 0.0,
+        "73": 5.0
+      },
+      "name": "Delano-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 67,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "64": 4.0,
+        "71": 0.0,
+        "73": 7.0
+      },
+      "name": "Delano-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 67,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "64": 3.0,
+        "71": 0.0,
+        "73": 6.0
+      },
+      "name": "Delano-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 67,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "64": 3.0,
+        "71": 0.0,
+        "73": 3.0
+      },
+      "name": "Delano-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 72,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "64": 250.0,
+        "71": 11.0
+      },
+      "name": "Delano-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 72,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "64": 231.0,
+        "71": 12.0
+      },
+      "name": "Delano-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 72,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "64": 287.0,
+        "71": 9.0
+      },
+      "name": "Delano-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 72,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "64": 232.0,
+        "71": 9.0
+      },
+      "name": "Delano-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_1961538074_9672052329",
+      "from_link_no": 8,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "11": 1.0,
+        "15": 1.0
+      },
+      "name": "Junction cluster_1961538074_9672052329"
+    },
+    {
+      "junction_id": "cluster_1961538074_9672052329",
+      "from_link_no": 8,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "11": 1.0,
+        "15": 1.0
+      },
+      "name": "Junction cluster_1961538074_9672052329"
+    },
+    {
+      "junction_id": "cluster_1961538074_9672052329",
+      "from_link_no": 8,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "11": 1.0,
+        "15": 1.0
+      },
+      "name": "Junction cluster_1961538074_9672052329"
+    },
+    {
+      "junction_id": "cluster_1961538074_9672052329",
+      "from_link_no": 8,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "11": 1.0,
+        "15": 1.0
+      },
+      "name": "Junction cluster_1961538074_9672052329"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 85,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "84": 0.0,
+        "89": 24.0,
+        "90": 24.0,
+        "96": 158.0
+      },
+      "name": "State-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 85,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "84": 0.0,
+        "89": 31.0,
+        "90": 22.0,
+        "96": 158.0
+      },
+      "name": "State-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 85,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "84": 0.0,
+        "89": 23.0,
+        "90": 26.0,
+        "96": 144.0
+      },
+      "name": "State-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 85,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "84": 0.0,
+        "89": 24.0,
+        "90": 21.0,
+        "96": 156.0
+      },
+      "name": "State-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 86,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "84": 17.0,
+        "89": 0.0,
+        "90": 40.0,
+        "96": 17.0
+      },
+      "name": "State-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 86,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "84": 17.0,
+        "89": 0.0,
+        "90": 46.0,
+        "96": 17.0
+      },
+      "name": "State-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 86,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "84": 15.0,
+        "89": 0.0,
+        "90": 36.0,
+        "96": 15.0
+      },
+      "name": "State-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 86,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "84": 13.0,
+        "89": 0.0,
+        "90": 28.0,
+        "96": 11.0
+      },
+      "name": "State-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 91,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "84": 30.0,
+        "89": 159.0,
+        "90": 0.0,
+        "96": 33.0
+      },
+      "name": "State-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 91,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "84": 37.0,
+        "89": 165.0,
+        "90": 0.0,
+        "96": 29.0
+      },
+      "name": "State-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 91,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "84": 47.0,
+        "89": 118.0,
+        "90": 0.0,
+        "96": 24.0
+      },
+      "name": "State-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 91,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "84": 34.0,
+        "89": 111.0,
+        "90": 0.0,
+        "96": 27.0
+      },
+      "name": "State-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 95,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "84": 205.0,
+        "89": 20.0,
+        "90": 18.0,
+        "96": 0.0
+      },
+      "name": "State-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 95,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "84": 172.0,
+        "89": 19.0,
+        "90": 10.0,
+        "96": 0.0
+      },
+      "name": "State-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 95,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "84": 196.0,
+        "89": 18.0,
+        "90": 11.0,
+        "96": 0.0
+      },
+      "name": "State-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 95,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "84": 161.0,
+        "89": 18.0,
+        "90": 14.0,
+        "96": 0.0
+      },
+      "name": "State-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 15,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "14": 0.0,
+        "18": 37.0,
+        "19": 38.0,
+        "25": 115.0
+      },
+      "name": "Michigan-Rooseve EB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 15,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "14": 0.0,
+        "18": 40.0,
+        "19": 23.0,
+        "25": 112.0
+      },
+      "name": "Michigan-Rooseve EB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 15,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "14": 0.0,
+        "18": 39.0,
+        "19": 21.0,
+        "25": 117.0
+      },
+      "name": "Michigan-Rooseve EB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 15,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "14": 0.0,
+        "18": 29.0,
+        "19": 18.0,
+        "25": 122.0
+      },
+      "name": "Michigan-Rooseve EB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 16,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "14": 17.0,
+        "18": 0.0,
+        "19": 76.0,
+        "25": 32.0
+      },
+      "name": "Michigan-Rooseve SB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 16,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "14": 23.0,
+        "18": 0.0,
+        "19": 57.0,
+        "25": 39.0
+      },
+      "name": "Michigan-Rooseve SB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 16,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "14": 20.0,
+        "18": 0.0,
+        "19": 71.0,
+        "25": 49.0
+      },
+      "name": "Michigan-Rooseve SB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 16,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "14": 20.0,
+        "18": 0.0,
+        "19": 81.0,
+        "25": 40.0
+      },
+      "name": "Michigan-Rooseve SB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 20,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "14": 23.0,
+        "18": 167.0,
+        "19": 0.0,
+        "25": 31.0
+      },
+      "name": "Michigan-Rooseve NB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 20,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "14": 23.0,
+        "18": 172.0,
+        "19": 0.0,
+        "25": 39.0
+      },
+      "name": "Michigan-Rooseve NB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 20,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "14": 23.0,
+        "18": 165.0,
+        "19": 0.0,
+        "25": 39.0
+      },
+      "name": "Michigan-Rooseve NB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 20,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "14": 22.0,
+        "18": 146.0,
+        "19": 0.0,
+        "25": 34.0
+      },
+      "name": "Michigan-Rooseve NB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 23,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "14": 157.0,
+        "18": 58.0,
+        "19": 32.0,
+        "25": 0.0
+      },
+      "name": "Michigan-Rooseve WB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 23,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "14": 137.0,
+        "18": 90.0,
+        "19": 31.0,
+        "25": 0.0
+      },
+      "name": "Michigan-Rooseve WB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 23,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "14": 153.0,
+        "18": 111.0,
+        "19": 37.0,
+        "25": 0.0
+      },
+      "name": "Michigan-Rooseve WB"
+    },
+    {
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 23,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "14": 141.0,
+        "18": 63.0,
+        "19": 36.0,
+        "25": 0.0
+      },
+      "name": "Michigan-Rooseve WB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 99,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "97": 0.0,
+        "105": 21.0,
+        "107": 171.0,
+        "110": 15.0
+      },
+      "name": "Wabash-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 99,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "97": 0.0,
+        "105": 19.0,
+        "107": 160.0,
+        "110": 18.0
+      },
+      "name": "Wabash-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 99,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "97": 0.0,
+        "105": 17.0,
+        "107": 162.0,
+        "110": 18.0
+      },
+      "name": "Wabash-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 99,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "97": 0.0,
+        "105": 25.0,
+        "107": 145.0,
+        "110": 22.0
+      },
+      "name": "Wabash-Roosevelt EB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 100,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "97": 11.0,
+        "105": 0.0,
+        "107": 16.0,
+        "110": 29.0
+      },
+      "name": "Wabash-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 100,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "97": 9.0,
+        "105": 0.0,
+        "107": 13.0,
+        "110": 35.0
+      },
+      "name": "Wabash-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 100,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "97": 11.0,
+        "105": 0.0,
+        "107": 14.0,
+        "110": 40.0
+      },
+      "name": "Wabash-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 100,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "97": 14.0,
+        "105": 0.0,
+        "107": 13.0,
+        "110": 57.0
+      },
+      "name": "Wabash-Roosevelt SB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 106,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "97": 183.0,
+        "105": 12.0,
+        "107": 0.0,
+        "110": 13.0
+      },
+      "name": "Wabash-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 106,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "97": 164.0,
+        "105": 15.0,
+        "107": 0.0,
+        "110": 17.0
+      },
+      "name": "Wabash-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 106,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "97": 159.0,
+        "105": 17.0,
+        "107": 0.0,
+        "110": 16.0
+      },
+      "name": "Wabash-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 106,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "97": 153.0,
+        "105": 17.0,
+        "107": 0.0,
+        "110": 22.0
+      },
+      "name": "Wabash-Roosevelt WB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 108,
+      "interval_start": 28800.0,
+      "interval_end": 29700.0,
+      "routes": {
+        "97": 22.0,
+        "105": 68.0,
+        "107": 7.0,
+        "110": 0.0
+      },
+      "name": "Wabash-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 108,
+      "interval_start": 29700.0,
+      "interval_end": 30600.0,
+      "routes": {
+        "97": 22.0,
+        "105": 56.0,
+        "107": 8.0,
+        "110": 0.0
+      },
+      "name": "Wabash-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 108,
+      "interval_start": 30600.0,
+      "interval_end": 31500.0,
+      "routes": {
+        "97": 34.0,
+        "105": 56.0,
+        "107": 7.0,
+        "110": 0.0
+      },
+      "name": "Wabash-Roosevelt NB"
+    },
+    {
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 108,
+      "interval_start": 31500.0,
+      "interval_end": 32400.0,
+      "routes": {
+        "97": 22.0,
+        "105": 33.0,
+        "107": 7.0,
+        "110": 0.0
+      },
+      "name": "Wabash-Roosevelt NB"
+    }
+  ],
+  "signal_plans": [
+    {
+      "sc_no": 1,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "synchro_intid": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "name": "Junction cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "cycle_time": 105,
+      "offset": 50,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 1,
+          "phase": "1",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 34,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 39.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": true,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 3,
+          "phase": "3",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 43,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 48.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 5,
+          "phase": "5",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 6,
+          "phase": "6",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 34,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 2,
+          "split": 39.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": true,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 7,
+          "phase": "7",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 8,
+          "phase": "8",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 43,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 2,
+          "split": 48.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 2,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "synchro_intid": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "name": "Junction cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "cycle_time": 110,
+      "offset": 76,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 1,
+          "phase": "1",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 39,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 44.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 3,
+          "phase": "3",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 43,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 48.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": true,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 5,
+          "phase": "5",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 9,
+          "veh_ext": 3.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 1,
+          "split": 12.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 6,
+          "phase": "6",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 36,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 2,
+          "split": 41.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 7,
+          "phase": "7",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 9,
+          "veh_ext": 3.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 1,
+          "split": 12.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 8,
+          "phase": "8",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 40,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 2,
+          "split": 45.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": true,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 3,
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "synchro_intid": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "name": "Junction cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "cycle_time": 110,
+      "offset": 88,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 1,
+          "phase": "1",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 9,
+          "veh_ext": 3.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 1,
+          "split": 12.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 29,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 34.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 3,
+          "phase": "3",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 50,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 55.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": true,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 5,
+          "phase": "5",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 9,
+          "veh_ext": 3.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 1,
+          "split": 12.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 6,
+          "phase": "6",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 29,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 2,
+          "split": 34.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 7,
+          "phase": "7",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 8,
+          "phase": "8",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 50,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 2,
+          "split": 55.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": true,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 4,
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "synchro_intid": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "name": "Junction cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "cycle_time": 105,
+      "offset": 54,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 62,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 1,
+          "split": 67.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 6,
+          "phase": "6",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 7.0,
+          "max_green": 33,
+          "veh_ext": 5.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 1,
+          "split": 38.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": false,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 7,
+          "phase": "7",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": false,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 8,
+          "phase": "8",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 53,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 2,
+          "split": 58.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 5,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "synchro_intid": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "name": "Junction cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "cycle_time": 105,
+      "offset": 1,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 1,
+          "phase": "1",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 36,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 41.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 3,
+          "phase": "3",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 41,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 46.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": true,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 5,
+          "phase": "5",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 9,
+          "veh_ext": 3.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 1,
+          "split": 12.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 6,
+          "phase": "6",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 33,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 2,
+          "split": 38.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 7,
+          "phase": "7",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 9,
+          "veh_ext": 3.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 1,
+          "split": 12.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 8,
+          "phase": "8",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 38,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 2,
+          "split": 43.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": true,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 6,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "synchro_intid": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "name": "Junction cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "cycle_time": 105,
+      "offset": 0,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 1,
+          "phase": "1",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 1.0,
+          "min_green": 7.0,
+          "max_green": 17,
+          "veh_ext": 3.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 1,
+          "split": 21.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 29,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 34.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 3,
+          "phase": "3",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 1.0,
+          "min_green": 7.0,
+          "max_green": 7,
+          "veh_ext": 0.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 1,
+          "split": 11.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 34,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 39.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": true,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 5,
+          "phase": "5",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 1.0,
+          "min_green": 7.0,
+          "max_green": 17,
+          "veh_ext": 3.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 1,
+          "split": 21.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 6,
+          "phase": "6",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 29,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 2,
+          "split": 34.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 7,
+          "phase": "7",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 1.0,
+          "min_green": 7.0,
+          "max_green": 10,
+          "veh_ext": 3.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 1,
+          "split": 14.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 8,
+          "phase": "8",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 31,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 2,
+          "split": 36.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": true,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    },
+    {
+      "sc_no": 7,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "synchro_intid": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "name": "Junction cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "cycle_time": 105,
+      "offset": 0,
+      "controller_type": "RBC",
+      "coordinated": true,
+      "signal_groups": [
+        {
+          "sg_no": 1,
+          "phase": "1",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 2,
+          "phase": "2",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 37,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 1,
+          "position": 2,
+          "split": 42.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 3,
+          "phase": "3",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 4,
+          "phase": "4",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 40,
+          "veh_ext": 2.0,
+          "ring": 1,
+          "barrier": 2,
+          "position": 2,
+          "split": 45.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": true,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 5,
+          "phase": "5",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 9,
+          "veh_ext": 3.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 1,
+          "split": 12.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 6,
+          "phase": "6",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 34,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 1,
+          "position": 2,
+          "split": 39.0,
+          "coordinated": true,
+          "min_recall": true,
+          "max_recall": false,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": true,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 7,
+          "phase": "7",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 0.0,
+          "min_green": 6.0,
+          "max_green": 6,
+          "veh_ext": 0.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 1,
+          "split": 9.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": false,
+          "dual_entry": false,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        },
+        {
+          "sg_no": 8,
+          "phase": "8",
+          "green_start": 0.0,
+          "green_end": 0.0,
+          "yellow": 3,
+          "all_red": 2.0,
+          "min_green": 6.0,
+          "max_green": 40,
+          "veh_ext": 2.0,
+          "ring": 2,
+          "barrier": 2,
+          "position": 2,
+          "split": 45.0,
+          "coordinated": false,
+          "min_recall": false,
+          "max_recall": true,
+          "dual_entry": true,
+          "inhibit_max": true,
+          "start_up": false,
+          "protected_movements": [],
+          "permitted_movements": [],
+          "rtor_movements": []
+        }
+      ],
+      "movement_to_sg": {}
+    }
+  ],
+  "signal_heads": [
+    {
+      "sc_no": 6,
+      "sg_no": 4,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 15,
+      "link_no": 15,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 44.72,
+      "scnd_sg_no": null,
+      "movement": "EBR",
+      "turn": "right",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 4,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 15,
+      "link_no": 15,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 44.72,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 4,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 15,
+      "link_no": 15,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 44.72,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 7,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 15,
+      "link_no": 15,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 44.72,
+      "scnd_sg_no": 4,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 6,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 16,
+      "link_no": 16,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 27.1,
+      "scnd_sg_no": null,
+      "movement": "SBR",
+      "turn": "right",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 6,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 16,
+      "link_no": 16,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 27.1,
+      "scnd_sg_no": null,
+      "movement": "SBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 6,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 16,
+      "link_no": 16,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 27.1,
+      "scnd_sg_no": null,
+      "movement": "SBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 1,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 16,
+      "link_no": 16,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 27.1,
+      "scnd_sg_no": 6,
+      "movement": "SBL/SBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 2,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 20,
+      "link_no": 20,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 27.1,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 2,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 20,
+      "link_no": 20,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 27.1,
+      "scnd_sg_no": null,
+      "movement": "NBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 2,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 20,
+      "link_no": 10044,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 10044,
+      "pos": 0.1,
+      "scnd_sg_no": null,
+      "movement": "NBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 5,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 20,
+      "link_no": 10045,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 10045,
+      "pos": 0.1,
+      "scnd_sg_no": 2,
+      "movement": "NBL",
+      "turn": "left",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 5,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 20,
+      "link_no": 10046,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 10046,
+      "pos": 0.1,
+      "scnd_sg_no": 2,
+      "movement": "NBU",
+      "turn": "Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 8,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 23,
+      "link_no": 23,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 50.06,
+      "scnd_sg_no": null,
+      "movement": "WBR",
+      "turn": "right",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 8,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 23,
+      "link_no": 23,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 50.06,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 8,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 23,
+      "link_no": 23,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 50.06,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 6,
+      "sg_no": 3,
+      "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+      "from_link_no": 23,
+      "link_no": 23,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 50.06,
+      "scnd_sg_no": 8,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 4,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 27,
+      "link_no": 27,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.11,
+      "scnd_sg_no": null,
+      "movement": "EBR/EBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 4,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 27,
+      "link_no": 27,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.11,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 4,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 27,
+      "link_no": 27,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.11,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 7,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 27,
+      "link_no": 27,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.11,
+      "scnd_sg_no": 4,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 6,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 36,
+      "link_no": 36,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 11.09,
+      "scnd_sg_no": null,
+      "movement": "SBR/SBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 1,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 36,
+      "link_no": 36,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 11.09,
+      "scnd_sg_no": 6,
+      "movement": "SBL/SBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 2,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 39,
+      "link_no": 39,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 22.59,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 2,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 39,
+      "link_no": 39,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 22.59,
+      "scnd_sg_no": null,
+      "movement": "NBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 5,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 39,
+      "link_no": 39,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 22.59,
+      "scnd_sg_no": 2,
+      "movement": "NBL/NBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 8,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 40,
+      "link_no": 40,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 22.13,
+      "scnd_sg_no": null,
+      "movement": "WBR",
+      "turn": "right",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 8,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 40,
+      "link_no": 40,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 22.13,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 8,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 40,
+      "link_no": 40,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 22.13,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 2,
+      "sg_no": 3,
+      "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+      "from_link_no": 40,
+      "link_no": 40,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 22.13,
+      "scnd_sg_no": 8,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 4,
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 55,
+      "link_no": 55,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 36.16,
+      "scnd_sg_no": null,
+      "movement": "EBR/EBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 4,
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 55,
+      "link_no": 55,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 36.16,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 7,
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 55,
+      "link_no": 55,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 36.16,
+      "scnd_sg_no": 4,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 4,
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 65,
+      "link_no": 65,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 10.63,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 4,
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 65,
+      "link_no": 65,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 10.63,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 4,
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 65,
+      "link_no": 65,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 10.63,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 7,
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 65,
+      "link_no": 65,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 10.63,
+      "scnd_sg_no": 4,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 6,
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 66,
+      "link_no": 66,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 20.6,
+      "scnd_sg_no": null,
+      "movement": "SBR",
+      "turn": "right",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 6,
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 66,
+      "link_no": 66,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 20.6,
+      "scnd_sg_no": null,
+      "movement": "SBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 1,
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 66,
+      "link_no": 66,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 20.6,
+      "scnd_sg_no": 6,
+      "movement": "SBL/SBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 6,
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 67,
+      "link_no": 67,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 14.91,
+      "scnd_sg_no": null,
+      "movement": "SBR/SBL",
+      "turn": "right/left",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 6,
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 67,
+      "link_no": 67,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 14.91,
+      "scnd_sg_no": null,
+      "movement": "SBL",
+      "turn": "left",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 6,
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 67,
+      "link_no": 67,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 14.91,
+      "scnd_sg_no": null,
+      "movement": "SBL",
+      "turn": "left",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 8,
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 72,
+      "link_no": 72,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 136.5,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 8,
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 72,
+      "link_no": 72,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 136.5,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 4,
+      "sg_no": 8,
+      "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+      "from_link_no": 72,
+      "link_no": 72,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 136.5,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 4,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 74,
+      "link_no": 74,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 51.54,
+      "scnd_sg_no": null,
+      "movement": "EBR/EBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 4,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 74,
+      "link_no": 74,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 51.54,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 4,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 74,
+      "link_no": 74,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 51.54,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 7,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 74,
+      "link_no": 74,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 51.54,
+      "scnd_sg_no": 4,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 6,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 75,
+      "link_no": 75,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 28.27,
+      "scnd_sg_no": null,
+      "movement": "SBR/SBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 1,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 75,
+      "link_no": 75,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 28.27,
+      "scnd_sg_no": 6,
+      "movement": "SBL/SBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 2,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 80,
+      "link_no": 80,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 29.28,
+      "scnd_sg_no": null,
+      "movement": "NBR",
+      "turn": "right",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 2,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 80,
+      "link_no": 80,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 29.28,
+      "scnd_sg_no": null,
+      "movement": "NBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 5,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 80,
+      "link_no": 80,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 29.28,
+      "scnd_sg_no": 2,
+      "movement": "NBL/NBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 8,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 82,
+      "link_no": 82,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 28.61,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 8,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 82,
+      "link_no": 82,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 28.61,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 8,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 82,
+      "link_no": 82,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 28.61,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 1,
+      "sg_no": 3,
+      "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+      "from_link_no": 82,
+      "link_no": 82,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 28.61,
+      "scnd_sg_no": 8,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 4,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 85,
+      "link_no": 85,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.1,
+      "scnd_sg_no": null,
+      "movement": "EBR/EBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 4,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 85,
+      "link_no": 85,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.1,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 4,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 85,
+      "link_no": 85,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.1,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 7,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 85,
+      "link_no": 85,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.1,
+      "scnd_sg_no": 4,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 6,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 86,
+      "link_no": 86,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 31.98,
+      "scnd_sg_no": null,
+      "movement": "SBR/SBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 6,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 86,
+      "link_no": 86,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 31.98,
+      "scnd_sg_no": null,
+      "movement": "SBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 1,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 86,
+      "link_no": 86,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 31.98,
+      "scnd_sg_no": 6,
+      "movement": "SBL/SBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 2,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 91,
+      "link_no": 91,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 53.82,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 2,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 91,
+      "link_no": 91,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 53.82,
+      "scnd_sg_no": null,
+      "movement": "NBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 5,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 91,
+      "link_no": 91,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 53.82,
+      "scnd_sg_no": 2,
+      "movement": "NBL/NBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 8,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 95,
+      "link_no": 95,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 35.11,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 8,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 95,
+      "link_no": 95,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 35.11,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 8,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 95,
+      "link_no": 95,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 35.11,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 5,
+      "sg_no": 3,
+      "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+      "from_link_no": 95,
+      "link_no": 95,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 35.11,
+      "scnd_sg_no": 8,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 2,
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 98,
+      "link_no": 98,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 54.1,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 5,
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 98,
+      "link_no": 98,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 54.1,
+      "scnd_sg_no": 2,
+      "movement": "NBL/NBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 4,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 99,
+      "link_no": 99,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 22.62,
+      "scnd_sg_no": null,
+      "movement": "EBR",
+      "turn": "right",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 4,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 99,
+      "link_no": 99,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 22.62,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 4,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 99,
+      "link_no": 99,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 22.62,
+      "scnd_sg_no": null,
+      "movement": "EBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 7,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 99,
+      "link_no": 99,
+      "lane": 4,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 22.62,
+      "scnd_sg_no": 4,
+      "movement": "EBL/EBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 6,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 100,
+      "link_no": 100,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.1,
+      "scnd_sg_no": null,
+      "movement": "SBR",
+      "turn": "right",
+      "permissive_only": true
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 6,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 100,
+      "link_no": 100,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.1,
+      "scnd_sg_no": null,
+      "movement": "SBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 1,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 100,
+      "link_no": 100,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 32.1,
+      "scnd_sg_no": 6,
+      "movement": "SBL/SBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 8,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 106,
+      "link_no": 106,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 36.6,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 8,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 106,
+      "link_no": 106,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 36.6,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 8,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 106,
+      "link_no": 10210,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 10210,
+      "pos": 0.1,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 3,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 106,
+      "link_no": 10211,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 10211,
+      "pos": 0.1,
+      "scnd_sg_no": 8,
+      "movement": "WBL",
+      "turn": "left",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 3,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 106,
+      "link_no": 10212,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 10212,
+      "pos": 0.1,
+      "scnd_sg_no": 8,
+      "movement": "WBU",
+      "turn": "Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 2,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 108,
+      "link_no": 108,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 10.6,
+      "scnd_sg_no": null,
+      "movement": "NBR/NBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 7,
+      "sg_no": 5,
+      "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+      "from_link_no": 108,
+      "link_no": 108,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 10.6,
+      "scnd_sg_no": 2,
+      "movement": "NBL/NBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 8,
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 109,
+      "link_no": 109,
+      "lane": 1,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 26.6,
+      "scnd_sg_no": null,
+      "movement": "WBR/WBT",
+      "turn": "right/thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 8,
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 109,
+      "link_no": 109,
+      "lane": 2,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 26.6,
+      "scnd_sg_no": null,
+      "movement": "WBT",
+      "turn": "thru",
+      "permissive_only": false
+    },
+    {
+      "sc_no": 3,
+      "sg_no": 3,
+      "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+      "from_link_no": 109,
+      "link_no": 109,
+      "lane": 3,
+      "to_link_no": 0,
+      "connector_no": 0,
+      "pos": 26.6,
+      "scnd_sg_no": 8,
+      "movement": "WBL/WBU",
+      "turn": "left/Uturn",
+      "permissive_only": false
+    }
+  ],
+  "meta": {
+    "seed": 812,
+    "detectors": [
+      {
+        "sc_no": 6,
+        "sg_no": 4,
+        "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+        "link_no": 15,
+        "lane": 2,
+        "pos": 29.48,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 4,
+        "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+        "link_no": 15,
+        "lane": 3,
+        "pos": 29.48,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 7,
+        "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+        "link_no": 15,
+        "lane": 4,
+        "pos": 37.1,
+        "length": 7.62,
+        "port_no": 7,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 6,
+        "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+        "link_no": 16,
+        "lane": 2,
+        "pos": 11.86,
+        "length": 15.24,
+        "port_no": 6,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 6,
+        "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+        "link_no": 16,
+        "lane": 3,
+        "pos": 11.86,
+        "length": 15.24,
+        "port_no": 6,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 1,
+        "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+        "link_no": 16,
+        "lane": 4,
+        "pos": 19.48,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "SBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 2,
+        "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+        "link_no": 20,
+        "lane": 1,
+        "pos": 11.86,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 2,
+        "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+        "link_no": 20,
+        "lane": 2,
+        "pos": 11.86,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 2,
+        "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+        "link_no": 20,
+        "lane": 3,
+        "pos": 11.86,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 5,
+        "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+        "link_no": 20,
+        "lane": 3,
+        "pos": 19.48,
+        "length": 7.62,
+        "port_no": 5,
+        "movement": "NBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 8,
+        "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+        "link_no": 23,
+        "lane": 2,
+        "pos": 34.82,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 8,
+        "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+        "link_no": 23,
+        "lane": 3,
+        "pos": 34.82,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 6,
+        "sg_no": 3,
+        "junction_id": "cluster_2787305554_2787305555_2787305601_2787305603_#7more",
+        "link_no": 23,
+        "lane": 4,
+        "pos": 42.44,
+        "length": 7.62,
+        "port_no": 3,
+        "movement": "WBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 4,
+        "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+        "link_no": 27,
+        "lane": 1,
+        "pos": 16.87,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 4,
+        "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+        "link_no": 27,
+        "lane": 2,
+        "pos": 16.87,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 4,
+        "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+        "link_no": 27,
+        "lane": 3,
+        "pos": 16.87,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 7,
+        "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+        "link_no": 27,
+        "lane": 4,
+        "pos": 24.49,
+        "length": 7.62,
+        "port_no": 7,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 6,
+        "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+        "link_no": 36,
+        "lane": 1,
+        "pos": 1.0,
+        "length": 10.09,
+        "port_no": 6,
+        "movement": "SBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 1,
+        "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+        "link_no": 36,
+        "lane": 2,
+        "pos": 3.47,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "SBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 2,
+        "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+        "link_no": 39,
+        "lane": 1,
+        "pos": 7.35,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 2,
+        "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+        "link_no": 39,
+        "lane": 2,
+        "pos": 7.35,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 5,
+        "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+        "link_no": 39,
+        "lane": 3,
+        "pos": 14.97,
+        "length": 7.62,
+        "port_no": 5,
+        "movement": "NBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 8,
+        "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+        "link_no": 40,
+        "lane": 2,
+        "pos": 6.89,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 8,
+        "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+        "link_no": 40,
+        "lane": 3,
+        "pos": 6.89,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 2,
+        "sg_no": 3,
+        "junction_id": "cluster_1655457006_1655457009_5906917264_5913542432_#4more",
+        "link_no": 40,
+        "lane": 4,
+        "pos": 14.51,
+        "length": 7.62,
+        "port_no": 3,
+        "movement": "WBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 4,
+        "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+        "link_no": 55,
+        "lane": 1,
+        "pos": 20.92,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 4,
+        "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+        "link_no": 55,
+        "lane": 2,
+        "pos": 20.92,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 7,
+        "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+        "link_no": 55,
+        "lane": 3,
+        "pos": 28.54,
+        "length": 7.62,
+        "port_no": 7,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 4,
+        "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+        "link_no": 65,
+        "lane": 1,
+        "pos": 1.0,
+        "length": 9.63,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 4,
+        "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+        "link_no": 65,
+        "lane": 2,
+        "pos": 1.0,
+        "length": 9.63,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 4,
+        "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+        "link_no": 65,
+        "lane": 3,
+        "pos": 1.0,
+        "length": 9.63,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 7,
+        "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+        "link_no": 65,
+        "lane": 4,
+        "pos": 3.01,
+        "length": 7.62,
+        "port_no": 7,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 6,
+        "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+        "link_no": 66,
+        "lane": 2,
+        "pos": 5.36,
+        "length": 15.24,
+        "port_no": 6,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 1,
+        "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+        "link_no": 66,
+        "lane": 3,
+        "pos": 12.98,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "SBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 6,
+        "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+        "link_no": 67,
+        "lane": 1,
+        "pos": 7.29,
+        "length": 7.62,
+        "port_no": 6,
+        "movement": "SBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 6,
+        "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+        "link_no": 67,
+        "lane": 2,
+        "pos": 7.29,
+        "length": 7.62,
+        "port_no": 6,
+        "movement": "SBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 6,
+        "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+        "link_no": 67,
+        "lane": 3,
+        "pos": 7.29,
+        "length": 7.62,
+        "port_no": 6,
+        "movement": "SBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 8,
+        "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+        "link_no": 72,
+        "lane": 1,
+        "pos": 121.26,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 8,
+        "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+        "link_no": 72,
+        "lane": 2,
+        "pos": 121.26,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 4,
+        "sg_no": 8,
+        "junction_id": "cluster_1923791237_2203813886_2231137214_5913291209_#3more",
+        "link_no": 72,
+        "lane": 3,
+        "pos": 121.26,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 4,
+        "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+        "link_no": 74,
+        "lane": 1,
+        "pos": 36.3,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 4,
+        "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+        "link_no": 74,
+        "lane": 2,
+        "pos": 36.3,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 4,
+        "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+        "link_no": 74,
+        "lane": 3,
+        "pos": 36.3,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 7,
+        "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+        "link_no": 74,
+        "lane": 4,
+        "pos": 43.92,
+        "length": 7.62,
+        "port_no": 7,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 6,
+        "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+        "link_no": 75,
+        "lane": 1,
+        "pos": 13.03,
+        "length": 15.24,
+        "port_no": 6,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 1,
+        "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+        "link_no": 75,
+        "lane": 2,
+        "pos": 20.65,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "SBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 2,
+        "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+        "link_no": 80,
+        "lane": 2,
+        "pos": 14.04,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 5,
+        "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+        "link_no": 80,
+        "lane": 3,
+        "pos": 21.66,
+        "length": 7.62,
+        "port_no": 5,
+        "movement": "NBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 8,
+        "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+        "link_no": 82,
+        "lane": 1,
+        "pos": 13.37,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 8,
+        "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+        "link_no": 82,
+        "lane": 2,
+        "pos": 13.37,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 8,
+        "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+        "link_no": 82,
+        "lane": 3,
+        "pos": 13.37,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 1,
+        "sg_no": 3,
+        "junction_id": "cluster_1105879188_1105879277_1105879560_1105879625_#8more",
+        "link_no": 82,
+        "lane": 4,
+        "pos": 20.99,
+        "length": 7.62,
+        "port_no": 3,
+        "movement": "WBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 4,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 85,
+        "lane": 1,
+        "pos": 16.86,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 4,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 85,
+        "lane": 2,
+        "pos": 16.86,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 4,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 85,
+        "lane": 3,
+        "pos": 16.86,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 7,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 85,
+        "lane": 4,
+        "pos": 24.48,
+        "length": 7.62,
+        "port_no": 7,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 6,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 86,
+        "lane": 1,
+        "pos": 16.74,
+        "length": 15.24,
+        "port_no": 6,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 6,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 86,
+        "lane": 2,
+        "pos": 16.74,
+        "length": 15.24,
+        "port_no": 6,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 1,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 86,
+        "lane": 3,
+        "pos": 24.36,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "SBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 2,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 91,
+        "lane": 1,
+        "pos": 38.58,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 2,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 91,
+        "lane": 2,
+        "pos": 38.58,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 5,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 91,
+        "lane": 3,
+        "pos": 46.2,
+        "length": 7.62,
+        "port_no": 5,
+        "movement": "NBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 8,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 95,
+        "lane": 1,
+        "pos": 19.87,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 8,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 95,
+        "lane": 2,
+        "pos": 19.87,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 8,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 95,
+        "lane": 3,
+        "pos": 19.87,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 5,
+        "sg_no": 3,
+        "junction_id": "cluster_2565193678_2565193679_256631215_2817519892_#8more",
+        "link_no": 95,
+        "lane": 4,
+        "pos": 27.49,
+        "length": 7.62,
+        "port_no": 3,
+        "movement": "WBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 2,
+        "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+        "link_no": 98,
+        "lane": 1,
+        "pos": 38.86,
+        "length": 15.24,
+        "port_no": 2,
+        "movement": "NBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 5,
+        "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+        "link_no": 98,
+        "lane": 2,
+        "pos": 46.48,
+        "length": 7.62,
+        "port_no": 5,
+        "movement": "NBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 4,
+        "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+        "link_no": 99,
+        "lane": 2,
+        "pos": 7.38,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 4,
+        "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+        "link_no": 99,
+        "lane": 3,
+        "pos": 7.38,
+        "length": 15.24,
+        "port_no": 4,
+        "movement": "EBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 7,
+        "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+        "link_no": 99,
+        "lane": 4,
+        "pos": 15.0,
+        "length": 7.62,
+        "port_no": 7,
+        "movement": "EBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 6,
+        "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+        "link_no": 100,
+        "lane": 2,
+        "pos": 16.86,
+        "length": 15.24,
+        "port_no": 6,
+        "movement": "SBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 1,
+        "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+        "link_no": 100,
+        "lane": 3,
+        "pos": 24.48,
+        "length": 7.62,
+        "port_no": 1,
+        "movement": "SBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 8,
+        "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+        "link_no": 106,
+        "lane": 1,
+        "pos": 21.36,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 8,
+        "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+        "link_no": 106,
+        "lane": 2,
+        "pos": 21.36,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 8,
+        "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+        "link_no": 106,
+        "lane": 3,
+        "pos": 21.36,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 3,
+        "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+        "link_no": 106,
+        "lane": 3,
+        "pos": 28.98,
+        "length": 7.62,
+        "port_no": 3,
+        "movement": "WBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 2,
+        "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+        "link_no": 108,
+        "lane": 1,
+        "pos": 1.0,
+        "length": 9.6,
+        "port_no": 2,
+        "movement": "NBT",
+        "shortened": true
+      },
+      {
+        "sc_no": 7,
+        "sg_no": 5,
+        "junction_id": "cluster_33781534_4806706815_4806706816_4806706819_#4more",
+        "link_no": 108,
+        "lane": 2,
+        "pos": 2.98,
+        "length": 7.62,
+        "port_no": 5,
+        "movement": "NBL",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 8,
+        "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+        "link_no": 109,
+        "lane": 1,
+        "pos": 11.36,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 8,
+        "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+        "link_no": 109,
+        "lane": 2,
+        "pos": 11.36,
+        "length": 15.24,
+        "port_no": 8,
+        "movement": "WBT",
+        "shortened": false
+      },
+      {
+        "sc_no": 3,
+        "sg_no": 3,
+        "junction_id": "cluster_1655457007_1655457008_5913700311_5913700312_#4more",
+        "link_no": 109,
+        "lane": 3,
+        "pos": 18.98,
+        "length": 7.62,
+        "port_no": 3,
+        "movement": "WBL",
+        "shortened": false
+      }
+    ],
+    "entry_links": {
+      "23": 355,
+      "66": 356
+    },
+    "parallel_paths": [
+      {
+        "from_link": 50,
+        "to_link": 39,
+        "via": [
+          190,
+          191
+        ]
+      },
+      {
+        "from_link": 101,
+        "to_link": 100,
+        "via": [
+          201,
+          202,
+          203
+        ]
+      },
+      {
+        "from_link": 103,
+        "to_link": 100,
+        "via": [
+          197,
+          198
+        ]
+      },
+      {
+        "from_link": 8,
+        "to_link": 15,
+        "via": [
+          302,
+          303
+        ]
+      }
+    ],
+    "notes": [
+      "10 approaches have a single exit and were given no routing decision (J2231157628 link 111, J4334657982 link 19, J4334657982 link 22, J5913700349 link 28, J5913700349 link 31, Jcluster10088633497_2565193676 link 92, Jcluster2207479881_5913357343_704695657 link 53, Jcluster3813046358_8117713224 link 34, Jcluster_12070882012_12070882220_12070882269_1961538051 link 9, Jcluster_1961538074_9672052329 link 12); vehicles have no choice to make there, and a decision would have hidden the next one from them.",
+      "24 approaches have no counts, so their ordinary movements were given an equal share and their U-turns none (J2231157628 link 110, J2231157628 link 113, J5638144537 link 107, Jcluster10088633497_2565193676 link 94, Jcluster10112297888_cluster_2231157610_2231157618 link 114, Jcluster10112297888_cluster_2231157610_2231157618 link 116, Jcluster10112297888_cluster_2231157610_2231157618 link 118, Jcluster10842139397_10842139398 link 38, Jcluster10842139397_10842139398 link 47, Jcluster10842139397_10842139398 link 50, Jcluster12070882025_cluster_12074267602_2231157639 link 101, Jcluster12070882025_cluster_12074267602_2231157639 link 103, Jcluster12070882025_cluster_12074267602_2231157639 link 105, Jcluster2207479881_5913357343_704695657 link 56, Jcluster3813046358_8117713224 link 32, Jcluster5913357342_704695655_704695706 link 52, Jcluster5913357342_704695655_704695706 link 58, Jcluster5913357342_704695655_704695706 link 60, Jcluster5913700334_5913700336 link 2, Jcluster_12070882012_12070882220_12070882269_1961538051 link 14, Jcluster_1679536346_9309565650 link 37, Jcluster_1679536346_9309565650 link 42, Jcluster_1679536346_9309565650 link 45, Jcluster_1961538074_9672052329 link 8). Left at zero the decision would have had no effect at all, and Vissim would have distributed those vehicles itself.",
+      "24 approaches have no counts in any interval; their turn split is an equal share, not a measurement.",
+      "Distributed 4 movement weights equally among parallel paths.",
+      "Input and decision for link 23 start on upstream entry link 355.",
+      "Input and decision for link 66 start on upstream entry link 356.",
+      "Minimum decision gap 3.33 m (fastest vehicle in one 1/10 s step).",
+      "junction cluster3813046358_8117713224: approach is only 4.0 m: decision at 2.0 m after a route end at 1.9 m leaves 0.1 m of gap, under the 3.3 m one time step needs, so some vehicles may miss it",
+      "junction cluster_33781534_4806706815_4806706816_4806706819_#4more: destination link 7 is only 0.5 m; routing decision moved to the next downstream link.",
+      "17 of 51 decisions moved upstream of their approach, so vehicles are told of the turn earlier.",
+      "Junction cluster3813046358_8117713224, link 32: 1.61 m from routing decision to first connector, below the 3.33 m one-step gap. Check the simulation log for missed connections.",
+      "Exit link 28 is only 4.0 m; route endpoint shortened to 1.9 m.",
+      "Exit link 7 is only 0.5 m; route endpoint shortened to 0.1 m.",
+      "Exit link 32 is only 4.0 m; route endpoint shortened to 1.9 m.",
+      "Junction cluster_1961538074_9672052329, link 8: 2.35 m from routing decision to first connector, below the 3.33 m one-step gap. Check the simulation log for missed connections.",
+      "Junction cluster_2787305554_2787305555_2787305601_2787305603_#7more, link 17: 2.09 m from routing decision to first connector, below the 3.33 m one-step gap. Check the simulation log for missed connections.",
+      "51 decisions combined and every driving behaviour already had VehRoutDecLookAhead set. Vissim joins a route to the next decision on the same link at simulation start, so vehicles change lanes for the turn after next instead of discovering it at the stop bar.",
+      "27 lanes are protected-permissive and carry an Or signal group; they yield only once a conflict area exists.",
+      "8 lanes are permitted but never protected; they run on the opposing through phase and need a conflict area.",
+      "88/88 signalised lanes have one head per path, 86/86 approach heads upstream of the stop line, 8 lanes without a detector",
+      "27 heads carry an Or signal group, so a protected-permissive turn shows green on either phase. They do not yield until conflict areas exist.",
+      "5 detectors were shrunk to fit a short approach, so they hold a call for less time.",
+      "8 conflict areas are a U-turn conflicting with its own approach, because SUMO models a turnaround as a pivot on the spot and the exit retraces the approach. They were set passive: the bowtie polygon is not an interaction between two streams.",
+      "181 conflict areas are two movements leaving the same approach: both red, so each sees the other and neither yields.",
+      "380 conflict areas are merges or crossings decided by the turns: through, then right, then left, then U-turn.",
+      "35 conflict areas are at an unsignalised junction, where the major road's movement has priority over the minor road's.",
+      "2 conflict areas are a tie at an unsignalised junction -- two movements of equal rank, neither on a major road -- where the vehicle on the right has priority.",
+      "3 conflict areas are a U-turn joining its exit link, where the U-turn yields to the traffic already on it.",
+      "26 conflict areas are a merge outside any intersection, such as a slip lane rejoining the cross street: the road with more lanes has priority and the narrower stream yields.",
+      "35 conflict areas were made passive by Vissim and stay passive.",
+      "99 conflict areas involve a link that belongs to no single movement -- an approach or an exit carries them all -- and keep Vissim's status.",
+      "52 conflict areas are between movements of equal rank, such as two through movements, which a signal separates rather than a yield, or which meet head-on; they keep Vissim's status.",
+      "154 conflict areas changed under the US right-of-way rules.",
+      "26 stop signs let a right turn go on red once it has stopped, which the signal group alone cannot express."
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "rt_chicago_roosevelt",
+  "links": 119,
+  "movements": 162,
+  "controllers": 7,
+  "entry_intervals": 108,
+  "turn_intervals": 648,
+  "aimsun_rate_errors": 0,
+  "aimsun_turn_errors": 0,
+  "aimsun_offset_errors": 0,
+  "vissim_model": true,
+  "vissim_rate_errors": 0,
+  "vissim_turn_errors": 0,
+  "vissim_offset_errors": 0,
+  "restored_uturns": 0,
+  "sumo_turn_errors": 0,
+  "sumo_offset_errors": 0,
+  "conditioned_decisions": 2,
+  "conditioned_turn_intervals": 16,
+  "lane_pairs": 307,
+  "road_pairs": 192,
+  "routes": 157,
+  "routes_aligned": 4,
+  "path_sections_aligned": 4,
+  "vissim_stationary_last_quarter_vehicle_seconds": {
+    "before": {},
+    "after": {}
+  }
+}

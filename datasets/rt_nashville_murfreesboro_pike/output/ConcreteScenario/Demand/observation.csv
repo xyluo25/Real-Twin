@@ -1,0 +1,781 @@
+MovementID,IntersectionName,TurnCode,Date,IntervalStart,IntervalEnd,Count
+D4422/-126862/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBR,03112025,28800,29700,10
+D4422/-126862/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBT,03112025,28800,29700,0
+D4422/-126862/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBL,03112025,28800,29700,2
+D4422/-126862/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBU,03112025,28800,29700,0
+D4422/-B14.136/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBR,03112025,28800,29700,8
+D4422/-B14.136/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBT,03112025,28800,29700,111
+D4422/-B14.136/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBL,03112025,28800,29700,1
+D4422/-B14.136/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBU,03112025,28800,29700,0
+D4422/-135376/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBR,03112025,28800,29700,4
+D4422/-135376/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBT,03112025,28800,29700,4
+D4422/-135376/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBL,03112025,28800,29700,8
+D4422/-135376/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBU,03112025,28800,29700,0
+D4422/-EE14.160/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBR,03112025,28800,29700,4
+D4422/-EE14.160/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBT,03112025,28800,29700,303
+D4422/-EE14.160/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBL,03112025,28800,29700,16
+D4422/-EE14.160/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBU,03112025,28800,29700,0
+D4422/-126862/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBR,03112025,29700,30600,15
+D4422/-126862/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBT,03112025,29700,30600,1
+D4422/-126862/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBL,03112025,29700,30600,9
+D4422/-126862/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBU,03112025,29700,30600,0
+D4422/-B14.136/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBR,03112025,29700,30600,3
+D4422/-B14.136/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBT,03112025,29700,30600,133
+D4422/-B14.136/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBL,03112025,29700,30600,0
+D4422/-B14.136/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBU,03112025,29700,30600,0
+D4422/-135376/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBR,03112025,29700,30600,4
+D4422/-135376/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBT,03112025,29700,30600,0
+D4422/-135376/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBL,03112025,29700,30600,8
+D4422/-135376/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBU,03112025,29700,30600,0
+D4422/-EE14.160/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBR,03112025,29700,30600,5
+D4422/-EE14.160/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBT,03112025,29700,30600,285
+D4422/-EE14.160/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBL,03112025,29700,30600,5
+D4422/-EE14.160/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBU,03112025,29700,30600,0
+D4422/-126862/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBR,03112025,30600,31500,8
+D4422/-126862/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBT,03112025,30600,31500,0
+D4422/-126862/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBL,03112025,30600,31500,6
+D4422/-126862/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBU,03112025,30600,31500,0
+D4422/-B14.136/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBR,03112025,30600,31500,4
+D4422/-B14.136/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBT,03112025,30600,31500,146
+D4422/-B14.136/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBL,03112025,30600,31500,1
+D4422/-B14.136/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBU,03112025,30600,31500,0
+D4422/-135376/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBR,03112025,30600,31500,2
+D4422/-135376/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBT,03112025,30600,31500,1
+D4422/-135376/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBL,03112025,30600,31500,7
+D4422/-135376/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBU,03112025,30600,31500,0
+D4422/-EE14.160/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBR,03112025,30600,31500,4
+D4422/-EE14.160/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBT,03112025,30600,31500,270
+D4422/-EE14.160/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBL,03112025,30600,31500,9
+D4422/-EE14.160/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBU,03112025,30600,31500,0
+D4422/-126862/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBR,03112025,31500,32400,11
+D4422/-126862/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBT,03112025,31500,32400,1
+D4422/-126862/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBL,03112025,31500,32400,6
+D4422/-126862/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,NBU,03112025,31500,32400,0
+D4422/-B14.136/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBR,03112025,31500,32400,6
+D4422/-B14.136/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBT,03112025,31500,32400,135
+D4422/-B14.136/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBL,03112025,31500,32400,1
+D4422/-B14.136/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,EBU,03112025,31500,32400,0
+D4422/-135376/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBR,03112025,31500,32400,2
+D4422/-135376/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBT,03112025,31500,32400,0
+D4422/-135376/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBL,03112025,31500,32400,1
+D4422/-135376/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,SBU,03112025,31500,32400,0
+D4422/-EE14.160/-119889,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBR,03112025,31500,32400,4
+D4422/-EE14.160/-B13,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBT,03112025,31500,32400,260
+D4422/-EE14.160/-119888,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBL,03112025,31500,32400,9
+D4422/-EE14.160/-119891,Dover Glen Drive and Murfreesboro Pike and Lake Villa Road,WBU,03112025,31500,32400,0
+D4425/-121333/-119881,Edge O Lake Drive and Murfreesboro Pike,NBR,03112025,28800,29700,7
+D4425/-121333/-119883,Edge O Lake Drive and Murfreesboro Pike,NBT,03112025,28800,29700,6
+D4425/-121333/-119884,Edge O Lake Drive and Murfreesboro Pike,NBL,03112025,28800,29700,24
+D4425/-121333/-119882,Edge O Lake Drive and Murfreesboro Pike,NBU,03112025,28800,29700,0
+D4425/-125221.102/-119882,Edge O Lake Drive and Murfreesboro Pike,EBR,03112025,28800,29700,14
+D4425/-125221.102/-119881,Edge O Lake Drive and Murfreesboro Pike,EBT,03112025,28800,29700,106
+D4425/-125221.102/-119883,Edge O Lake Drive and Murfreesboro Pike,EBL,03112025,28800,29700,15
+D4425/-125221.102/-119884,Edge O Lake Drive and Murfreesboro Pike,EBU,03112025,28800,29700,0
+D4425/-121337/-119884,Edge O Lake Drive and Murfreesboro Pike,SBR,03112025,28800,29700,19
+D4425/-121337/-119882,Edge O Lake Drive and Murfreesboro Pike,SBT,03112025,28800,29700,4
+D4425/-121337/-119881,Edge O Lake Drive and Murfreesboro Pike,SBL,03112025,28800,29700,6
+D4425/-121337/-119883,Edge O Lake Drive and Murfreesboro Pike,SBU,03112025,28800,29700,0
+D4425/-119885.151/-119883,Edge O Lake Drive and Murfreesboro Pike,WBR,03112025,28800,29700,5
+D4425/-119885.151/-119884,Edge O Lake Drive and Murfreesboro Pike,WBT,03112025,28800,29700,280
+D4425/-119885.151/-119882,Edge O Lake Drive and Murfreesboro Pike,WBL,03112025,28800,29700,18
+D4425/-119885.151/-119881,Edge O Lake Drive and Murfreesboro Pike,WBU,03112025,28800,29700,0
+D4425/-121333/-119881,Edge O Lake Drive and Murfreesboro Pike,NBR,03112025,29700,30600,6
+D4425/-121333/-119883,Edge O Lake Drive and Murfreesboro Pike,NBT,03112025,29700,30600,4
+D4425/-121333/-119884,Edge O Lake Drive and Murfreesboro Pike,NBL,03112025,29700,30600,43
+D4425/-121333/-119882,Edge O Lake Drive and Murfreesboro Pike,NBU,03112025,29700,30600,0
+D4425/-125221.102/-119882,Edge O Lake Drive and Murfreesboro Pike,EBR,03112025,29700,30600,21
+D4425/-125221.102/-119881,Edge O Lake Drive and Murfreesboro Pike,EBT,03112025,29700,30600,143
+D4425/-125221.102/-119883,Edge O Lake Drive and Murfreesboro Pike,EBL,03112025,29700,30600,12
+D4425/-125221.102/-119884,Edge O Lake Drive and Murfreesboro Pike,EBU,03112025,29700,30600,0
+D4425/-121337/-119884,Edge O Lake Drive and Murfreesboro Pike,SBR,03112025,29700,30600,12
+D4425/-121337/-119882,Edge O Lake Drive and Murfreesboro Pike,SBT,03112025,29700,30600,0
+D4425/-121337/-119881,Edge O Lake Drive and Murfreesboro Pike,SBL,03112025,29700,30600,5
+D4425/-121337/-119883,Edge O Lake Drive and Murfreesboro Pike,SBU,03112025,29700,30600,0
+D4425/-119885.151/-119883,Edge O Lake Drive and Murfreesboro Pike,WBR,03112025,29700,30600,3
+D4425/-119885.151/-119884,Edge O Lake Drive and Murfreesboro Pike,WBT,03112025,29700,30600,269
+D4425/-119885.151/-119882,Edge O Lake Drive and Murfreesboro Pike,WBL,03112025,29700,30600,8
+D4425/-119885.151/-119881,Edge O Lake Drive and Murfreesboro Pike,WBU,03112025,29700,30600,0
+D4425/-121333/-119881,Edge O Lake Drive and Murfreesboro Pike,NBR,03112025,30600,31500,9
+D4425/-121333/-119883,Edge O Lake Drive and Murfreesboro Pike,NBT,03112025,30600,31500,8
+D4425/-121333/-119884,Edge O Lake Drive and Murfreesboro Pike,NBL,03112025,30600,31500,29
+D4425/-121333/-119882,Edge O Lake Drive and Murfreesboro Pike,NBU,03112025,30600,31500,0
+D4425/-125221.102/-119882,Edge O Lake Drive and Murfreesboro Pike,EBR,03112025,30600,31500,24
+D4425/-125221.102/-119881,Edge O Lake Drive and Murfreesboro Pike,EBT,03112025,30600,31500,138
+D4425/-125221.102/-119883,Edge O Lake Drive and Murfreesboro Pike,EBL,03112025,30600,31500,3
+D4425/-125221.102/-119884,Edge O Lake Drive and Murfreesboro Pike,EBU,03112025,30600,31500,0
+D4425/-121337/-119884,Edge O Lake Drive and Murfreesboro Pike,SBR,03112025,30600,31500,17
+D4425/-121337/-119882,Edge O Lake Drive and Murfreesboro Pike,SBT,03112025,30600,31500,5
+D4425/-121337/-119881,Edge O Lake Drive and Murfreesboro Pike,SBL,03112025,30600,31500,5
+D4425/-121337/-119883,Edge O Lake Drive and Murfreesboro Pike,SBU,03112025,30600,31500,0
+D4425/-119885.151/-119883,Edge O Lake Drive and Murfreesboro Pike,WBR,03112025,30600,31500,6
+D4425/-119885.151/-119884,Edge O Lake Drive and Murfreesboro Pike,WBT,03112025,30600,31500,262
+D4425/-119885.151/-119882,Edge O Lake Drive and Murfreesboro Pike,WBL,03112025,30600,31500,18
+D4425/-119885.151/-119881,Edge O Lake Drive and Murfreesboro Pike,WBU,03112025,30600,31500,0
+D4425/-121333/-119881,Edge O Lake Drive and Murfreesboro Pike,NBR,03112025,31500,32400,9
+D4425/-121333/-119883,Edge O Lake Drive and Murfreesboro Pike,NBT,03112025,31500,32400,7
+D4425/-121333/-119884,Edge O Lake Drive and Murfreesboro Pike,NBL,03112025,31500,32400,22
+D4425/-121333/-119882,Edge O Lake Drive and Murfreesboro Pike,NBU,03112025,31500,32400,0
+D4425/-125221.102/-119882,Edge O Lake Drive and Murfreesboro Pike,EBR,03112025,31500,32400,14
+D4425/-125221.102/-119881,Edge O Lake Drive and Murfreesboro Pike,EBT,03112025,31500,32400,143
+D4425/-125221.102/-119883,Edge O Lake Drive and Murfreesboro Pike,EBL,03112025,31500,32400,12
+D4425/-125221.102/-119884,Edge O Lake Drive and Murfreesboro Pike,EBU,03112025,31500,32400,0
+D4425/-121337/-119884,Edge O Lake Drive and Murfreesboro Pike,SBR,03112025,31500,32400,11
+D4425/-121337/-119882,Edge O Lake Drive and Murfreesboro Pike,SBT,03112025,31500,32400,3
+D4425/-121337/-119881,Edge O Lake Drive and Murfreesboro Pike,SBL,03112025,31500,32400,8
+D4425/-121337/-119883,Edge O Lake Drive and Murfreesboro Pike,SBU,03112025,31500,32400,0
+D4425/-119885.151/-119883,Edge O Lake Drive and Murfreesboro Pike,WBR,03112025,31500,32400,7
+D4425/-119885.151/-119884,Edge O Lake Drive and Murfreesboro Pike,WBT,03112025,31500,32400,245
+D4425/-119885.151/-119882,Edge O Lake Drive and Murfreesboro Pike,WBL,03112025,31500,32400,13
+D4425/-119885.151/-119881,Edge O Lake Drive and Murfreesboro Pike,WBU,03112025,31500,32400,0
+D4446/-125533.59/-118655,Forest View Drive and Murfreesboro Pike,NBR,03112025,28800,29700,13
+D4446/-125533.59/-118656,Forest View Drive and Murfreesboro Pike,NBT,03112025,28800,29700,308
+D4446/-125533.59/-118657,Forest View Drive and Murfreesboro Pike,NBL,03112025,28800,29700,10
+D4446/-125533.59/-118654,Forest View Drive and Murfreesboro Pike,NBU,03112025,28800,29700,0
+D4446/-138529/-118654,Forest View Drive and Murfreesboro Pike,EBR,03112025,28800,29700,15
+D4446/-138529/-118655,Forest View Drive and Murfreesboro Pike,EBT,03112025,28800,29700,4
+D4446/-138529/-118656,Forest View Drive and Murfreesboro Pike,EBL,03112025,28800,29700,1
+D4446/-138529/-118657,Forest View Drive and Murfreesboro Pike,EBU,03112025,28800,29700,0
+D4446/-B29.202/-118657,Forest View Drive and Murfreesboro Pike,SBR,03112025,28800,29700,4
+D4446/-B29.202/-118654,Forest View Drive and Murfreesboro Pike,SBT,03112025,28800,29700,102
+D4446/-B29.202/-118655,Forest View Drive and Murfreesboro Pike,SBL,03112025,28800,29700,3
+D4446/-B29.202/-118656,Forest View Drive and Murfreesboro Pike,SBU,03112025,28800,29700,0
+D4446/-128039/-118656,Forest View Drive and Murfreesboro Pike,WBR,03112025,28800,29700,11
+D4446/-128039/-118657,Forest View Drive and Murfreesboro Pike,WBT,03112025,28800,29700,10
+D4446/-128039/-118654,Forest View Drive and Murfreesboro Pike,WBL,03112025,28800,29700,10
+D4446/-128039/-118655,Forest View Drive and Murfreesboro Pike,WBU,03112025,28800,29700,0
+D4446/-125533.59/-118655,Forest View Drive and Murfreesboro Pike,NBR,03112025,29700,30600,9
+D4446/-125533.59/-118656,Forest View Drive and Murfreesboro Pike,NBT,03112025,29700,30600,271
+D4446/-125533.59/-118657,Forest View Drive and Murfreesboro Pike,NBL,03112025,29700,30600,11
+D4446/-125533.59/-118654,Forest View Drive and Murfreesboro Pike,NBU,03112025,29700,30600,0
+D4446/-138529/-118654,Forest View Drive and Murfreesboro Pike,EBR,03112025,29700,30600,8
+D4446/-138529/-118655,Forest View Drive and Murfreesboro Pike,EBT,03112025,29700,30600,5
+D4446/-138529/-118656,Forest View Drive and Murfreesboro Pike,EBL,03112025,29700,30600,3
+D4446/-138529/-118657,Forest View Drive and Murfreesboro Pike,EBU,03112025,29700,30600,0
+D4446/-B29.202/-118657,Forest View Drive and Murfreesboro Pike,SBR,03112025,29700,30600,2
+D4446/-B29.202/-118654,Forest View Drive and Murfreesboro Pike,SBT,03112025,29700,30600,143
+D4446/-B29.202/-118655,Forest View Drive and Murfreesboro Pike,SBL,03112025,29700,30600,8
+D4446/-B29.202/-118656,Forest View Drive and Murfreesboro Pike,SBU,03112025,29700,30600,0
+D4446/-128039/-118656,Forest View Drive and Murfreesboro Pike,WBR,03112025,29700,30600,12
+D4446/-128039/-118657,Forest View Drive and Murfreesboro Pike,WBT,03112025,29700,30600,7
+D4446/-128039/-118654,Forest View Drive and Murfreesboro Pike,WBL,03112025,29700,30600,12
+D4446/-128039/-118655,Forest View Drive and Murfreesboro Pike,WBU,03112025,29700,30600,0
+D4446/-125533.59/-118655,Forest View Drive and Murfreesboro Pike,NBR,03112025,30600,31500,5
+D4446/-125533.59/-118656,Forest View Drive and Murfreesboro Pike,NBT,03112025,30600,31500,250
+D4446/-125533.59/-118657,Forest View Drive and Murfreesboro Pike,NBL,03112025,30600,31500,16
+D4446/-125533.59/-118654,Forest View Drive and Murfreesboro Pike,NBU,03112025,30600,31500,0
+D4446/-138529/-118654,Forest View Drive and Murfreesboro Pike,EBR,03112025,30600,31500,10
+D4446/-138529/-118655,Forest View Drive and Murfreesboro Pike,EBT,03112025,30600,31500,5
+D4446/-138529/-118656,Forest View Drive and Murfreesboro Pike,EBL,03112025,30600,31500,4
+D4446/-138529/-118657,Forest View Drive and Murfreesboro Pike,EBU,03112025,30600,31500,0
+D4446/-B29.202/-118657,Forest View Drive and Murfreesboro Pike,SBR,03112025,30600,31500,3
+D4446/-B29.202/-118654,Forest View Drive and Murfreesboro Pike,SBT,03112025,30600,31500,143
+D4446/-B29.202/-118655,Forest View Drive and Murfreesboro Pike,SBL,03112025,30600,31500,6
+D4446/-B29.202/-118656,Forest View Drive and Murfreesboro Pike,SBU,03112025,30600,31500,0
+D4446/-128039/-118656,Forest View Drive and Murfreesboro Pike,WBR,03112025,30600,31500,15
+D4446/-128039/-118657,Forest View Drive and Murfreesboro Pike,WBT,03112025,30600,31500,9
+D4446/-128039/-118654,Forest View Drive and Murfreesboro Pike,WBL,03112025,30600,31500,17
+D4446/-128039/-118655,Forest View Drive and Murfreesboro Pike,WBU,03112025,30600,31500,0
+D4446/-125533.59/-118655,Forest View Drive and Murfreesboro Pike,NBR,03112025,31500,32400,3
+D4446/-125533.59/-118656,Forest View Drive and Murfreesboro Pike,NBT,03112025,31500,32400,237
+D4446/-125533.59/-118657,Forest View Drive and Murfreesboro Pike,NBL,03112025,31500,32400,10
+D4446/-125533.59/-118654,Forest View Drive and Murfreesboro Pike,NBU,03112025,31500,32400,0
+D4446/-138529/-118654,Forest View Drive and Murfreesboro Pike,EBR,03112025,31500,32400,9
+D4446/-138529/-118655,Forest View Drive and Murfreesboro Pike,EBT,03112025,31500,32400,2
+D4446/-138529/-118656,Forest View Drive and Murfreesboro Pike,EBL,03112025,31500,32400,3
+D4446/-138529/-118657,Forest View Drive and Murfreesboro Pike,EBU,03112025,31500,32400,0
+D4446/-B29.202/-118657,Forest View Drive and Murfreesboro Pike,SBR,03112025,31500,32400,5
+D4446/-B29.202/-118654,Forest View Drive and Murfreesboro Pike,SBT,03112025,31500,32400,133
+D4446/-B29.202/-118655,Forest View Drive and Murfreesboro Pike,SBL,03112025,31500,32400,8
+D4446/-B29.202/-118656,Forest View Drive and Murfreesboro Pike,SBU,03112025,31500,32400,0
+D4446/-128039/-118656,Forest View Drive and Murfreesboro Pike,WBR,03112025,31500,32400,12
+D4446/-128039/-118657,Forest View Drive and Murfreesboro Pike,WBT,03112025,31500,32400,7
+D4446/-128039/-118654,Forest View Drive and Murfreesboro Pike,WBL,03112025,31500,32400,10
+D4446/-128039/-118655,Forest View Drive and Murfreesboro Pike,WBU,03112025,31500,32400,0
+D4448/-T11.211/-119897,Hamilton Church Road and Murfreesboro Pike,NBR,03112025,28800,29700,12
+D4448/-T11.211/-119896,Hamilton Church Road and Murfreesboro Pike,NBT,03112025,28800,29700,274
+D4448/-T11.211/-119898,Hamilton Church Road and Murfreesboro Pike,NBL,03112025,28800,29700,17
+D4448/-T11.211/-T12,Hamilton Church Road and Murfreesboro Pike,NBU,03112025,28800,29700,0
+D4448/-124690/-T12,Hamilton Church Road and Murfreesboro Pike,EBR,03112025,28800,29700,18
+D4448/-124690/-119897,Hamilton Church Road and Murfreesboro Pike,EBT,03112025,28800,29700,30
+D4448/-124690/-119896,Hamilton Church Road and Murfreesboro Pike,EBL,03112025,28800,29700,12
+D4448/-124690/-119898,Hamilton Church Road and Murfreesboro Pike,EBU,03112025,28800,29700,0
+D4448/-117316.87/-119898,Hamilton Church Road and Murfreesboro Pike,SBR,03112025,28800,29700,17
+D4448/-117316.87/-T12,Hamilton Church Road and Murfreesboro Pike,SBT,03112025,28800,29700,100
+D4448/-117316.87/-119897,Hamilton Church Road and Murfreesboro Pike,SBL,03112025,28800,29700,23
+D4448/-117316.87/-119896,Hamilton Church Road and Murfreesboro Pike,SBU,03112025,28800,29700,0
+D4448/-121606/-119896,Hamilton Church Road and Murfreesboro Pike,WBR,03112025,28800,29700,42
+D4448/-121606/-119898,Hamilton Church Road and Murfreesboro Pike,WBT,03112025,28800,29700,37
+D4448/-121606/-T12,Hamilton Church Road and Murfreesboro Pike,WBL,03112025,28800,29700,15
+D4448/-121606/-119897,Hamilton Church Road and Murfreesboro Pike,WBU,03112025,28800,29700,0
+D4448/-T11.211/-119897,Hamilton Church Road and Murfreesboro Pike,NBR,03112025,29700,30600,16
+D4448/-T11.211/-119896,Hamilton Church Road and Murfreesboro Pike,NBT,03112025,29700,30600,225
+D4448/-T11.211/-119898,Hamilton Church Road and Murfreesboro Pike,NBL,03112025,29700,30600,19
+D4448/-T11.211/-T12,Hamilton Church Road and Murfreesboro Pike,NBU,03112025,29700,30600,0
+D4448/-124690/-T12,Hamilton Church Road and Murfreesboro Pike,EBR,03112025,29700,30600,17
+D4448/-124690/-119897,Hamilton Church Road and Murfreesboro Pike,EBT,03112025,29700,30600,13
+D4448/-124690/-119896,Hamilton Church Road and Murfreesboro Pike,EBL,03112025,29700,30600,16
+D4448/-124690/-119898,Hamilton Church Road and Murfreesboro Pike,EBU,03112025,29700,30600,0
+D4448/-117316.87/-119898,Hamilton Church Road and Murfreesboro Pike,SBR,03112025,29700,30600,18
+D4448/-117316.87/-T12,Hamilton Church Road and Murfreesboro Pike,SBT,03112025,29700,30600,123
+D4448/-117316.87/-119897,Hamilton Church Road and Murfreesboro Pike,SBL,03112025,29700,30600,15
+D4448/-117316.87/-119896,Hamilton Church Road and Murfreesboro Pike,SBU,03112025,29700,30600,0
+D4448/-121606/-119896,Hamilton Church Road and Murfreesboro Pike,WBR,03112025,29700,30600,52
+D4448/-121606/-119898,Hamilton Church Road and Murfreesboro Pike,WBT,03112025,29700,30600,36
+D4448/-121606/-T12,Hamilton Church Road and Murfreesboro Pike,WBL,03112025,29700,30600,14
+D4448/-121606/-119897,Hamilton Church Road and Murfreesboro Pike,WBU,03112025,29700,30600,0
+D4448/-T11.211/-119897,Hamilton Church Road and Murfreesboro Pike,NBR,03112025,30600,31500,13
+D4448/-T11.211/-119896,Hamilton Church Road and Murfreesboro Pike,NBT,03112025,30600,31500,223
+D4448/-T11.211/-119898,Hamilton Church Road and Murfreesboro Pike,NBL,03112025,30600,31500,21
+D4448/-T11.211/-T12,Hamilton Church Road and Murfreesboro Pike,NBU,03112025,30600,31500,0
+D4448/-124690/-T12,Hamilton Church Road and Murfreesboro Pike,EBR,03112025,30600,31500,16
+D4448/-124690/-119897,Hamilton Church Road and Murfreesboro Pike,EBT,03112025,30600,31500,17
+D4448/-124690/-119896,Hamilton Church Road and Murfreesboro Pike,EBL,03112025,30600,31500,14
+D4448/-124690/-119898,Hamilton Church Road and Murfreesboro Pike,EBU,03112025,30600,31500,0
+D4448/-117316.87/-119898,Hamilton Church Road and Murfreesboro Pike,SBR,03112025,30600,31500,15
+D4448/-117316.87/-T12,Hamilton Church Road and Murfreesboro Pike,SBT,03112025,30600,31500,137
+D4448/-117316.87/-119897,Hamilton Church Road and Murfreesboro Pike,SBL,03112025,30600,31500,23
+D4448/-117316.87/-119896,Hamilton Church Road and Murfreesboro Pike,SBU,03112025,30600,31500,0
+D4448/-121606/-119896,Hamilton Church Road and Murfreesboro Pike,WBR,03112025,30600,31500,45
+D4448/-121606/-119898,Hamilton Church Road and Murfreesboro Pike,WBT,03112025,30600,31500,30
+D4448/-121606/-T12,Hamilton Church Road and Murfreesboro Pike,WBL,03112025,30600,31500,16
+D4448/-121606/-119897,Hamilton Church Road and Murfreesboro Pike,WBU,03112025,30600,31500,0
+D4448/-T11.211/-119897,Hamilton Church Road and Murfreesboro Pike,NBR,03112025,31500,32400,12
+D4448/-T11.211/-119896,Hamilton Church Road and Murfreesboro Pike,NBT,03112025,31500,32400,172
+D4448/-T11.211/-119898,Hamilton Church Road and Murfreesboro Pike,NBL,03112025,31500,32400,17
+D4448/-T11.211/-T12,Hamilton Church Road and Murfreesboro Pike,NBU,03112025,31500,32400,0
+D4448/-124690/-T12,Hamilton Church Road and Murfreesboro Pike,EBR,03112025,31500,32400,23
+D4448/-124690/-119897,Hamilton Church Road and Murfreesboro Pike,EBT,03112025,31500,32400,17
+D4448/-124690/-119896,Hamilton Church Road and Murfreesboro Pike,EBL,03112025,31500,32400,15
+D4448/-124690/-119898,Hamilton Church Road and Murfreesboro Pike,EBU,03112025,31500,32400,0
+D4448/-117316.87/-119898,Hamilton Church Road and Murfreesboro Pike,SBR,03112025,31500,32400,18
+D4448/-117316.87/-T12,Hamilton Church Road and Murfreesboro Pike,SBT,03112025,31500,32400,115
+D4448/-117316.87/-119897,Hamilton Church Road and Murfreesboro Pike,SBL,03112025,31500,32400,13
+D4448/-117316.87/-119896,Hamilton Church Road and Murfreesboro Pike,SBU,03112025,31500,32400,0
+D4448/-121606/-119896,Hamilton Church Road and Murfreesboro Pike,WBR,03112025,31500,32400,60
+D4448/-121606/-119898,Hamilton Church Road and Murfreesboro Pike,WBT,03112025,31500,32400,35
+D4448/-121606/-T12,Hamilton Church Road and Murfreesboro Pike,WBL,03112025,31500,32400,13
+D4448/-121606/-119897,Hamilton Church Road and Murfreesboro Pike,WBU,03112025,31500,32400,0
+D4454/-112343/-119905,Hobson Pike and Murfreesboro Pike,NBT,03112025,28800,29700,248
+D4454/-112343/-119903,Hobson Pike and Murfreesboro Pike,NBL,03112025,28800,29700,19
+D4454/-112343/-119904,Hobson Pike and Murfreesboro Pike,NBU,03112025,28800,29700,0
+D4454/-112704.122.85/-119906,Hobson Pike and Murfreesboro Pike,EBT,03112025,28800,29700,37
+D4454/-112704.122.85/-119905,Hobson Pike and Murfreesboro Pike,EBL,03112025,28800,29700,59
+D4454/-112704.122.85/-119903,Hobson Pike and Murfreesboro Pike,EBU,03112025,28800,29700,0
+D4454/-112346.35/-119904,Hobson Pike and Murfreesboro Pike,SBT,03112025,28800,29700,103
+D4454/-112346.35/-119906,Hobson Pike and Murfreesboro Pike,SBL,03112025,28800,29700,9
+D4454/-112346.35/-119905,Hobson Pike and Murfreesboro Pike,SBU,03112025,28800,29700,0
+D4454/-134696.200/-119903,Hobson Pike and Murfreesboro Pike,WBT,03112025,28800,29700,60
+D4454/-134696.200/-119904,Hobson Pike and Murfreesboro Pike,WBL,03112025,28800,29700,32
+D4454/-134696.200/-119906,Hobson Pike and Murfreesboro Pike,WBU,03112025,28800,29700,0
+D4454/-112343/-119905,Hobson Pike and Murfreesboro Pike,NBT,03112025,29700,30600,201
+D4454/-112343/-119903,Hobson Pike and Murfreesboro Pike,NBL,03112025,29700,30600,24
+D4454/-112343/-119904,Hobson Pike and Murfreesboro Pike,NBU,03112025,29700,30600,0
+D4454/-112704.122.85/-119906,Hobson Pike and Murfreesboro Pike,EBT,03112025,29700,30600,49
+D4454/-112704.122.85/-119905,Hobson Pike and Murfreesboro Pike,EBL,03112025,29700,30600,45
+D4454/-112704.122.85/-119903,Hobson Pike and Murfreesboro Pike,EBU,03112025,29700,30600,0
+D4454/-112346.35/-119904,Hobson Pike and Murfreesboro Pike,SBT,03112025,29700,30600,111
+D4454/-112346.35/-119906,Hobson Pike and Murfreesboro Pike,SBL,03112025,29700,30600,8
+D4454/-112346.35/-119905,Hobson Pike and Murfreesboro Pike,SBU,03112025,29700,30600,0
+D4454/-134696.200/-119903,Hobson Pike and Murfreesboro Pike,WBT,03112025,29700,30600,55
+D4454/-134696.200/-119904,Hobson Pike and Murfreesboro Pike,WBL,03112025,29700,30600,27
+D4454/-134696.200/-119906,Hobson Pike and Murfreesboro Pike,WBU,03112025,29700,30600,0
+D4454/-112343/-119905,Hobson Pike and Murfreesboro Pike,NBT,03112025,30600,31500,209
+D4454/-112343/-119903,Hobson Pike and Murfreesboro Pike,NBL,03112025,30600,31500,24
+D4454/-112343/-119904,Hobson Pike and Murfreesboro Pike,NBU,03112025,30600,31500,0
+D4454/-112704.122.85/-119906,Hobson Pike and Murfreesboro Pike,EBT,03112025,30600,31500,32
+D4454/-112704.122.85/-119905,Hobson Pike and Murfreesboro Pike,EBL,03112025,30600,31500,44
+D4454/-112704.122.85/-119903,Hobson Pike and Murfreesboro Pike,EBU,03112025,30600,31500,0
+D4454/-112346.35/-119904,Hobson Pike and Murfreesboro Pike,SBT,03112025,30600,31500,105
+D4454/-112346.35/-119906,Hobson Pike and Murfreesboro Pike,SBL,03112025,30600,31500,9
+D4454/-112346.35/-119905,Hobson Pike and Murfreesboro Pike,SBU,03112025,30600,31500,0
+D4454/-134696.200/-119903,Hobson Pike and Murfreesboro Pike,WBT,03112025,30600,31500,40
+D4454/-134696.200/-119904,Hobson Pike and Murfreesboro Pike,WBL,03112025,30600,31500,22
+D4454/-134696.200/-119906,Hobson Pike and Murfreesboro Pike,WBU,03112025,30600,31500,0
+D4454/-112343/-119905,Hobson Pike and Murfreesboro Pike,NBT,03112025,31500,32400,156
+D4454/-112343/-119903,Hobson Pike and Murfreesboro Pike,NBL,03112025,31500,32400,27
+D4454/-112343/-119904,Hobson Pike and Murfreesboro Pike,NBU,03112025,31500,32400,0
+D4454/-112704.122.85/-119906,Hobson Pike and Murfreesboro Pike,EBT,03112025,31500,32400,39
+D4454/-112704.122.85/-119905,Hobson Pike and Murfreesboro Pike,EBL,03112025,31500,32400,46
+D4454/-112704.122.85/-119903,Hobson Pike and Murfreesboro Pike,EBU,03112025,31500,32400,0
+D4454/-112346.35/-119904,Hobson Pike and Murfreesboro Pike,SBT,03112025,31500,32400,120
+D4454/-112346.35/-119906,Hobson Pike and Murfreesboro Pike,SBL,03112025,31500,32400,9
+D4454/-112346.35/-119905,Hobson Pike and Murfreesboro Pike,SBU,03112025,31500,32400,0
+D4454/-134696.200/-119903,Hobson Pike and Murfreesboro Pike,WBT,03112025,31500,32400,32
+D4454/-134696.200/-119904,Hobson Pike and Murfreesboro Pike,WBL,03112025,31500,32400,25
+D4454/-134696.200/-119906,Hobson Pike and Murfreesboro Pike,WBU,03112025,31500,32400,0
+D4405/-117064.516/-117060,Murfreesboro Pike and Bell Road,NBT,03112025,28800,29700,62
+D4405/-117064.516/-117061,Murfreesboro Pike and Bell Road,NBL,03112025,28800,29700,33
+D4405/-117064.516/-117059,Murfreesboro Pike and Bell Road,NBU,03112025,28800,29700,0
+D4405/-130835.69/-117059,Murfreesboro Pike and Bell Road,EBR,03112025,28800,29700,50
+D4405/-130835.69/-117062,Murfreesboro Pike and Bell Road,EBT,03112025,28800,29700,70
+D4405/-130835.69/-117060,Murfreesboro Pike and Bell Road,EBL,03112025,28800,29700,7
+D4405/-130835.69/-117061,Murfreesboro Pike and Bell Road,EBU,03112025,28800,29700,0
+D4405/-137667/-117061,Murfreesboro Pike and Bell Road,SBR,03112025,28800,29700,8
+D4405/-137667/-117059,Murfreesboro Pike and Bell Road,SBT,03112025,28800,29700,108
+D4405/-137667/-117062,Murfreesboro Pike and Bell Road,SBL,03112025,28800,29700,38
+D4405/-137667/-117060,Murfreesboro Pike and Bell Road,SBU,03112025,28800,29700,0
+D4405/-B28.313/-117060,Murfreesboro Pike and Bell Road,WBR,03112025,28800,29700,69
+D4405/-B28.313/-117061,Murfreesboro Pike and Bell Road,WBT,03112025,28800,29700,215
+D4405/-B28.313/-117059,Murfreesboro Pike and Bell Road,WBL,03112025,28800,29700,17
+D4405/-B28.313/-117062,Murfreesboro Pike and Bell Road,WBU,03112025,28800,29700,0
+D4405/-117064.516/-117060,Murfreesboro Pike and Bell Road,NBT,03112025,29700,30600,64
+D4405/-117064.516/-117061,Murfreesboro Pike and Bell Road,NBL,03112025,29700,30600,44
+D4405/-117064.516/-117059,Murfreesboro Pike and Bell Road,NBU,03112025,29700,30600,0
+D4405/-130835.69/-117059,Murfreesboro Pike and Bell Road,EBR,03112025,29700,30600,50
+D4405/-130835.69/-117062,Murfreesboro Pike and Bell Road,EBT,03112025,29700,30600,130
+D4405/-130835.69/-117060,Murfreesboro Pike and Bell Road,EBL,03112025,29700,30600,10
+D4405/-130835.69/-117061,Murfreesboro Pike and Bell Road,EBU,03112025,29700,30600,0
+D4405/-137667/-117061,Murfreesboro Pike and Bell Road,SBR,03112025,29700,30600,2
+D4405/-137667/-117059,Murfreesboro Pike and Bell Road,SBT,03112025,29700,30600,79
+D4405/-137667/-117062,Murfreesboro Pike and Bell Road,SBL,03112025,29700,30600,50
+D4405/-137667/-117060,Murfreesboro Pike and Bell Road,SBU,03112025,29700,30600,0
+D4405/-B28.313/-117060,Murfreesboro Pike and Bell Road,WBR,03112025,29700,30600,64
+D4405/-B28.313/-117061,Murfreesboro Pike and Bell Road,WBT,03112025,29700,30600,247
+D4405/-B28.313/-117059,Murfreesboro Pike and Bell Road,WBL,03112025,29700,30600,27
+D4405/-B28.313/-117062,Murfreesboro Pike and Bell Road,WBU,03112025,29700,30600,0
+D4405/-117064.516/-117060,Murfreesboro Pike and Bell Road,NBT,03112025,30600,31500,73
+D4405/-117064.516/-117061,Murfreesboro Pike and Bell Road,NBL,03112025,30600,31500,50
+D4405/-117064.516/-117059,Murfreesboro Pike and Bell Road,NBU,03112025,30600,31500,0
+D4405/-130835.69/-117059,Murfreesboro Pike and Bell Road,EBR,03112025,30600,31500,36
+D4405/-130835.69/-117062,Murfreesboro Pike and Bell Road,EBT,03112025,30600,31500,83
+D4405/-130835.69/-117060,Murfreesboro Pike and Bell Road,EBL,03112025,30600,31500,17
+D4405/-130835.69/-117061,Murfreesboro Pike and Bell Road,EBU,03112025,30600,31500,0
+D4405/-137667/-117061,Murfreesboro Pike and Bell Road,SBR,03112025,30600,31500,8
+D4405/-137667/-117059,Murfreesboro Pike and Bell Road,SBT,03112025,30600,31500,87
+D4405/-137667/-117062,Murfreesboro Pike and Bell Road,SBL,03112025,30600,31500,47
+D4405/-137667/-117060,Murfreesboro Pike and Bell Road,SBU,03112025,30600,31500,0
+D4405/-B28.313/-117060,Murfreesboro Pike and Bell Road,WBR,03112025,30600,31500,59
+D4405/-B28.313/-117061,Murfreesboro Pike and Bell Road,WBT,03112025,30600,31500,173
+D4405/-B28.313/-117059,Murfreesboro Pike and Bell Road,WBL,03112025,30600,31500,14
+D4405/-B28.313/-117062,Murfreesboro Pike and Bell Road,WBU,03112025,30600,31500,0
+D4405/-117064.516/-117060,Murfreesboro Pike and Bell Road,NBT,03112025,31500,32400,47
+D4405/-117064.516/-117061,Murfreesboro Pike and Bell Road,NBL,03112025,31500,32400,36
+D4405/-117064.516/-117059,Murfreesboro Pike and Bell Road,NBU,03112025,31500,32400,0
+D4405/-130835.69/-117059,Murfreesboro Pike and Bell Road,EBR,03112025,31500,32400,49
+D4405/-130835.69/-117062,Murfreesboro Pike and Bell Road,EBT,03112025,31500,32400,113
+D4405/-130835.69/-117060,Murfreesboro Pike and Bell Road,EBL,03112025,31500,32400,12
+D4405/-130835.69/-117061,Murfreesboro Pike and Bell Road,EBU,03112025,31500,32400,0
+D4405/-137667/-117061,Murfreesboro Pike and Bell Road,SBR,03112025,31500,32400,7
+D4405/-137667/-117059,Murfreesboro Pike and Bell Road,SBT,03112025,31500,32400,95
+D4405/-137667/-117062,Murfreesboro Pike and Bell Road,SBL,03112025,31500,32400,53
+D4405/-137667/-117060,Murfreesboro Pike and Bell Road,SBU,03112025,31500,32400,0
+D4405/-B28.313/-117060,Murfreesboro Pike and Bell Road,WBR,03112025,31500,32400,66
+D4405/-B28.313/-117061,Murfreesboro Pike and Bell Road,WBT,03112025,31500,32400,221
+D4405/-B28.313/-117059,Murfreesboro Pike and Bell Road,WBL,03112025,31500,32400,17
+D4405/-B28.313/-117062,Murfreesboro Pike and Bell Road,WBU,03112025,31500,32400,0
+D4414/-119880.197/-119002,Murfreesboro Pike and Brooksboro Terrace,NBR,03112025,28800,29700,3
+D4414/-119880.197/-119001,Murfreesboro Pike and Brooksboro Terrace,NBT,03112025,28800,29700,317
+D4414/-119880.197/-119003,Murfreesboro Pike and Brooksboro Terrace,NBL,03112025,28800,29700,9
+D4414/-119880.197/-119004,Murfreesboro Pike and Brooksboro Terrace,NBU,03112025,28800,29700,0
+D4414/-125252/-119004,Murfreesboro Pike and Brooksboro Terrace,EBR,03112025,28800,29700,8
+D4414/-125252/-119002,Murfreesboro Pike and Brooksboro Terrace,EBT,03112025,28800,29700,0
+D4414/-125252/-119001,Murfreesboro Pike and Brooksboro Terrace,EBL,03112025,28800,29700,0
+D4414/-125252/-119003,Murfreesboro Pike and Brooksboro Terrace,EBU,03112025,28800,29700,0
+D4414/-123851.77/-119003,Murfreesboro Pike and Brooksboro Terrace,SBR,03112025,28800,29700,8
+D4414/-123851.77/-119004,Murfreesboro Pike and Brooksboro Terrace,SBT,03112025,28800,29700,142
+D4414/-123851.77/-119002,Murfreesboro Pike and Brooksboro Terrace,SBL,03112025,28800,29700,8
+D4414/-123851.77/-119001,Murfreesboro Pike and Brooksboro Terrace,SBU,03112025,28800,29700,0
+D4414/-123857/-119001,Murfreesboro Pike and Brooksboro Terrace,WBR,03112025,28800,29700,6
+D4414/-123857/-119003,Murfreesboro Pike and Brooksboro Terrace,WBT,03112025,28800,29700,3
+D4414/-123857/-119004,Murfreesboro Pike and Brooksboro Terrace,WBL,03112025,28800,29700,2
+D4414/-123857/-119002,Murfreesboro Pike and Brooksboro Terrace,WBU,03112025,28800,29700,0
+D4414/-119880.197/-119002,Murfreesboro Pike and Brooksboro Terrace,NBR,03112025,29700,30600,7
+D4414/-119880.197/-119001,Murfreesboro Pike and Brooksboro Terrace,NBT,03112025,29700,30600,269
+D4414/-119880.197/-119003,Murfreesboro Pike and Brooksboro Terrace,NBL,03112025,29700,30600,15
+D4414/-119880.197/-119004,Murfreesboro Pike and Brooksboro Terrace,NBU,03112025,29700,30600,0
+D4414/-125252/-119004,Murfreesboro Pike and Brooksboro Terrace,EBR,03112025,29700,30600,10
+D4414/-125252/-119002,Murfreesboro Pike and Brooksboro Terrace,EBT,03112025,29700,30600,1
+D4414/-125252/-119001,Murfreesboro Pike and Brooksboro Terrace,EBL,03112025,29700,30600,1
+D4414/-125252/-119003,Murfreesboro Pike and Brooksboro Terrace,EBU,03112025,29700,30600,0
+D4414/-123851.77/-119003,Murfreesboro Pike and Brooksboro Terrace,SBR,03112025,29700,30600,5
+D4414/-123851.77/-119004,Murfreesboro Pike and Brooksboro Terrace,SBT,03112025,29700,30600,155
+D4414/-123851.77/-119002,Murfreesboro Pike and Brooksboro Terrace,SBL,03112025,29700,30600,3
+D4414/-123851.77/-119001,Murfreesboro Pike and Brooksboro Terrace,SBU,03112025,29700,30600,0
+D4414/-123857/-119001,Murfreesboro Pike and Brooksboro Terrace,WBR,03112025,29700,30600,10
+D4414/-123857/-119003,Murfreesboro Pike and Brooksboro Terrace,WBT,03112025,29700,30600,4
+D4414/-123857/-119004,Murfreesboro Pike and Brooksboro Terrace,WBL,03112025,29700,30600,8
+D4414/-123857/-119002,Murfreesboro Pike and Brooksboro Terrace,WBU,03112025,29700,30600,0
+D4414/-119880.197/-119002,Murfreesboro Pike and Brooksboro Terrace,NBR,03112025,30600,31500,3
+D4414/-119880.197/-119001,Murfreesboro Pike and Brooksboro Terrace,NBT,03112025,30600,31500,302
+D4414/-119880.197/-119003,Murfreesboro Pike and Brooksboro Terrace,NBL,03112025,30600,31500,18
+D4414/-119880.197/-119004,Murfreesboro Pike and Brooksboro Terrace,NBU,03112025,30600,31500,0
+D4414/-125252/-119004,Murfreesboro Pike and Brooksboro Terrace,EBR,03112025,30600,31500,11
+D4414/-125252/-119002,Murfreesboro Pike and Brooksboro Terrace,EBT,03112025,30600,31500,0
+D4414/-125252/-119001,Murfreesboro Pike and Brooksboro Terrace,EBL,03112025,30600,31500,3
+D4414/-125252/-119003,Murfreesboro Pike and Brooksboro Terrace,EBU,03112025,30600,31500,0
+D4414/-123851.77/-119003,Murfreesboro Pike and Brooksboro Terrace,SBR,03112025,30600,31500,0
+D4414/-123851.77/-119004,Murfreesboro Pike and Brooksboro Terrace,SBT,03112025,30600,31500,152
+D4414/-123851.77/-119002,Murfreesboro Pike and Brooksboro Terrace,SBL,03112025,30600,31500,2
+D4414/-123851.77/-119001,Murfreesboro Pike and Brooksboro Terrace,SBU,03112025,30600,31500,0
+D4414/-123857/-119001,Murfreesboro Pike and Brooksboro Terrace,WBR,03112025,30600,31500,9
+D4414/-123857/-119003,Murfreesboro Pike and Brooksboro Terrace,WBT,03112025,30600,31500,1
+D4414/-123857/-119004,Murfreesboro Pike and Brooksboro Terrace,WBL,03112025,30600,31500,7
+D4414/-123857/-119002,Murfreesboro Pike and Brooksboro Terrace,WBU,03112025,30600,31500,0
+D4414/-119880.197/-119002,Murfreesboro Pike and Brooksboro Terrace,NBR,03112025,31500,32400,2
+D4414/-119880.197/-119001,Murfreesboro Pike and Brooksboro Terrace,NBT,03112025,31500,32400,273
+D4414/-119880.197/-119003,Murfreesboro Pike and Brooksboro Terrace,NBL,03112025,31500,32400,11
+D4414/-119880.197/-119004,Murfreesboro Pike and Brooksboro Terrace,NBU,03112025,31500,32400,0
+D4414/-125252/-119004,Murfreesboro Pike and Brooksboro Terrace,EBR,03112025,31500,32400,13
+D4414/-125252/-119002,Murfreesboro Pike and Brooksboro Terrace,EBT,03112025,31500,32400,0
+D4414/-125252/-119001,Murfreesboro Pike and Brooksboro Terrace,EBL,03112025,31500,32400,8
+D4414/-125252/-119003,Murfreesboro Pike and Brooksboro Terrace,EBU,03112025,31500,32400,0
+D4414/-123851.77/-119003,Murfreesboro Pike and Brooksboro Terrace,SBR,03112025,31500,32400,1
+D4414/-123851.77/-119004,Murfreesboro Pike and Brooksboro Terrace,SBT,03112025,31500,32400,144
+D4414/-123851.77/-119002,Murfreesboro Pike and Brooksboro Terrace,SBL,03112025,31500,32400,1
+D4414/-123851.77/-119001,Murfreesboro Pike and Brooksboro Terrace,SBU,03112025,31500,32400,0
+D4414/-123857/-119001,Murfreesboro Pike and Brooksboro Terrace,WBR,03112025,31500,32400,5
+D4414/-123857/-119003,Murfreesboro Pike and Brooksboro Terrace,WBT,03112025,31500,32400,0
+D4414/-123857/-119004,Murfreesboro Pike and Brooksboro Terrace,WBL,03112025,31500,32400,4
+D4414/-123857/-119002,Murfreesboro Pike and Brooksboro Terrace,WBU,03112025,31500,32400,0
+D4457/-B2.51/-119913,Murfreesboro Pike and Lavergne Couchville Pike,NBR,03112025,28800,29700,49
+D4457/-B2.51/-119914,Murfreesboro Pike and Lavergne Couchville Pike,NBT,03112025,28800,29700,275
+D4457/-B2.51/-119915,Murfreesboro Pike and Lavergne Couchville Pike,NBL,03112025,28800,29700,2
+D4457/-B2.51/-B1,Murfreesboro Pike and Lavergne Couchville Pike,NBU,03112025,28800,29700,0
+D4457/-134086/-B1,Murfreesboro Pike and Lavergne Couchville Pike,EBR,03112025,28800,29700,1
+D4457/-134086/-119913,Murfreesboro Pike and Lavergne Couchville Pike,EBT,03112025,28800,29700,1
+D4457/-134086/-119914,Murfreesboro Pike and Lavergne Couchville Pike,EBL,03112025,28800,29700,0
+D4457/-134086/-119915,Murfreesboro Pike and Lavergne Couchville Pike,EBU,03112025,28800,29700,0
+D4457/-131732.104/-119915,Murfreesboro Pike and Lavergne Couchville Pike,SBR,03112025,28800,29700,1
+D4457/-131732.104/-B1,Murfreesboro Pike and Lavergne Couchville Pike,SBT,03112025,28800,29700,138
+D4457/-131732.104/-119913,Murfreesboro Pike and Lavergne Couchville Pike,SBL,03112025,28800,29700,9
+D4457/-131732.104/-119914,Murfreesboro Pike and Lavergne Couchville Pike,SBU,03112025,28800,29700,0
+D4457/-128018/-119914,Murfreesboro Pike and Lavergne Couchville Pike,WBR,03112025,28800,29700,10
+D4457/-128018/-119915,Murfreesboro Pike and Lavergne Couchville Pike,WBT,03112025,28800,29700,0
+D4457/-128018/-B1,Murfreesboro Pike and Lavergne Couchville Pike,WBL,03112025,28800,29700,54
+D4457/-128018/-119913,Murfreesboro Pike and Lavergne Couchville Pike,WBU,03112025,28800,29700,0
+D4457/-B2.51/-119913,Murfreesboro Pike and Lavergne Couchville Pike,NBR,03112025,29700,30600,42
+D4457/-B2.51/-119914,Murfreesboro Pike and Lavergne Couchville Pike,NBT,03112025,29700,30600,244
+D4457/-B2.51/-119915,Murfreesboro Pike and Lavergne Couchville Pike,NBL,03112025,29700,30600,2
+D4457/-B2.51/-B1,Murfreesboro Pike and Lavergne Couchville Pike,NBU,03112025,29700,30600,0
+D4457/-134086/-B1,Murfreesboro Pike and Lavergne Couchville Pike,EBR,03112025,29700,30600,1
+D4457/-134086/-119913,Murfreesboro Pike and Lavergne Couchville Pike,EBT,03112025,29700,30600,0
+D4457/-134086/-119914,Murfreesboro Pike and Lavergne Couchville Pike,EBL,03112025,29700,30600,2
+D4457/-134086/-119915,Murfreesboro Pike and Lavergne Couchville Pike,EBU,03112025,29700,30600,0
+D4457/-131732.104/-119915,Murfreesboro Pike and Lavergne Couchville Pike,SBR,03112025,29700,30600,1
+D4457/-131732.104/-B1,Murfreesboro Pike and Lavergne Couchville Pike,SBT,03112025,29700,30600,149
+D4457/-131732.104/-119913,Murfreesboro Pike and Lavergne Couchville Pike,SBL,03112025,29700,30600,5
+D4457/-131732.104/-119914,Murfreesboro Pike and Lavergne Couchville Pike,SBU,03112025,29700,30600,0
+D4457/-128018/-119914,Murfreesboro Pike and Lavergne Couchville Pike,WBR,03112025,29700,30600,17
+D4457/-128018/-119915,Murfreesboro Pike and Lavergne Couchville Pike,WBT,03112025,29700,30600,0
+D4457/-128018/-B1,Murfreesboro Pike and Lavergne Couchville Pike,WBL,03112025,29700,30600,56
+D4457/-128018/-119913,Murfreesboro Pike and Lavergne Couchville Pike,WBU,03112025,29700,30600,0
+D4457/-B2.51/-119913,Murfreesboro Pike and Lavergne Couchville Pike,NBR,03112025,30600,31500,32
+D4457/-B2.51/-119914,Murfreesboro Pike and Lavergne Couchville Pike,NBT,03112025,30600,31500,216
+D4457/-B2.51/-119915,Murfreesboro Pike and Lavergne Couchville Pike,NBL,03112025,30600,31500,0
+D4457/-B2.51/-B1,Murfreesboro Pike and Lavergne Couchville Pike,NBU,03112025,30600,31500,0
+D4457/-134086/-B1,Murfreesboro Pike and Lavergne Couchville Pike,EBR,03112025,30600,31500,2
+D4457/-134086/-119913,Murfreesboro Pike and Lavergne Couchville Pike,EBT,03112025,30600,31500,0
+D4457/-134086/-119914,Murfreesboro Pike and Lavergne Couchville Pike,EBL,03112025,30600,31500,0
+D4457/-134086/-119915,Murfreesboro Pike and Lavergne Couchville Pike,EBU,03112025,30600,31500,0
+D4457/-131732.104/-119915,Murfreesboro Pike and Lavergne Couchville Pike,SBR,03112025,30600,31500,1
+D4457/-131732.104/-B1,Murfreesboro Pike and Lavergne Couchville Pike,SBT,03112025,30600,31500,144
+D4457/-131732.104/-119913,Murfreesboro Pike and Lavergne Couchville Pike,SBL,03112025,30600,31500,2
+D4457/-131732.104/-119914,Murfreesboro Pike and Lavergne Couchville Pike,SBU,03112025,30600,31500,0
+D4457/-128018/-119914,Murfreesboro Pike and Lavergne Couchville Pike,WBR,03112025,30600,31500,8
+D4457/-128018/-119915,Murfreesboro Pike and Lavergne Couchville Pike,WBT,03112025,30600,31500,0
+D4457/-128018/-B1,Murfreesboro Pike and Lavergne Couchville Pike,WBL,03112025,30600,31500,36
+D4457/-128018/-119913,Murfreesboro Pike and Lavergne Couchville Pike,WBU,03112025,30600,31500,0
+D4457/-B2.51/-119913,Murfreesboro Pike and Lavergne Couchville Pike,NBR,03112025,31500,32400,34
+D4457/-B2.51/-119914,Murfreesboro Pike and Lavergne Couchville Pike,NBT,03112025,31500,32400,197
+D4457/-B2.51/-119915,Murfreesboro Pike and Lavergne Couchville Pike,NBL,03112025,31500,32400,0
+D4457/-B2.51/-B1,Murfreesboro Pike and Lavergne Couchville Pike,NBU,03112025,31500,32400,0
+D4457/-134086/-B1,Murfreesboro Pike and Lavergne Couchville Pike,EBR,03112025,31500,32400,1
+D4457/-134086/-119913,Murfreesboro Pike and Lavergne Couchville Pike,EBT,03112025,31500,32400,0
+D4457/-134086/-119914,Murfreesboro Pike and Lavergne Couchville Pike,EBL,03112025,31500,32400,0
+D4457/-134086/-119915,Murfreesboro Pike and Lavergne Couchville Pike,EBU,03112025,31500,32400,0
+D4457/-131732.104/-119915,Murfreesboro Pike and Lavergne Couchville Pike,SBR,03112025,31500,32400,0
+D4457/-131732.104/-B1,Murfreesboro Pike and Lavergne Couchville Pike,SBT,03112025,31500,32400,134
+D4457/-131732.104/-119913,Murfreesboro Pike and Lavergne Couchville Pike,SBL,03112025,31500,32400,11
+D4457/-131732.104/-119914,Murfreesboro Pike and Lavergne Couchville Pike,SBU,03112025,31500,32400,0
+D4457/-128018/-119914,Murfreesboro Pike and Lavergne Couchville Pike,WBR,03112025,31500,32400,15
+D4457/-128018/-119915,Murfreesboro Pike and Lavergne Couchville Pike,WBT,03112025,31500,32400,0
+D4457/-128018/-B1,Murfreesboro Pike and Lavergne Couchville Pike,WBL,03112025,31500,32400,36
+D4457/-128018/-119913,Murfreesboro Pike and Lavergne Couchville Pike,WBU,03112025,31500,32400,0
+D4463/-137224.68/-118823,Murfreesboro Pike and Mount View Road,NBR,03112025,28800,29700,5
+D4463/-137224.68/-118820,Murfreesboro Pike and Mount View Road,NBT,03112025,28800,29700,267
+D4463/-137224.68/-118822,Murfreesboro Pike and Mount View Road,NBL,03112025,28800,29700,91
+D4463/-137224.68/-118821,Murfreesboro Pike and Mount View Road,NBU,03112025,28800,29700,0
+D4463/-135766/-118821,Murfreesboro Pike and Mount View Road,EBR,03112025,28800,29700,21
+D4463/-135766/-118823,Murfreesboro Pike and Mount View Road,EBT,03112025,28800,29700,15
+D4463/-135766/-118820,Murfreesboro Pike and Mount View Road,EBL,03112025,28800,29700,11
+D4463/-135766/-118822,Murfreesboro Pike and Mount View Road,EBU,03112025,28800,29700,0
+D4463/-112788.312/-118822,Murfreesboro Pike and Mount View Road,SBR,03112025,28800,29700,9
+D4463/-112788.312/-118821,Murfreesboro Pike and Mount View Road,SBT,03112025,28800,29700,101
+D4463/-112788.312/-118823,Murfreesboro Pike and Mount View Road,SBL,03112025,28800,29700,8
+D4463/-112788.312/-118820,Murfreesboro Pike and Mount View Road,SBU,03112025,28800,29700,0
+D4463/-137233/-118820,Murfreesboro Pike and Mount View Road,WBR,03112025,28800,29700,10
+D4463/-137233/-118822,Murfreesboro Pike and Mount View Road,WBT,03112025,28800,29700,57
+D4463/-137233/-118821,Murfreesboro Pike and Mount View Road,WBL,03112025,28800,29700,24
+D4463/-137233/-118823,Murfreesboro Pike and Mount View Road,WBU,03112025,28800,29700,0
+D4463/-137224.68/-118823,Murfreesboro Pike and Mount View Road,NBR,03112025,29700,30600,7
+D4463/-137224.68/-118820,Murfreesboro Pike and Mount View Road,NBT,03112025,29700,30600,239
+D4463/-137224.68/-118822,Murfreesboro Pike and Mount View Road,NBL,03112025,29700,30600,75
+D4463/-137224.68/-118821,Murfreesboro Pike and Mount View Road,NBU,03112025,29700,30600,0
+D4463/-135766/-118821,Murfreesboro Pike and Mount View Road,EBR,03112025,29700,30600,24
+D4463/-135766/-118823,Murfreesboro Pike and Mount View Road,EBT,03112025,29700,30600,22
+D4463/-135766/-118820,Murfreesboro Pike and Mount View Road,EBL,03112025,29700,30600,12
+D4463/-135766/-118822,Murfreesboro Pike and Mount View Road,EBU,03112025,29700,30600,0
+D4463/-112788.312/-118822,Murfreesboro Pike and Mount View Road,SBR,03112025,29700,30600,17
+D4463/-112788.312/-118821,Murfreesboro Pike and Mount View Road,SBT,03112025,29700,30600,152
+D4463/-112788.312/-118823,Murfreesboro Pike and Mount View Road,SBL,03112025,29700,30600,11
+D4463/-112788.312/-118820,Murfreesboro Pike and Mount View Road,SBU,03112025,29700,30600,0
+D4463/-137233/-118820,Murfreesboro Pike and Mount View Road,WBR,03112025,29700,30600,19
+D4463/-137233/-118822,Murfreesboro Pike and Mount View Road,WBT,03112025,29700,30600,58
+D4463/-137233/-118821,Murfreesboro Pike and Mount View Road,WBL,03112025,29700,30600,19
+D4463/-137233/-118823,Murfreesboro Pike and Mount View Road,WBU,03112025,29700,30600,0
+D4463/-137224.68/-118823,Murfreesboro Pike and Mount View Road,NBR,03112025,30600,31500,15
+D4463/-137224.68/-118820,Murfreesboro Pike and Mount View Road,NBT,03112025,30600,31500,222
+D4463/-137224.68/-118822,Murfreesboro Pike and Mount View Road,NBL,03112025,30600,31500,76
+D4463/-137224.68/-118821,Murfreesboro Pike and Mount View Road,NBU,03112025,30600,31500,0
+D4463/-135766/-118821,Murfreesboro Pike and Mount View Road,EBR,03112025,30600,31500,44
+D4463/-135766/-118823,Murfreesboro Pike and Mount View Road,EBT,03112025,30600,31500,25
+D4463/-135766/-118820,Murfreesboro Pike and Mount View Road,EBL,03112025,30600,31500,13
+D4463/-135766/-118822,Murfreesboro Pike and Mount View Road,EBU,03112025,30600,31500,0
+D4463/-112788.312/-118822,Murfreesboro Pike and Mount View Road,SBR,03112025,30600,31500,21
+D4463/-112788.312/-118821,Murfreesboro Pike and Mount View Road,SBT,03112025,30600,31500,130
+D4463/-112788.312/-118823,Murfreesboro Pike and Mount View Road,SBL,03112025,30600,31500,9
+D4463/-112788.312/-118820,Murfreesboro Pike and Mount View Road,SBU,03112025,30600,31500,0
+D4463/-137233/-118820,Murfreesboro Pike and Mount View Road,WBR,03112025,30600,31500,13
+D4463/-137233/-118822,Murfreesboro Pike and Mount View Road,WBT,03112025,30600,31500,41
+D4463/-137233/-118821,Murfreesboro Pike and Mount View Road,WBL,03112025,30600,31500,21
+D4463/-137233/-118823,Murfreesboro Pike and Mount View Road,WBU,03112025,30600,31500,0
+D4463/-137224.68/-118823,Murfreesboro Pike and Mount View Road,NBR,03112025,31500,32400,17
+D4463/-137224.68/-118820,Murfreesboro Pike and Mount View Road,NBT,03112025,31500,32400,178
+D4463/-137224.68/-118822,Murfreesboro Pike and Mount View Road,NBL,03112025,31500,32400,81
+D4463/-137224.68/-118821,Murfreesboro Pike and Mount View Road,NBU,03112025,31500,32400,0
+D4463/-135766/-118821,Murfreesboro Pike and Mount View Road,EBR,03112025,31500,32400,40
+D4463/-135766/-118823,Murfreesboro Pike and Mount View Road,EBT,03112025,31500,32400,19
+D4463/-135766/-118820,Murfreesboro Pike and Mount View Road,EBL,03112025,31500,32400,12
+D4463/-135766/-118822,Murfreesboro Pike and Mount View Road,EBU,03112025,31500,32400,0
+D4463/-112788.312/-118822,Murfreesboro Pike and Mount View Road,SBR,03112025,31500,32400,15
+D4463/-112788.312/-118821,Murfreesboro Pike and Mount View Road,SBT,03112025,31500,32400,132
+D4463/-112788.312/-118823,Murfreesboro Pike and Mount View Road,SBL,03112025,31500,32400,11
+D4463/-112788.312/-118820,Murfreesboro Pike and Mount View Road,SBU,03112025,31500,32400,0
+D4463/-137233/-118820,Murfreesboro Pike and Mount View Road,WBR,03112025,31500,32400,14
+D4463/-137233/-118822,Murfreesboro Pike and Mount View Road,WBT,03112025,31500,32400,44
+D4463/-137233/-118821,Murfreesboro Pike and Mount View Road,WBL,03112025,31500,32400,17
+D4463/-137233/-118823,Murfreesboro Pike and Mount View Road,WBU,03112025,31500,32400,0
+D4477/-117061.289/-119892,Murfreesboro Pike and Rural Hill Road,NBR,03112025,28800,29700,3
+D4477/-117061.289/-119895,Murfreesboro Pike and Rural Hill Road,NBT,03112025,28800,29700,309
+D4477/-117061.289/-119894,Murfreesboro Pike and Rural Hill Road,NBL,03112025,28800,29700,9
+D4477/-117061.289/-B20,Murfreesboro Pike and Rural Hill Road,NBU,03112025,28800,29700,0
+D4477/-138570/-B20,Murfreesboro Pike and Rural Hill Road,EBR,03112025,28800,29700,10
+D4477/-138570/-119892,Murfreesboro Pike and Rural Hill Road,EBT,03112025,28800,29700,7
+D4477/-138570/-119895,Murfreesboro Pike and Rural Hill Road,EBL,03112025,28800,29700,20
+D4477/-138570/-119894,Murfreesboro Pike and Rural Hill Road,EBU,03112025,28800,29700,0
+D4477/-130810.136/-119894,Murfreesboro Pike and Rural Hill Road,SBR,03112025,28800,29700,8
+D4477/-130810.136/-B20,Murfreesboro Pike and Rural Hill Road,SBT,03112025,28800,29700,130
+D4477/-130810.136/-119892,Murfreesboro Pike and Rural Hill Road,SBL,03112025,28800,29700,6
+D4477/-130810.136/-119895,Murfreesboro Pike and Rural Hill Road,SBU,03112025,28800,29700,0
+D4477/-130819/-119895,Murfreesboro Pike and Rural Hill Road,WBR,03112025,28800,29700,12
+D4477/-130819/-119894,Murfreesboro Pike and Rural Hill Road,WBT,03112025,28800,29700,5
+D4477/-130819/-B20,Murfreesboro Pike and Rural Hill Road,WBL,03112025,28800,29700,2
+D4477/-130819/-119892,Murfreesboro Pike and Rural Hill Road,WBU,03112025,28800,29700,0
+D4477/-117061.289/-119892,Murfreesboro Pike and Rural Hill Road,NBR,03112025,29700,30600,2
+D4477/-117061.289/-119895,Murfreesboro Pike and Rural Hill Road,NBT,03112025,29700,30600,292
+D4477/-117061.289/-119894,Murfreesboro Pike and Rural Hill Road,NBL,03112025,29700,30600,7
+D4477/-117061.289/-B20,Murfreesboro Pike and Rural Hill Road,NBU,03112025,29700,30600,0
+D4477/-138570/-B20,Murfreesboro Pike and Rural Hill Road,EBR,03112025,29700,30600,10
+D4477/-138570/-119892,Murfreesboro Pike and Rural Hill Road,EBT,03112025,29700,30600,6
+D4477/-138570/-119895,Murfreesboro Pike and Rural Hill Road,EBL,03112025,29700,30600,18
+D4477/-138570/-119894,Murfreesboro Pike and Rural Hill Road,EBU,03112025,29700,30600,0
+D4477/-130810.136/-119894,Murfreesboro Pike and Rural Hill Road,SBR,03112025,29700,30600,10
+D4477/-130810.136/-B20,Murfreesboro Pike and Rural Hill Road,SBT,03112025,29700,30600,138
+D4477/-130810.136/-119892,Murfreesboro Pike and Rural Hill Road,SBL,03112025,29700,30600,2
+D4477/-130810.136/-119895,Murfreesboro Pike and Rural Hill Road,SBU,03112025,29700,30600,0
+D4477/-130819/-119895,Murfreesboro Pike and Rural Hill Road,WBR,03112025,29700,30600,11
+D4477/-130819/-119894,Murfreesboro Pike and Rural Hill Road,WBT,03112025,29700,30600,3
+D4477/-130819/-B20,Murfreesboro Pike and Rural Hill Road,WBL,03112025,29700,30600,0
+D4477/-130819/-119892,Murfreesboro Pike and Rural Hill Road,WBU,03112025,29700,30600,0
+D4477/-117061.289/-119892,Murfreesboro Pike and Rural Hill Road,NBR,03112025,30600,31500,2
+D4477/-117061.289/-119895,Murfreesboro Pike and Rural Hill Road,NBT,03112025,30600,31500,264
+D4477/-117061.289/-119894,Murfreesboro Pike and Rural Hill Road,NBL,03112025,30600,31500,4
+D4477/-117061.289/-B20,Murfreesboro Pike and Rural Hill Road,NBU,03112025,30600,31500,0
+D4477/-138570/-B20,Murfreesboro Pike and Rural Hill Road,EBR,03112025,30600,31500,9
+D4477/-138570/-119892,Murfreesboro Pike and Rural Hill Road,EBT,03112025,30600,31500,9
+D4477/-138570/-119895,Murfreesboro Pike and Rural Hill Road,EBL,03112025,30600,31500,24
+D4477/-138570/-119894,Murfreesboro Pike and Rural Hill Road,EBU,03112025,30600,31500,0
+D4477/-130810.136/-119894,Murfreesboro Pike and Rural Hill Road,SBR,03112025,30600,31500,13
+D4477/-130810.136/-B20,Murfreesboro Pike and Rural Hill Road,SBT,03112025,30600,31500,142
+D4477/-130810.136/-119892,Murfreesboro Pike and Rural Hill Road,SBL,03112025,30600,31500,5
+D4477/-130810.136/-119895,Murfreesboro Pike and Rural Hill Road,SBU,03112025,30600,31500,0
+D4477/-130819/-119895,Murfreesboro Pike and Rural Hill Road,WBR,03112025,30600,31500,11
+D4477/-130819/-119894,Murfreesboro Pike and Rural Hill Road,WBT,03112025,30600,31500,5
+D4477/-130819/-B20,Murfreesboro Pike and Rural Hill Road,WBL,03112025,30600,31500,2
+D4477/-130819/-119892,Murfreesboro Pike and Rural Hill Road,WBU,03112025,30600,31500,0
+D4477/-117061.289/-119892,Murfreesboro Pike and Rural Hill Road,NBR,03112025,31500,32400,7
+D4477/-117061.289/-119895,Murfreesboro Pike and Rural Hill Road,NBT,03112025,31500,32400,232
+D4477/-117061.289/-119894,Murfreesboro Pike and Rural Hill Road,NBL,03112025,31500,32400,7
+D4477/-117061.289/-B20,Murfreesboro Pike and Rural Hill Road,NBU,03112025,31500,32400,0
+D4477/-138570/-B20,Murfreesboro Pike and Rural Hill Road,EBR,03112025,31500,32400,12
+D4477/-138570/-119892,Murfreesboro Pike and Rural Hill Road,EBT,03112025,31500,32400,4
+D4477/-138570/-119895,Murfreesboro Pike and Rural Hill Road,EBL,03112025,31500,32400,13
+D4477/-138570/-119894,Murfreesboro Pike and Rural Hill Road,EBU,03112025,31500,32400,0
+D4477/-130810.136/-119894,Murfreesboro Pike and Rural Hill Road,SBR,03112025,31500,32400,15
+D4477/-130810.136/-B20,Murfreesboro Pike and Rural Hill Road,SBT,03112025,31500,32400,119
+D4477/-130810.136/-119892,Murfreesboro Pike and Rural Hill Road,SBL,03112025,31500,32400,6
+D4477/-130810.136/-119895,Murfreesboro Pike and Rural Hill Road,SBU,03112025,31500,32400,0
+D4477/-130819/-119895,Murfreesboro Pike and Rural Hill Road,WBR,03112025,31500,32400,17
+D4477/-130819/-119894,Murfreesboro Pike and Rural Hill Road,WBT,03112025,31500,32400,2
+D4477/-130819/-B20,Murfreesboro Pike and Rural Hill Road,WBL,03112025,31500,32400,5
+D4477/-130819/-119892,Murfreesboro Pike and Rural Hill Road,WBU,03112025,31500,32400,0
+D4464/-B8.306/-124485,Old Hickory Blvd and Murfreesboro Rd,NBR,03112025,28800,29700,4
+D4464/-B8.306/-124486,Old Hickory Blvd and Murfreesboro Rd,NBT,03112025,28800,29700,254
+D4464/-B8.306/-119909,Old Hickory Blvd and Murfreesboro Rd,NBL,03112025,28800,29700,22
+D4464/-B8.306/-B7,Old Hickory Blvd and Murfreesboro Rd,NBU,03112025,28800,29700,0
+D4464/-136635/-B7,Old Hickory Blvd and Murfreesboro Rd,EBR,03112025,28800,29700,2
+D4464/-136635/-124486,Old Hickory Blvd and Murfreesboro Rd,EBL,03112025,28800,29700,0
+D4464/-136635/-119909,Old Hickory Blvd and Murfreesboro Rd,EBU,03112025,28800,29700,0
+D4464/-135639.51/-119909,Old Hickory Blvd and Murfreesboro Rd,SBR,03112025,28800,29700,2
+D4464/-135639.51/-B7,Old Hickory Blvd and Murfreesboro Rd,SBT,03112025,28800,29700,142
+D4464/-135639.51/-124485,Old Hickory Blvd and Murfreesboro Rd,SBL,03112025,28800,29700,10
+D4464/-135639.51/-124486,Old Hickory Blvd and Murfreesboro Rd,SBU,03112025,28800,29700,0
+D4464/-127625/-124486,Old Hickory Blvd and Murfreesboro Rd,WBR,03112025,28800,29700,31
+D4464/-127625/-B7,Old Hickory Blvd and Murfreesboro Rd,WBL,03112025,28800,29700,3
+D4464/-127625/-124485,Old Hickory Blvd and Murfreesboro Rd,WBU,03112025,28800,29700,0
+D4464/-B8.306/-124485,Old Hickory Blvd and Murfreesboro Rd,NBR,03112025,29700,30600,2
+D4464/-B8.306/-124486,Old Hickory Blvd and Murfreesboro Rd,NBT,03112025,29700,30600,242
+D4464/-B8.306/-119909,Old Hickory Blvd and Murfreesboro Rd,NBL,03112025,29700,30600,16
+D4464/-B8.306/-B7,Old Hickory Blvd and Murfreesboro Rd,NBU,03112025,29700,30600,0
+D4464/-136635/-B7,Old Hickory Blvd and Murfreesboro Rd,EBR,03112025,29700,30600,7
+D4464/-136635/-124486,Old Hickory Blvd and Murfreesboro Rd,EBL,03112025,29700,30600,1
+D4464/-136635/-119909,Old Hickory Blvd and Murfreesboro Rd,EBU,03112025,29700,30600,0
+D4464/-135639.51/-119909,Old Hickory Blvd and Murfreesboro Rd,SBR,03112025,29700,30600,2
+D4464/-135639.51/-B7,Old Hickory Blvd and Murfreesboro Rd,SBT,03112025,29700,30600,155
+D4464/-135639.51/-124485,Old Hickory Blvd and Murfreesboro Rd,SBL,03112025,29700,30600,8
+D4464/-135639.51/-124486,Old Hickory Blvd and Murfreesboro Rd,SBU,03112025,29700,30600,0
+D4464/-127625/-124486,Old Hickory Blvd and Murfreesboro Rd,WBR,03112025,29700,30600,31
+D4464/-127625/-B7,Old Hickory Blvd and Murfreesboro Rd,WBL,03112025,29700,30600,5
+D4464/-127625/-124485,Old Hickory Blvd and Murfreesboro Rd,WBU,03112025,29700,30600,0
+D4464/-B8.306/-124485,Old Hickory Blvd and Murfreesboro Rd,NBR,03112025,30600,31500,4
+D4464/-B8.306/-124486,Old Hickory Blvd and Murfreesboro Rd,NBT,03112025,30600,31500,229
+D4464/-B8.306/-119909,Old Hickory Blvd and Murfreesboro Rd,NBL,03112025,30600,31500,17
+D4464/-B8.306/-B7,Old Hickory Blvd and Murfreesboro Rd,NBU,03112025,30600,31500,0
+D4464/-136635/-B7,Old Hickory Blvd and Murfreesboro Rd,EBR,03112025,30600,31500,4
+D4464/-136635/-124486,Old Hickory Blvd and Murfreesboro Rd,EBL,03112025,30600,31500,0
+D4464/-136635/-119909,Old Hickory Blvd and Murfreesboro Rd,EBU,03112025,30600,31500,0
+D4464/-135639.51/-119909,Old Hickory Blvd and Murfreesboro Rd,SBR,03112025,30600,31500,1
+D4464/-135639.51/-B7,Old Hickory Blvd and Murfreesboro Rd,SBT,03112025,30600,31500,121
+D4464/-135639.51/-124485,Old Hickory Blvd and Murfreesboro Rd,SBL,03112025,30600,31500,10
+D4464/-135639.51/-124486,Old Hickory Blvd and Murfreesboro Rd,SBU,03112025,30600,31500,0
+D4464/-127625/-124486,Old Hickory Blvd and Murfreesboro Rd,WBR,03112025,30600,31500,32
+D4464/-127625/-B7,Old Hickory Blvd and Murfreesboro Rd,WBL,03112025,30600,31500,1
+D4464/-127625/-124485,Old Hickory Blvd and Murfreesboro Rd,WBU,03112025,30600,31500,0
+D4464/-B8.306/-124485,Old Hickory Blvd and Murfreesboro Rd,NBR,03112025,31500,32400,4
+D4464/-B8.306/-124486,Old Hickory Blvd and Murfreesboro Rd,NBT,03112025,31500,32400,182
+D4464/-B8.306/-119909,Old Hickory Blvd and Murfreesboro Rd,NBL,03112025,31500,32400,14
+D4464/-B8.306/-B7,Old Hickory Blvd and Murfreesboro Rd,NBU,03112025,31500,32400,0
+D4464/-136635/-B7,Old Hickory Blvd and Murfreesboro Rd,EBR,03112025,31500,32400,11
+D4464/-136635/-124486,Old Hickory Blvd and Murfreesboro Rd,EBL,03112025,31500,32400,0
+D4464/-136635/-119909,Old Hickory Blvd and Murfreesboro Rd,EBU,03112025,31500,32400,0
+D4464/-135639.51/-119909,Old Hickory Blvd and Murfreesboro Rd,SBR,03112025,31500,32400,2
+D4464/-135639.51/-B7,Old Hickory Blvd and Murfreesboro Rd,SBT,03112025,31500,32400,142
+D4464/-135639.51/-124485,Old Hickory Blvd and Murfreesboro Rd,SBL,03112025,31500,32400,12
+D4464/-135639.51/-124486,Old Hickory Blvd and Murfreesboro Rd,SBU,03112025,31500,32400,0
+D4464/-127625/-124486,Old Hickory Blvd and Murfreesboro Rd,WBR,03112025,31500,32400,33
+D4464/-127625/-B7,Old Hickory Blvd and Murfreesboro Rd,WBL,03112025,31500,32400,3
+D4464/-127625/-124485,Old Hickory Blvd and Murfreesboro Rd,WBU,03112025,31500,32400,0
+D4466/-115064/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBT,03112025,28800,29700,300
+D4466/-115064/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBL,03112025,28800,29700,8
+D4466/-115064/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBU,03112025,28800,29700,0
+D4466/-127693/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBR,03112025,28800,29700,3
+D4466/-127693/-117133,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBT,03112025,28800,29700,4
+D4466/-127693/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBL,03112025,28800,29700,12
+D4466/-127693/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBU,03112025,28800,29700,0
+D4466/-136204.61/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBR,03112025,28800,29700,8
+D4466/-136204.61/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBT,03112025,28800,29700,124
+D4466/-136204.61/-117133,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBL,03112025,28800,29700,13
+D4466/-136204.61/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBU,03112025,28800,29700,0
+D4466/-124517.50/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBR,03112025,28800,29700,58
+D4466/-124517.50/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBT,03112025,28800,29700,5
+D4466/-124517.50/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBL,03112025,28800,29700,13
+D4466/-124517.50/-117133,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBU,03112025,28800,29700,0
+D4466/-115064/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBT,03112025,29700,30600,255
+D4466/-115064/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBL,03112025,29700,30600,8
+D4466/-115064/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBU,03112025,29700,30600,0
+D4466/-127693/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBR,03112025,29700,30600,12
+D4466/-127693/-117133,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBT,03112025,29700,30600,4
+D4466/-127693/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBL,03112025,29700,30600,9
+D4466/-127693/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBU,03112025,29700,30600,0
+D4466/-136204.61/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBR,03112025,29700,30600,9
+D4466/-136204.61/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBT,03112025,29700,30600,144
+D4466/-136204.61/-117133,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBL,03112025,29700,30600,19
+D4466/-136204.61/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBU,03112025,29700,30600,0
+D4466/-124517.50/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBR,03112025,29700,30600,48
+D4466/-124517.50/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBT,03112025,29700,30600,3
+D4466/-124517.50/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBL,03112025,29700,30600,12
+D4466/-124517.50/-117133,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBU,03112025,29700,30600,0
+D4466/-115064/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBT,03112025,30600,31500,237
+D4466/-115064/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBL,03112025,30600,31500,7
+D4466/-115064/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBU,03112025,30600,31500,0
+D4466/-127693/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBR,03112025,30600,31500,7
+D4466/-127693/-117133,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBT,03112025,30600,31500,8
+D4466/-127693/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBL,03112025,30600,31500,18
+D4466/-127693/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBU,03112025,30600,31500,0
+D4466/-136204.61/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBR,03112025,30600,31500,9
+D4466/-136204.61/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBT,03112025,30600,31500,143
+D4466/-136204.61/-117133,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBL,03112025,30600,31500,17
+D4466/-136204.61/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBU,03112025,30600,31500,0
+D4466/-124517.50/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBR,03112025,30600,31500,59
+D4466/-124517.50/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBT,03112025,30600,31500,6
+D4466/-124517.50/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBL,03112025,30600,31500,9
+D4466/-124517.50/-117133,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBU,03112025,30600,31500,0
+D4466/-115064/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBT,03112025,31500,32400,212
+D4466/-115064/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBL,03112025,31500,32400,10
+D4466/-115064/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,NBU,03112025,31500,32400,0
+D4466/-127693/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBR,03112025,31500,32400,6
+D4466/-127693/-117133,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBT,03112025,31500,32400,3
+D4466/-127693/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBL,03112025,31500,32400,13
+D4466/-127693/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,EBU,03112025,31500,32400,0
+D4466/-136204.61/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBR,03112025,31500,32400,15
+D4466/-136204.61/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBT,03112025,31500,32400,130
+D4466/-136204.61/-117133,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBL,03112025,31500,32400,22
+D4466/-136204.61/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,SBU,03112025,31500,32400,0
+D4466/-124517.50/-117135,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBR,03112025,31500,32400,48
+D4466/-124517.50/-117134,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBT,03112025,31500,32400,2
+D4466/-124517.50/-117132,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBL,03112025,31500,32400,12
+D4466/-124517.50/-117133,Summercrest Bv and Murfreesboro Pike and Pin Hook Rd,WBU,03112025,31500,32400,0
+clusterJ261_J262_J263/-116454/-112345,clusterJ261_J262_J263,SBR,03112025,28800,29700,46
+clusterJ261_J262_J263/-116454/-112346,clusterJ261_J262_J263,SBT,03112025,28800,29700,112
+clusterJ261_J262_J263/-116454/-112345,clusterJ261_J262_J263,SBR,03112025,29700,30600,53
+clusterJ261_J262_J263/-116454/-112346,clusterJ261_J262_J263,SBT,03112025,29700,30600,119
+clusterJ261_J262_J263/-116454/-112345,clusterJ261_J262_J263,SBR,03112025,30600,31500,53
+clusterJ261_J262_J263/-116454/-112346,clusterJ261_J262_J263,SBT,03112025,30600,31500,114
+clusterJ261_J262_J263/-116454/-112345,clusterJ261_J262_J263,SBR,03112025,31500,32400,41
+clusterJ261_J262_J263/-116454/-112346,clusterJ261_J262_J263,SBT,03112025,31500,32400,129
+clusterJ266_J268/-112704.122/-112338,clusterJ266_J268,EBR,03112025,28800,29700,12
+clusterJ266_J268/-112704.122/-112704.122.85,clusterJ266_J268,EBT,03112025,28800,29700,96
+clusterJ266_J268/-112704.122/-112338,clusterJ266_J268,EBR,03112025,29700,30600,7
+clusterJ266_J268/-112704.122/-112704.122.85,clusterJ266_J268,EBT,03112025,29700,30600,94
+clusterJ266_J268/-112704.122/-112338,clusterJ266_J268,EBR,03112025,30600,31500,4
+clusterJ266_J268/-112704.122/-112704.122.85,clusterJ266_J268,EBT,03112025,30600,31500,76
+clusterJ266_J268/-112704.122/-112338,clusterJ266_J268,EBR,03112025,31500,32400,12
+clusterJ266_J268/-112704.122/-112704.122.85,clusterJ266_J268,EBT,03112025,31500,32400,85
+clusterJ274_J276/-134696/-112348,clusterJ274_J276,WBR,03112025,28800,29700,4
+clusterJ274_J276/-134696/-134696.200,clusterJ274_J276,WBT,03112025,28800,29700,92
+clusterJ274_J276/-134696/-112348,clusterJ274_J276,WBR,03112025,29700,30600,6
+clusterJ274_J276/-134696/-134696.200,clusterJ274_J276,WBT,03112025,29700,30600,82
+clusterJ274_J276/-134696/-112348,clusterJ274_J276,WBR,03112025,30600,31500,7
+clusterJ274_J276/-134696/-134696.200,clusterJ274_J276,WBT,03112025,30600,31500,62
+clusterJ274_J276/-134696/-112348,clusterJ274_J276,WBR,03112025,31500,32400,8
+clusterJ274_J276/-134696/-134696.200,clusterJ274_J276,WBT,03112025,31500,32400,57
+clusterJ279_J283_J284/-124486/-112341,clusterJ279_J283_J284,NBR,03112025,28800,29700,19
+clusterJ279_J283_J284/-124486/-112343,clusterJ279_J283_J284,NBT,03112025,28800,29700,267
+clusterJ279_J283_J284/-124486/-112341,clusterJ279_J283_J284,NBR,03112025,29700,30600,17
+clusterJ279_J283_J284/-124486/-112343,clusterJ279_J283_J284,NBT,03112025,29700,30600,225
+clusterJ279_J283_J284/-124486/-112341,clusterJ279_J283_J284,NBR,03112025,30600,31500,22
+clusterJ279_J283_J284/-124486/-112343,clusterJ279_J283_J284,NBT,03112025,30600,31500,233
+clusterJ279_J283_J284/-124486/-112341,clusterJ279_J283_J284,NBR,03112025,31500,32400,19
+clusterJ279_J283_J284/-124486/-112343,clusterJ279_J283_J284,NBT,03112025,31500,32400,183
+clusterJ303_J306_J307/-132995/-115065,clusterJ303_J306_J307,NBR,03112025,28800,29700,13
+clusterJ303_J306_J307/-132995/-115064,clusterJ303_J306_J307,NBT,03112025,28800,29700,308
+clusterJ303_J306_J307/-132995/-115065,clusterJ303_J306_J307,NBR,03112025,29700,30600,18
+clusterJ303_J306_J307/-132995/-115064,clusterJ303_J306_J307,NBT,03112025,29700,30600,263
+clusterJ303_J306_J307/-132995/-115065,clusterJ303_J306_J307,NBR,03112025,30600,31500,21
+clusterJ303_J306_J307/-132995/-115064,clusterJ303_J306_J307,NBT,03112025,30600,31500,244
+clusterJ303_J306_J307/-132995/-115065,clusterJ303_J306_J307,NBR,03112025,31500,32400,14
+clusterJ303_J306_J307/-132995/-115064,clusterJ303_J306_J307,NBT,03112025,31500,32400,222
+clusterJ328_J331/-117064.20/-117064.479,clusterJ328_J331,NBT,03112025,28800,29700,95
+clusterJ328_J331/-117064.20/-117064.479,clusterJ328_J331,NBT,03112025,29700,30600,108
+clusterJ328_J331/-117064.20/-117064.479,clusterJ328_J331,NBT,03112025,30600,31500,123
+clusterJ328_J331/-117064.20/-117064.479,clusterJ328_J331,NBT,03112025,31500,32400,83

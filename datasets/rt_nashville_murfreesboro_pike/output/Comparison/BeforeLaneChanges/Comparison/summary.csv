@@ -1,0 +1,6 @@
+dataset,simulator,seconds,seed,requested,entered,exited,inside,waiting_to_enter,vehicle_km,vehicle_hours,network_kmh,teleports,collisions,braking,not_attempted,run,missed_turns,lost_in,lost_out,removed,missed_connector,lane_change_timeout
+rt_nashville_murfreesboro_pike,SUMO,3600,812,6296,6295,6025,270,1,10651.082,277.4989,38.38,8,8,80,0,before,,,,,,
+rt_nashville_murfreesboro_pike,SUMO,3600,812,6296,6296,6019,277,0,11288.58,288.2074,39.17,0,0,6,0,final,,,,,,
+rt_nashville_murfreesboro_pike,Aimsun,3600,812,6296,6242,6028,214,0,8597.953,206.3257,41.67,,,,,before,40,0,0,,,
+rt_nashville_murfreesboro_pike,Aimsun,3600,812,6296,6242,6030,212,0,8636.693,209.2365,41.28,,,,,final,43,0,0,,,
+rt_nashville_murfreesboro_pike,Vissim,3600,812,6296,6190,5708,372,106,8604.791,356.9787,24.1,,,,,final,,,,110,0,110

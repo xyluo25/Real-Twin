@@ -1,0 +1,5 @@
+NativeDecision,Route,UpstreamLinkID,ApproachLinkID,DestinationLinkID,PreviousViaLink,NewViaLink,PreviousUpstreamLanes,NewUpstreamLanes,PreviousArrivalLanes,NewArrivalLanes,LanesServingNextTurn
+21,2,-e60,-e59,-e61,176,177,1,1,1,2,2
+21,4,-e60,-e59,-e66,176,177,1,1,1,2,2
+22,1,-e64,-e63,-e56,138,139,1,1,2,3,3
+22,3,-e64,-e63,-e62,138,139,1,1,2,3,3

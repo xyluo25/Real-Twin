@@ -1,0 +1,5 @@
+dataset,simulator,seconds,seed,requested,entered,exited,inside,waiting_to_enter,vehicle_km,vehicle_hours,network_kmh,teleports,collisions,braking,not_attempted,run,missed_turns,lost_in,lost_out,removed,missed_connector,lane_change_timeout
+rt_phoenix,SUMO,3600,812,9843,9372,9100,272,471,6523.046,259.2091,25.17,18,9,56,0,before,,,,,,
+rt_phoenix,SUMO,3600,812,9843,9431,9169,262,412,7322.181,259.6707,28.2,2,0,8,0,final,,,,,,
+rt_phoenix,Aimsun,3600,812,9843,9904,9710,194,0,6965.597,202.8406,34.34,,,,,final,2,0,0,,,
+rt_phoenix,Vissim,3600,812,9843,9499,9186,264,344,6756.34,258.0623,26.18,,,,,final,,,,49,1,48

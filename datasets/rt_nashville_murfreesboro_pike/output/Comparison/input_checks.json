@@ -1,0 +1,29 @@
+{
+  "dataset": "rt_nashville_murfreesboro_pike",
+  "links": 156,
+  "movements": 249,
+  "controllers": 12,
+  "entry_intervals": 132,
+  "turn_intervals": 996,
+  "aimsun_rate_errors": 0,
+  "aimsun_turn_errors": 0,
+  "aimsun_offset_errors": 0,
+  "vissim_model": true,
+  "vissim_rate_errors": 0,
+  "vissim_turn_errors": 0,
+  "vissim_offset_errors": 0,
+  "restored_uturns": 1,
+  "sumo_turn_errors": 0,
+  "sumo_offset_errors": 0,
+  "conditioned_decisions": 0,
+  "conditioned_turn_intervals": 0,
+  "lane_pairs": 454,
+  "road_pairs": 299,
+  "routes": 251,
+  "routes_aligned": 2,
+  "path_sections_aligned": 2,
+  "vissim_stationary_last_quarter_vehicle_seconds": {
+    "before": {},
+    "after": {}
+  }
+}

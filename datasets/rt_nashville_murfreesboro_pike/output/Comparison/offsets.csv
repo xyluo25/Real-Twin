@@ -1,0 +1,13 @@
+SignalID,OffsetSeconds_SUMO,OffsetSeconds_Aimsun,OffsetSeconds_VissimJob,VissimControllerFile,OffsetSeconds_VissimController
+D4405,32.0,32.0,32.0,rbc_timings_1.prbc,32.0
+D4414,43.0,43.0,43.0,rbc_timings_2.prbc,43.0
+D4422,49.0,49.0,49.0,rbc_timings_3.prbc,49.0
+D4425,48.0,48.0,48.0,rbc_timings_4.prbc,48.0
+D4446,93.0,93.0,93.0,rbc_timings_5.prbc,93.0
+D4448,84.0,84.0,84.0,rbc_timings_6.prbc,84.0
+D4454,7.0,7.0,7.0,rbc_timings_7.prbc,7.0
+D4457,104.0,104.0,104.0,rbc_timings_8.prbc,104.0
+D4463,123.0,123.0,123.0,rbc_timings_9.prbc,123.0
+D4464,59.0,59.0,59.0,rbc_timings_10.prbc,59.0
+D4466,37.0,37.0,37.0,rbc_timings_11.prbc,37.0
+D4477,121.0,121.0,121.0,rbc_timings_12.prbc,121.0

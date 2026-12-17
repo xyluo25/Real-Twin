@@ -1,0 +1,34 @@
+NativeDecision,Route,Reason,NativeLink,LinkID,MovementID,FromLinkID,ToLinkID,ApproachHasData,UsesLaneFormula,ApproachLengthMetres,ApproachLanes,RemovedBefore,RemovedAfter,Change,AlignedRoute,BeforeNextConnector,BeforeAllowedLanes,BeforeDecisionHere,BeforeDistanceMetres,AfterNextConnector,AfterAllowedLanes,AfterDecisionHere,AfterDistanceMetres
+14,2,Next connector missed,65,-5088,164/-5088/-5491,-5088,-5491,False,False,21.61,3,30,30,0,False,10118,1,True,15.244,10118,1,True,15.244
+37,4,Lane change timeout,96,-5281,282/-5281/-5646,-5281,-5646,True,False,64.45,2,21,17,-4,False,10201,1,True,59.752,10201,1,True,59.752
+47,2,Lane change timeout,224,-5649.47,334/-5649.47/-5529,-5649.47,-5529,True,False,52.76,3,8,8,0,False,10439,1,True,48.272,10439,1,False,51.602
+37,1,Lane change timeout,96,-5281,282/-5281/-5643,-5281,-5643,True,False,64.45,2,3,4,1,False,10203,2,True,59.752,10203,2,True,59.752
+107,1,Lane change timeout,136,-5506.335,cluster153_394/-5506.335/-5077,-5506.335,-5077,True,False,45.1,2,6,2,-4,False,10278,2,True,40.766,10278,2,False,44.096
+14,1,Next connector missed,65,-5088,164/-5088/-5490,-5088,-5490,False,False,21.61,3,1,2,1,False,10119,2 3,True,15.244,10119,2 3,True,15.244
+92,2,Next connector missed,11,-4974,J64/-4974/-4974.51,-4974,-4974.51,False,False,13.39,2,2,1,-1,False,10021,1,True,8.77,10021,1,True,8.77
+113,1,Lane change timeout,267,-5734,cluster234_347/-5734/-5385,-5734,-5385,True,False,64.19,2,0,1,1,False,10528,1,True,59.817,10528,1,True,59.817
+77,3,Lane change timeout,680,,50/-4969.35/-5669,-4969.35,-5669,False,False,7.42,3,52,0,-52,True,10968,1,False,7.049,,,,
+68,3,Lane change timeout,176,-5575,40/-5575/-5597,-5575,-5597,True,False,87.09,3,39,0,-39,False,10357,1 2,True,80.69,10357,1 2,True,80.69
+77,3,Lane change timeout,191,-5597,50/-4969.35/-5669,-4969.35,-5669,False,False,7.42,3,30,0,-30,True,10382,2,True,78.394,10381,1 2,True,78.394
+48,2,Lane change timeout,55,-5066,34/-5066/-4952,-5066,-4952,False,False,91.86,2,22,0,-22,False,10104,2,True,85.27,10104,2,True,85.27
+1,1,Next connector missed,42,-5041,121/-5041/-5408,-5041,-5408,False,False,26.34,2,21,0,-21,False,10075,1,True,21.768,10075,1,False,25.098
+77,2,Lane change timeout,191,-5597,50/-4969.35/-5667,-4969.35,-5667,False,False,7.42,3,18,0,-18,False,10382,2,True,78.394,10382,2,True,78.394
+103,1,Lane change timeout,4,-4945.22,cluster141_cluster_140_25/-4945.22/-5066,-4945.22,-5066,True,False,52.15,2,17,0,-17,True,10008,2,False,51.1,10008,2,False,51.1
+59,3,Lane change timeout,238,-5673,39/-5673/-5577,-5673,-5577,False,False,161.46,3,15,0,-15,True,10473,1,False,160.387,10473,1,False,160.387
+112,4,Lane change timeout,263,-5704,cluster234_347/-5704/-5698,-5704,-5698,True,False,41.76,3,9,0,-9,False,10515,1 2,True,37.324,10515,1 2,False,40.654
+8,1,Next connector missed,279,-5871,133/-5871/-5567,-5871,-5567,True,False,22.22,2,7,0,-7,False,10556,1,True,17.77,10556,1,False,21.1
+59,1,Lane change timeout,186,-5588,39/-5673/-5575,-5673,-5575,False,False,161.46,3,3,0,-3,False,10370,2,True,41.012,10370,2,True,41.012
+59,4,Lane change timeout,186,-5588,39/-5673/-5578,-5673,-5578,False,False,161.46,3,3,0,-3,False,10370,2,True,41.012,10370,2,True,41.012
+80,1,Lane change timeout,17,-4980,65/-4980/-5382,-4980,-5382,False,False,37.49,3,3,0,-3,False,10031,2 3,True,33.145,10031,2 3,False,36.475
+113,2,Lane change timeout,267,-5734,cluster234_347/-5734/-5386,-5734,-5386,True,False,64.19,2,2,0,-2,False,10529,2,True,59.817,10529,2,True,59.817
+3,2,Lane change timeout,89,-5233,128/-5233/-5682,-5233,-5682,True,False,34.39,3,2,0,-2,False,10177,1 2,True,29.767,10177,1 2,False,33.097
+3,3,Next connector missed,89,-5233,128/-5233/-5683,-5233,-5683,True,False,34.39,3,2,0,-2,False,10176,1,True,29.767,10176,1,False,33.097
+104,1,Lane change timeout,10237,,cluster141_cluster_140_25/-5375.12/-5066,-5375.12,-5066,True,False,67.25,2,1,0,-1,False,on connector,,,,on connector,,,
+112,2,Lane change timeout,263,-5704,cluster234_347/-5704/-5386,-5704,-5386,True,False,41.76,3,1,0,-1,False,10514,1,True,37.324,10514,1,False,40.654
+127,1,Lane change timeout,37,-5035,cluster_61_62_71_76/-5035/-4979,-5035,-4979,True,False,14.69,3,1,0,-1,False,10065,3,True,6.768,10065,3,True,6.768
+129,1,Lane change timeout,105,-5382,cluster_61_62_71_76/-5382/-4979,-5382,-4979,True,False,20.71,2,1,0,-1,False,10229,1,True,14.296,10229,1,True,14.296
+2,3,Lane change timeout,47,-5048.48,128/-5048.48/-5683,-5048.48,-5683,True,False,52.47,3,1,0,-1,False,10086,3,True,47.418,10086,3,False,50.748
+3,2,Next connector missed,89,-5233,128/-5233/-5682,-5233,-5682,True,False,34.39,3,1,0,-1,False,10177,1 2,True,29.767,10177,1 2,False,33.097
+3,3,Lane change timeout,89,-5233,128/-5233/-5683,-5233,-5683,True,False,34.39,3,1,0,-1,False,10176,1,True,29.767,10176,1,False,33.097
+59,3,Lane change timeout,186,-5588,39/-5673/-5577,-5673,-5577,False,False,161.46,3,1,0,-1,True,10370,2,True,41.012,10369,1 2,True,41.012
+68,4,Lane change timeout,176,-5575,40/-5575/-5598,-5575,-5598,True,False,87.09,3,1,0,-1,False,10356,1,True,80.69,10356,1,True,80.69

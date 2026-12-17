@@ -1,0 +1,285 @@
+EntryLinkID,IntervalStart,IntervalEnd,EntryCount,FlowRate,NeedCalibration,IntersectionName
+-10876,28800,29700,16,64.0,N,Anteater Dr/Russell Pl
+-11223,28800,29700,102,408.0,N,Bonita Canyon Dr/Anteater Dr
+-11238,28800,29700,143,572.0,N,Bonita Canyon Dr/Mariners Church
+-11794,28800,29700,0,0.0,N,Bonita Canyon Dr/Mariners Church
+-11542,28800,29700,109,436.0,N,Bonita Canyon Dr/Turtle Ridge Dr
+--E1,28800,29700,0,0.0,Y,Calibration for Edge --E1
+-10559,28800,29700,0,0.0,Y,Calibration for Edge -10559
+-10585,28800,29700,0,0.0,Y,Calibration for Edge -10585
+-10895,28800,29700,0,0.0,Y,Calibration for Edge -10895
+-11127,28800,29700,0,0.0,Y,Calibration for Edge -11127
+-11138,28800,29700,0,0.0,Y,Calibration for Edge -11138
+-11140,28800,29700,0,0.0,Y,Calibration for Edge -11140
+-11151,28800,29700,0,0.0,Y,Calibration for Edge -11151
+-11167,28800,29700,0,0.0,Y,Calibration for Edge -11167
+-11174,28800,29700,0,0.0,Y,Calibration for Edge -11174
+-11186,28800,29700,0,0.0,Y,Calibration for Edge -11186
+-11341,28800,29700,0,0.0,Y,Calibration for Edge -11341
+-11353,28800,29700,0,0.0,Y,Calibration for Edge -11353
+-11623,28800,29700,0,0.0,Y,Calibration for Edge -11623
+-11646,28800,29700,0,0.0,Y,Calibration for Edge -11646
+-11668,28800,29700,0,0.0,Y,Calibration for Edge -11668
+-11680,28800,29700,0,0.0,Y,Calibration for Edge -11680
+-11707,28800,29700,0,0.0,Y,Calibration for Edge -11707
+-11815,28800,29700,0,0.0,Y,Calibration for Edge -11815
+-11873,28800,29700,0,0.0,Y,Calibration for Edge -11873
+-11910,28800,29700,0,0.0,Y,Calibration for Edge -11910
+-11911,28800,29700,0,0.0,Y,Calibration for Edge -11911
+-11912,28800,29700,0,0.0,Y,Calibration for Edge -11912
+-11951,28800,29700,0,0.0,Y,Calibration for Edge -11951
+-12133,28800,29700,0,0.0,Y,Calibration for Edge -12133
+-12140,28800,29700,0,0.0,Y,Calibration for Edge -12140
+-12165,28800,29700,0,0.0,Y,Calibration for Edge -12165
+-12174,28800,29700,0,0.0,Y,Calibration for Edge -12174
+-12209,28800,29700,0,0.0,Y,Calibration for Edge -12209
+-12263.214,28800,29700,0,0.0,Y,Calibration for Edge -12263.214
+-12352,28800,29700,0,0.0,Y,Calibration for Edge -12352
+-12355,28800,29700,0,0.0,Y,Calibration for Edge -12355
+-12579,28800,29700,0,0.0,Y,Calibration for Edge -12579
+-12613,28800,29700,0,0.0,Y,Calibration for Edge -12613
+-12665,28800,29700,0,0.0,Y,Calibration for Edge -12665
+-E2,28800,29700,0,0.0,Y,Calibration for Edge -E2
+-10926,28800,29700,1,4.0,N,California Ave/Academy Wy
+-10606,28800,29700,10,40.0,N,California Ave/Adobe Cir Rd
+-11553,28800,29700,9,36.0,N,California Ave/Adobe Cir Rd
+-10569,28800,29700,0,0.0,N,California Ave/Theory
+-12192,28800,29700,1,4.0,N,California Ave/Theory
+-12042,28800,29700,154,616.0,N,Campus Dr/Culver Dr
+-11139,28800,29700,0,0.0,N,Campus Dr/Stanford Ct
+-11202,28800,29700,76,304.0,N,Culver Dr/Michelson Dr
+-11207,28800,29700,95,380.0,N,Culver Dr/Michelson Dr
+-11251,28800,29700,477,1908.0,N,Culver Dr/Michelson Dr
+-11787,28800,29700,25,100.0,N,Culver Dr/Sandburg Way
+-12288,28800,29700,18,72.0,N,Culver Dr/Sandburg Way
+--E0,28800,29700,0,0.0,N,Culver Dr/University High School
+-10533,28800,29700,18,72.0,N,Culver Dr/Vista Del Campo Rd
+-10595,28800,29700,0,0.0,N,E Peltason Dr/Engineering Service Rd
+-10578,28800,29700,18,72.0,N,E Peltason Dr/Los Trancos
+-12002,28800,29700,0,0.0,N,E Peltason Dr/Los Trancos
+-10666,28800,29700,39,156.0,N,E Peltason Dr/Pereira Dr
+-12347,28800,29700,0,0.0,N,Harvard Ave/Bridge Rd
+-E4,28800,29700,0,0.0,N,Harvard Ave/California Ave
+-12245,28800,29700,6,24.0,N,Harvard Ave/Marquette
+-11209,28800,29700,275,1100.0,N,Michael Drake Dr/California Ave
+-10551,28800,29700,334,1336.0,N,University Dr/California Ave
+-11021,28800,29700,112,448.0,N,University Dr/Campus Dr
+-11780,28800,29700,409,1636.0,N,University Dr/Culver Dr
+-11722,28800,29700,230,920.0,N,University Dr/Harvard Ave
+-10822,28800,29700,16,64.0,N,University Dr/Mason Regional Park
+-12682,28800,29700,0,0.0,N,University Dr/Mason Regional Park
+-10682,28800,29700,4,16.0,N,W Peltason Dr/Mesa Rd
+-11669,28800,29700,3,12.0,N,W Peltason Dr/Pereira Dr
+-10876,29700,30600,13,52.0,N,Anteater Dr/Russell Pl
+-11223,29700,30600,122,488.0,N,Bonita Canyon Dr/Anteater Dr
+-11238,29700,30600,141,564.0,N,Bonita Canyon Dr/Mariners Church
+-11794,29700,30600,0,0.0,N,Bonita Canyon Dr/Mariners Church
+-11542,29700,30600,105,420.0,N,Bonita Canyon Dr/Turtle Ridge Dr
+--E1,29700,30600,0,0.0,Y,Calibration for Edge --E1
+-10559,29700,30600,0,0.0,Y,Calibration for Edge -10559
+-10585,29700,30600,0,0.0,Y,Calibration for Edge -10585
+-10895,29700,30600,0,0.0,Y,Calibration for Edge -10895
+-11127,29700,30600,0,0.0,Y,Calibration for Edge -11127
+-11138,29700,30600,0,0.0,Y,Calibration for Edge -11138
+-11140,29700,30600,0,0.0,Y,Calibration for Edge -11140
+-11151,29700,30600,0,0.0,Y,Calibration for Edge -11151
+-11167,29700,30600,0,0.0,Y,Calibration for Edge -11167
+-11174,29700,30600,0,0.0,Y,Calibration for Edge -11174
+-11186,29700,30600,0,0.0,Y,Calibration for Edge -11186
+-11341,29700,30600,0,0.0,Y,Calibration for Edge -11341
+-11353,29700,30600,0,0.0,Y,Calibration for Edge -11353
+-11623,29700,30600,0,0.0,Y,Calibration for Edge -11623
+-11646,29700,30600,0,0.0,Y,Calibration for Edge -11646
+-11668,29700,30600,0,0.0,Y,Calibration for Edge -11668
+-11680,29700,30600,0,0.0,Y,Calibration for Edge -11680
+-11707,29700,30600,0,0.0,Y,Calibration for Edge -11707
+-11815,29700,30600,0,0.0,Y,Calibration for Edge -11815
+-11873,29700,30600,0,0.0,Y,Calibration for Edge -11873
+-11910,29700,30600,0,0.0,Y,Calibration for Edge -11910
+-11911,29700,30600,0,0.0,Y,Calibration for Edge -11911
+-11912,29700,30600,0,0.0,Y,Calibration for Edge -11912
+-11951,29700,30600,0,0.0,Y,Calibration for Edge -11951
+-12133,29700,30600,0,0.0,Y,Calibration for Edge -12133
+-12140,29700,30600,0,0.0,Y,Calibration for Edge -12140
+-12165,29700,30600,0,0.0,Y,Calibration for Edge -12165
+-12174,29700,30600,0,0.0,Y,Calibration for Edge -12174
+-12209,29700,30600,0,0.0,Y,Calibration for Edge -12209
+-12263.214,29700,30600,0,0.0,Y,Calibration for Edge -12263.214
+-12352,29700,30600,0,0.0,Y,Calibration for Edge -12352
+-12355,29700,30600,0,0.0,Y,Calibration for Edge -12355
+-12579,29700,30600,0,0.0,Y,Calibration for Edge -12579
+-12613,29700,30600,0,0.0,Y,Calibration for Edge -12613
+-12665,29700,30600,0,0.0,Y,Calibration for Edge -12665
+-E2,29700,30600,0,0.0,Y,Calibration for Edge -E2
+-10926,29700,30600,1,4.0,N,California Ave/Academy Wy
+-10606,29700,30600,13,52.0,N,California Ave/Adobe Cir Rd
+-11553,29700,30600,10,40.0,N,California Ave/Adobe Cir Rd
+-10569,29700,30600,0,0.0,N,California Ave/Theory
+-12192,29700,30600,2,8.0,N,California Ave/Theory
+-12042,29700,30600,150,600.0,N,Campus Dr/Culver Dr
+-11139,29700,30600,0,0.0,N,Campus Dr/Stanford Ct
+-11202,29700,30600,96,384.0,N,Culver Dr/Michelson Dr
+-11207,29700,30600,96,384.0,N,Culver Dr/Michelson Dr
+-11251,29700,30600,491,1964.0,N,Culver Dr/Michelson Dr
+-11787,29700,30600,23,92.0,N,Culver Dr/Sandburg Way
+-12288,29700,30600,17,68.0,N,Culver Dr/Sandburg Way
+--E0,29700,30600,0,0.0,N,Culver Dr/University High School
+-10533,29700,30600,18,72.0,N,Culver Dr/Vista Del Campo Rd
+-10595,29700,30600,0,0.0,N,E Peltason Dr/Engineering Service Rd
+-10578,29700,30600,13,52.0,N,E Peltason Dr/Los Trancos
+-12002,29700,30600,0,0.0,N,E Peltason Dr/Los Trancos
+-10666,29700,30600,36,144.0,N,E Peltason Dr/Pereira Dr
+-12347,29700,30600,0,0.0,N,Harvard Ave/Bridge Rd
+-E4,29700,30600,0,0.0,N,Harvard Ave/California Ave
+-12245,29700,30600,10,40.0,N,Harvard Ave/Marquette
+-11209,29700,30600,304,1216.0,N,Michael Drake Dr/California Ave
+-10551,29700,30600,328,1312.0,N,University Dr/California Ave
+-11021,29700,30600,119,476.0,N,University Dr/Campus Dr
+-11780,29700,30600,457,1828.0,N,University Dr/Culver Dr
+-11722,29700,30600,231,924.0,N,University Dr/Harvard Ave
+-10822,29700,30600,19,76.0,N,University Dr/Mason Regional Park
+-12682,29700,30600,0,0.0,N,University Dr/Mason Regional Park
+-10682,29700,30600,1,4.0,N,W Peltason Dr/Mesa Rd
+-11669,29700,30600,3,12.0,N,W Peltason Dr/Pereira Dr
+-10876,30600,31500,14,56.0,N,Anteater Dr/Russell Pl
+-11223,30600,31500,95,380.0,N,Bonita Canyon Dr/Anteater Dr
+-11238,30600,31500,151,604.0,N,Bonita Canyon Dr/Mariners Church
+-11794,30600,31500,0,0.0,N,Bonita Canyon Dr/Mariners Church
+-11542,30600,31500,97,388.0,N,Bonita Canyon Dr/Turtle Ridge Dr
+--E1,30600,31500,0,0.0,Y,Calibration for Edge --E1
+-10559,30600,31500,0,0.0,Y,Calibration for Edge -10559
+-10585,30600,31500,0,0.0,Y,Calibration for Edge -10585
+-10895,30600,31500,0,0.0,Y,Calibration for Edge -10895
+-11127,30600,31500,0,0.0,Y,Calibration for Edge -11127
+-11138,30600,31500,0,0.0,Y,Calibration for Edge -11138
+-11140,30600,31500,0,0.0,Y,Calibration for Edge -11140
+-11151,30600,31500,0,0.0,Y,Calibration for Edge -11151
+-11167,30600,31500,0,0.0,Y,Calibration for Edge -11167
+-11174,30600,31500,0,0.0,Y,Calibration for Edge -11174
+-11186,30600,31500,0,0.0,Y,Calibration for Edge -11186
+-11341,30600,31500,0,0.0,Y,Calibration for Edge -11341
+-11353,30600,31500,0,0.0,Y,Calibration for Edge -11353
+-11623,30600,31500,0,0.0,Y,Calibration for Edge -11623
+-11646,30600,31500,0,0.0,Y,Calibration for Edge -11646
+-11668,30600,31500,0,0.0,Y,Calibration for Edge -11668
+-11680,30600,31500,0,0.0,Y,Calibration for Edge -11680
+-11707,30600,31500,0,0.0,Y,Calibration for Edge -11707
+-11815,30600,31500,0,0.0,Y,Calibration for Edge -11815
+-11873,30600,31500,0,0.0,Y,Calibration for Edge -11873
+-11910,30600,31500,0,0.0,Y,Calibration for Edge -11910
+-11911,30600,31500,0,0.0,Y,Calibration for Edge -11911
+-11912,30600,31500,0,0.0,Y,Calibration for Edge -11912
+-11951,30600,31500,0,0.0,Y,Calibration for Edge -11951
+-12133,30600,31500,0,0.0,Y,Calibration for Edge -12133
+-12140,30600,31500,0,0.0,Y,Calibration for Edge -12140
+-12165,30600,31500,0,0.0,Y,Calibration for Edge -12165
+-12174,30600,31500,0,0.0,Y,Calibration for Edge -12174
+-12209,30600,31500,0,0.0,Y,Calibration for Edge -12209
+-12263.214,30600,31500,0,0.0,Y,Calibration for Edge -12263.214
+-12352,30600,31500,0,0.0,Y,Calibration for Edge -12352
+-12355,30600,31500,0,0.0,Y,Calibration for Edge -12355
+-12579,30600,31500,0,0.0,Y,Calibration for Edge -12579
+-12613,30600,31500,0,0.0,Y,Calibration for Edge -12613
+-12665,30600,31500,0,0.0,Y,Calibration for Edge -12665
+-E2,30600,31500,0,0.0,Y,Calibration for Edge -E2
+-10926,30600,31500,1,4.0,N,California Ave/Academy Wy
+-10606,30600,31500,11,44.0,N,California Ave/Adobe Cir Rd
+-11553,30600,31500,15,60.0,N,California Ave/Adobe Cir Rd
+-10569,30600,31500,0,0.0,N,California Ave/Theory
+-12192,30600,31500,1,4.0,N,California Ave/Theory
+-12042,30600,31500,146,584.0,N,Campus Dr/Culver Dr
+-11139,30600,31500,0,0.0,N,Campus Dr/Stanford Ct
+-11202,30600,31500,69,276.0,N,Culver Dr/Michelson Dr
+-11207,30600,31500,92,368.0,N,Culver Dr/Michelson Dr
+-11251,30600,31500,499,1996.0,N,Culver Dr/Michelson Dr
+-11787,30600,31500,33,132.0,N,Culver Dr/Sandburg Way
+-12288,30600,31500,12,48.0,N,Culver Dr/Sandburg Way
+--E0,30600,31500,0,0.0,N,Culver Dr/University High School
+-10533,30600,31500,28,112.0,N,Culver Dr/Vista Del Campo Rd
+-10595,30600,31500,0,0.0,N,E Peltason Dr/Engineering Service Rd
+-10578,30600,31500,20,80.0,N,E Peltason Dr/Los Trancos
+-12002,30600,31500,0,0.0,N,E Peltason Dr/Los Trancos
+-10666,30600,31500,55,220.0,N,E Peltason Dr/Pereira Dr
+-12347,30600,31500,0,0.0,N,Harvard Ave/Bridge Rd
+-E4,30600,31500,0,0.0,N,Harvard Ave/California Ave
+-12245,30600,31500,10,40.0,N,Harvard Ave/Marquette
+-11209,30600,31500,326,1304.0,N,Michael Drake Dr/California Ave
+-10551,30600,31500,381,1524.0,N,University Dr/California Ave
+-11021,30600,31500,134,536.0,N,University Dr/Campus Dr
+-11780,30600,31500,474,1896.0,N,University Dr/Culver Dr
+-11722,30600,31500,295,1180.0,N,University Dr/Harvard Ave
+-10822,30600,31500,21,84.0,N,University Dr/Mason Regional Park
+-12682,30600,31500,0,0.0,N,University Dr/Mason Regional Park
+-10682,30600,31500,2,8.0,N,W Peltason Dr/Mesa Rd
+-11669,30600,31500,5,20.0,N,W Peltason Dr/Pereira Dr
+-10876,31500,32400,13,52.0,N,Anteater Dr/Russell Pl
+-11223,31500,32400,75,300.0,N,Bonita Canyon Dr/Anteater Dr
+-11238,31500,32400,113,452.0,N,Bonita Canyon Dr/Mariners Church
+-11794,31500,32400,0,0.0,N,Bonita Canyon Dr/Mariners Church
+-11542,31500,32400,88,352.0,N,Bonita Canyon Dr/Turtle Ridge Dr
+--E1,31500,32400,0,0.0,Y,Calibration for Edge --E1
+-10559,31500,32400,0,0.0,Y,Calibration for Edge -10559
+-10585,31500,32400,0,0.0,Y,Calibration for Edge -10585
+-10895,31500,32400,0,0.0,Y,Calibration for Edge -10895
+-11127,31500,32400,0,0.0,Y,Calibration for Edge -11127
+-11138,31500,32400,0,0.0,Y,Calibration for Edge -11138
+-11140,31500,32400,0,0.0,Y,Calibration for Edge -11140
+-11151,31500,32400,0,0.0,Y,Calibration for Edge -11151
+-11167,31500,32400,0,0.0,Y,Calibration for Edge -11167
+-11174,31500,32400,0,0.0,Y,Calibration for Edge -11174
+-11186,31500,32400,0,0.0,Y,Calibration for Edge -11186
+-11341,31500,32400,0,0.0,Y,Calibration for Edge -11341
+-11353,31500,32400,0,0.0,Y,Calibration for Edge -11353
+-11623,31500,32400,0,0.0,Y,Calibration for Edge -11623
+-11646,31500,32400,0,0.0,Y,Calibration for Edge -11646
+-11668,31500,32400,0,0.0,Y,Calibration for Edge -11668
+-11680,31500,32400,0,0.0,Y,Calibration for Edge -11680
+-11707,31500,32400,0,0.0,Y,Calibration for Edge -11707
+-11815,31500,32400,0,0.0,Y,Calibration for Edge -11815
+-11873,31500,32400,0,0.0,Y,Calibration for Edge -11873
+-11910,31500,32400,0,0.0,Y,Calibration for Edge -11910
+-11911,31500,32400,0,0.0,Y,Calibration for Edge -11911
+-11912,31500,32400,0,0.0,Y,Calibration for Edge -11912
+-11951,31500,32400,0,0.0,Y,Calibration for Edge -11951
+-12133,31500,32400,0,0.0,Y,Calibration for Edge -12133
+-12140,31500,32400,0,0.0,Y,Calibration for Edge -12140
+-12165,31500,32400,0,0.0,Y,Calibration for Edge -12165
+-12174,31500,32400,0,0.0,Y,Calibration for Edge -12174
+-12209,31500,32400,0,0.0,Y,Calibration for Edge -12209
+-12263.214,31500,32400,0,0.0,Y,Calibration for Edge -12263.214
+-12352,31500,32400,0,0.0,Y,Calibration for Edge -12352
+-12355,31500,32400,0,0.0,Y,Calibration for Edge -12355
+-12579,31500,32400,0,0.0,Y,Calibration for Edge -12579
+-12613,31500,32400,0,0.0,Y,Calibration for Edge -12613
+-12665,31500,32400,0,0.0,Y,Calibration for Edge -12665
+-E2,31500,32400,0,0.0,Y,Calibration for Edge -E2
+-10926,31500,32400,1,4.0,N,California Ave/Academy Wy
+-10606,31500,32400,11,44.0,N,California Ave/Adobe Cir Rd
+-11553,31500,32400,15,60.0,N,California Ave/Adobe Cir Rd
+-10569,31500,32400,0,0.0,N,California Ave/Theory
+-12192,31500,32400,4,16.0,N,California Ave/Theory
+-12042,31500,32400,126,504.0,N,Campus Dr/Culver Dr
+-11139,31500,32400,0,0.0,N,Campus Dr/Stanford Ct
+-11202,31500,32400,78,312.0,N,Culver Dr/Michelson Dr
+-11207,31500,32400,88,352.0,N,Culver Dr/Michelson Dr
+-11251,31500,32400,496,1984.0,N,Culver Dr/Michelson Dr
+-11787,31500,32400,27,108.0,N,Culver Dr/Sandburg Way
+-12288,31500,32400,12,48.0,N,Culver Dr/Sandburg Way
+--E0,31500,32400,0,0.0,N,Culver Dr/University High School
+-10533,31500,32400,28,112.0,N,Culver Dr/Vista Del Campo Rd
+-10595,31500,32400,0,0.0,N,E Peltason Dr/Engineering Service Rd
+-10578,31500,32400,18,72.0,N,E Peltason Dr/Los Trancos
+-12002,31500,32400,0,0.0,N,E Peltason Dr/Los Trancos
+-10666,31500,32400,65,260.0,N,E Peltason Dr/Pereira Dr
+-12347,31500,32400,0,0.0,N,Harvard Ave/Bridge Rd
+-E4,31500,32400,0,0.0,N,Harvard Ave/California Ave
+-12245,31500,32400,7,28.0,N,Harvard Ave/Marquette
+-11209,31500,32400,367,1468.0,N,Michael Drake Dr/California Ave
+-10551,31500,32400,369,1476.0,N,University Dr/California Ave
+-11021,31500,32400,163,652.0,N,University Dr/Campus Dr
+-11780,31500,32400,530,2120.0,N,University Dr/Culver Dr
+-11722,31500,32400,279,1116.0,N,University Dr/Harvard Ave
+-10822,31500,32400,20,80.0,N,University Dr/Mason Regional Park
+-12682,31500,32400,0,0.0,N,University Dr/Mason Regional Park
+-10682,31500,32400,8,32.0,N,W Peltason Dr/Mesa Rd
+-11669,31500,32400,5,20.0,N,W Peltason Dr/Pereira Dr

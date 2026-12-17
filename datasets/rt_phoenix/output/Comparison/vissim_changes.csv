@@ -1,0 +1,11 @@
+NativeDecision,Route,Reason,NativeLink,LinkID,MovementID,FromLinkID,ToLinkID,ApproachHasData,UsesLaneFormula,ApproachLengthMetres,ApproachLanes,RemovedBefore,RemovedAfter,Change,AlignedRoute,BeforeNextConnector,BeforeAllowedLanes,BeforeDecisionHere,BeforeDistanceMetres,AfterNextConnector,AfterAllowedLanes,AfterDecisionHere,AfterDistanceMetres
+226,2,Lane change timeout,6,-10033,M003/-10033/-9594,-10033,-9594,False,False,67.04,3,41,10,-31,False,10016,1,True,56.281,10016,1,False,59.611
+25,3,Lane change timeout,5,-10031.1,155/-10031.1/-9583,-10031.1,-9583,True,False,60.0,3,1,3,2,False,10013,1 2,True,34.918,10013,1 2,True,34.918
+223,2,Lane change timeout,1,--E0,J9/--E0/-9987.295,--E0,-9987.295,True,False,48.88,2,1,1,0,False,10000,1,True,27.77,10000,1,False,31.1
+6,1,Lane change timeout,15,-10160,106/-10160/-9678,-10160,-9678,True,False,93.41,2,0,1,1,False,10045,1,True,73.688,10045,1,True,73.688
+6,3,Lane change timeout,15,-10160,106/-10160/-9680,-10160,-9680,True,False,93.41,2,0,1,1,False,10047,2,True,73.688,10047,2,True,73.688
+6,2,Lane change timeout,15,-10160,106/-10160/-9679,-10160,-9679,True,False,93.41,2,2,0,-2,False,10046,1,True,73.688,10046,1,True,73.688
+223,1,Next connector missed,1,--E0,J9/--E0/-9922.278,--E0,-9922.278,True,False,48.88,2,1,0,-1,False,10001,2,True,27.77,10001,2,False,31.1
+25,2,Lane change timeout,5,-10031.1,155/-10031.1/-9582,-10031.1,-9582,True,False,60.0,3,1,0,-1,False,10012,1,True,34.918,10012,1,True,34.918
+57,3,Lane change timeout,62,-9118,298/-9118/-9656,-9118,-9656,True,False,52.63,4,1,0,-1,False,10184,4,False,31.133,10184,4,False,31.133
+78,1,Lane change timeout,348,-E34,347/-E34/-9811,-E34,-9811,True,False,74.55,3,1,0,-1,False,10840,2,True,53.324,10840,2,False,56.654

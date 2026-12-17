@@ -1,0 +1,5 @@
+MovementID,FromLinkID,ToLinkID,Turn,NativeTurning,TurnCount,Missed,Lost
+cluster5913700334_5913700336/-e10/-e15,-e10,-e15,right,1199,306,11,0
+cluster_1961538074_9672052329/-e105/-e108,-e105,-e108,right,1273,53,11,0
+cluster3813046358_8117713224/-e19/-e21,-e19,-e21,right,1184,39,1,0
+cluster_2565193678_2565193679_256631215_2817519892_%238more/-e77/-e72,-e77,-e72,left,1283,14,1,0

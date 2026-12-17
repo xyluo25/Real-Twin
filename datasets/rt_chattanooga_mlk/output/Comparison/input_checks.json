@@ -1,0 +1,29 @@
+{
+  "dataset": "rt_chattanooga_mlk",
+  "links": 156,
+  "movements": 279,
+  "controllers": 11,
+  "entry_intervals": 136,
+  "turn_intervals": 1116,
+  "aimsun_rate_errors": 0,
+  "aimsun_turn_errors": 0,
+  "aimsun_offset_errors": 0,
+  "vissim_model": true,
+  "vissim_rate_errors": 0,
+  "vissim_turn_errors": 0,
+  "vissim_offset_errors": 0,
+  "restored_uturns": 2,
+  "sumo_turn_errors": 0,
+  "sumo_offset_errors": 0,
+  "conditioned_decisions": 1,
+  "conditioned_turn_intervals": 8,
+  "lane_pairs": 374,
+  "road_pairs": 306,
+  "routes": 266,
+  "routes_aligned": 31,
+  "path_sections_aligned": 31,
+  "vissim_stationary_last_quarter_vehicle_seconds": {
+    "before": {},
+    "after": {}
+  }
+}

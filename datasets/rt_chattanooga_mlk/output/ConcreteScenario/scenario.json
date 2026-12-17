@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "network_name": "chattanooga_mlk",
+  "location": {
+    "netOffset": "-653566.02,-3878601.05",
+    "convBoundary": "152.80,122.64,2304.29,1101.97",
+    "origBoundary": "-85.316262,35.038083,-85.289662,35.048386",
+    "projParameter": "+proj=utm +zone=16 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"
+  },
+  "time_window": {
+    "start": 28800,
+    "end": 32400
+  },
+  "units": {
+    "distance": "m",
+    "speed": "m/s",
+    "time": "s after midnight",
+    "duration": "s",
+    "bearing": "degrees clockwise from north",
+    "flow": "vehicles/h"
+  },
+  "is_control_data": true,
+  "tables": {
+    "Supply.Node": "Network/node.csv",
+    "Supply.Link": "Network/link.csv",
+    "Supply.Lane": "Network/lane.csv",
+    "Supply.Movement": "Network/movement.csv",
+    "Supply.LaneConnection": "Network/lane_connection.csv",
+    "Demand.Observation": "Demand/observation.csv",
+    "Demand.ApproachVolume": "Demand/approach_volume.csv",
+    "Demand.Inflow": "Demand/inflow.csv",
+    "Route.TurningRatio": "Demand/turning_ratio.csv",
+    "TrafficControl.SignalPlan": "Signal/signal_plan.csv",
+    "TrafficControl.Phase": "Signal/phase.csv",
+    "TrafficControl.MovementControl": "Signal/movement_control.csv",
+    "TrafficControl.Detector": "Signal/detector.csv"
+  },
+  "assets": {
+    "Network/source.net.xml": "e8e116bc8d9e5186858a82c1f8fc30078176b858a9f96aa0a0da011713d75c11",
+    "Network/source.xodr": "aa561c6455c52305f18d3b7e36f1b6010ad35dd9a4372678d5e2f52f9054d564"
+  }
+}
