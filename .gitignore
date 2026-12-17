@@ -1,4 +1,5 @@
 # additional ignores
+/tutorials/output/
 te.py
 **/code_evaluation/pylint_report**.txt
 **.tif

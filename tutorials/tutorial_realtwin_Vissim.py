@@ -10,67 +10,96 @@
 # Contact: realtwin@ornl.gov                                                 #
 ##############################################################################
 
-""" Sample script to demonstrate the usage of RealTwin for general traffic simulation."""
+"""Run the Shallowford Road example in PTV Vissim on Windows.
+
+Save your work and close Vissim first. This script needs pywin32 and a Vissim
+license that lets Python control Vissim (COM), even to create the model.
+"""
 
 import os
+import shutil
 import sys
 from pathlib import Path
-# change the  current working directory to the location of RealTwin package.
-os.chdir(Path(__file__).parents[1].absolute())
-sys.path.append(str(Path(__file__).parents[1].absolute()))
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import realtwin as rt
+from realtwin.rt_vissim.com import VissimSession
 
-# Please refer to the official documentation for more details on RealTwin preparation before running the simulation
-# # https://real-twin.readthedocs.io/en/latest/index.html
+# The example already includes roads, traffic counts and traffic light timings.
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG_FILE = ROOT / "tutorials/realtwin_config.yaml"
+SUMO_NET = ROOT / "datasets/example1/updated.net.xml"
+OUTPUT_DIR = ROOT / "tutorials/output"
+SCENARIO_DIR = OUTPUT_DIR / "ConcreteScenario"
 
-if __name__ == '__main__':
+# First run? Leave both settings as False. Simulator files are always written.
+LOAD_SCENARIO = False  # True reads a saved folder and skips the original inputs.
+SAVE_SCENARIO = False  # True saves the matched roads, counts and signals for later.
+RUN_SIMULATION = True  # False creates the Vissim model without running traffic.
+VISSIM_PROGID: str | None = None  # Leave this alone to let Real-Twin find Vissim.
 
-    # Step 1: Prepare your configuration file (in YAML format)
-    CONFIG_FILE = "./tutorials/realtwin_config.yaml"
 
-    # Step 2: initialize the realtwin object
-    twin = rt.RealTwinVISSIM(input_config_file=CONFIG_FILE, verbose=True)
+def main() -> rt.ConcreteScenario:
+    """Export the Vissim model and run it when enabled."""
+    if LOAD_SCENARIO:
+        print(f"Reading the saved roads, traffic counts and signals from {SCENARIO_DIR}")
+        scenario = rt.ConcreteScenario.load(SCENARIO_DIR, output_dir=OUTPUT_DIR)
+    else:
+        # The spreadsheet uses road numbers from the SUMO map, even for Aimsun and Vissim.
+        print("Matching roads, traffic counts and traffic lights. The example workbook is already filled in.")
+        if not SUMO_NET.is_file():
+            raise FileNotFoundError(f"Cannot find the road map at {SUMO_NET}. Check SUMO_NET above.")
+        twin = rt.RealTwinSUMO(input_config_file=str(CONFIG_FILE), verbose=True, input_confirm=False)
+        twin.env_setup()
 
-    # Step 3: check simulator env: if SUMO, VISSIM, Aimsun, etc... are installed
-    twin.env_setup()
+        # Work on copies so you can run the example again with the original files.
+        source = Path(twin.input_config["input_dir"])
+        inputs = OUTPUT_DIR / "inputs"
+        inputs.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source / "MatchupTable_updated.xlsx", inputs / "MatchupTable_updated.xlsx")
+        shutil.copytree(source / "Traffic", inputs / "Traffic", dirs_exist_ok=True)
+        if (twin.input_config.get("SUMO") or {}).get("is_control_data", True):
+            shutil.copytree(source / "Control", inputs / "Control", dirs_exist_ok=True)
+        twin.input_config.update(input_dir=str(inputs), output_dir=str(OUTPUT_DIR))
+        twin.generate_inputs(incl_sumo_net=str(SUMO_NET))
 
-    # Step 4: load/generate network, then prepare Matchup Table
-    updated_sumo_net = r"./datasets/example2/updated.net.xml"
-    twin.generate_inputs(incl_sumo_net=updated_sumo_net)
+        # Connect each turn to its counts and traffic lights. Save the result only if requested.
+        twin.generate_abstract_scenario()
+        twin.generate_concrete_scenario(save=False)
+        scenario = twin.concrete_scenario
+        if SAVE_SCENARIO:
+            print(f"Saved scenario to {twin.save_concrete_scenario(SCENARIO_DIR)}")
 
-    # BEFORE step 5, there are three steps to be performed:
-    # 1. Prepare Traffic Demand and save it to Traffic Folder in input directory
-    # 2. Prepare Control Data (Signal) and save it to Control Folder in input directory
-    # 3. Fill in the generated <output_dir>/VISSIM/MatchupTable.xlsx.
-    #    Keep its native FromLinkNo_Vissim, ToLinkNo_Vissim and InternalLinks_Vissim.
-    #    For each surveyed junction, enter File_GridSmart, File_Synchro and
-    #    IntersectionID_Synchro; step 5 derives the remaining demand/signal fields.
-    #    Do not replace this workbook with a SUMO MatchupTable. To reuse SUMO
-    #    observations, stage 2's --seed-from option translates junction IDs using
-    #    <network>_junctions.csv. See the Vissim preparation documentation.
+    # Use the hours in the traffic counts. In example1 they cover 8 to 9 a.m.
+    observations = scenario.Demand.Observation
+    if observations.empty:
+        raise ValueError("No traffic counts found. Check that the selected hours match your traffic data.")
+    settings = {
+        "start_time": int(observations.IntervalStart.min()),
+        "end_time": int(observations.IntervalEnd.max()),
+        "seed": 812,  # Use the same starting value for random choices on each run.
+        "step_length": 0.1,  # Advance the simulation by one tenth of a second at a time.
+    }
 
-    # Step 5: generate abstract scenario
-    twin.generate_abstract_scenario()
+    print(f"Requested vehicle entries: {scenario.Demand.Inflow.EntryCount.sum():,}")
+    print("Creating the model in Vissim. Keep other Vissim windows closed.", flush=True)
+    model = rt.SimPrep().create_vissim_sim(scenario, **settings, progid=VISSIM_PROGID)
+    print(f"Prepared Vissim model: {model}")
+    print("Keep the .prbc files with the model. They control the traffic lights.")
 
-    # AFTER step 5, double-check the generated VISSIM/MatchupTable.xlsx.
+    if RUN_SIMULATION:
+        with VissimSession(progid=VISSIM_PROGID, visible=False) as session:
+            session.load_net(model)
+            session.vissim.Graphics.CurrentNetworkWindow.SetAttValue("QuickMode", 1)
+            session.run_simulation()
+            print(f"Completed Vissim runs: {session.vissim.Net.SimulationRuns.Count}")
+    else:
+        print("The model is ready. Set RUN_SIMULATION = True to run traffic through it.")
+    print(f"For a guide to these files, open {model.parent / 'README.md'}.")
+    return scenario
 
-    # Step 6: generate scenarios
-    twin.generate_concrete_scenario()
 
-    # Step 7: simulate the scenario
-    twin.prepare_simulation()
-
-    # Step 8: perform calibration, Available algorithms: GA: Genetic Algorithm, SA: Simulated Annealing, TS: Tabu Search, BO: Bayesian Optimization
-    # Calibration.turn_inflow.is_calibration and Calibration.behavior.is_calibration
-    # independently enable stages; sel_algo may omit a disabled stage.
-    # The Vissim config selects links 9 -> 15 and a simulated baseline travel time.
-    # Replace that reference with field observations for real calibration.
-    sel_behavior_routes = None  # Use the configured route, target and measurement markers.
-    twin.calibrate(sel_algo={"turn_inflow": "BO", "behavior": "BO"}, sel_behavior_routes=sel_behavior_routes)
-#
-#     # Step 9 (ongoing): post-process the simulation results
-#     twin.post_process()  # keyword arguments can be passed to specify the post-processing options
-#
-#     # Step 10 (ongoing): visualize the simulation results
-#     twin.visualize()  # keyword arguments can be passed to specify the visualization options
+if __name__ == "__main__":
+    os.chdir(ROOT)  # Find the example files even if you started Python in another folder.
+    scenario = main()

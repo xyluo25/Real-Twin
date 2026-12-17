@@ -1,404 +1,281 @@
-# Real-Twin Tutorials
+# Your first Real-Twin traffic simulation
 
-This page is the starting point for running the examples in this repository. It explains what each tutorial does, which files are used, what must be prepared manually, and the order in which the Real-Twin methods are called.
+How many vehicles finish their trips by 9 a.m. on Shallowford Road in Chattanooga? Run the included [example1](../datasets/example1) to find out. Real-Twin combines a road map, traffic counts and traffic light timings. SUMO then simulates the hour from 8 to 9 a.m.
 
-## What is included?
+**Start with SUMO.** The example is ready to run. You can leave the code and spreadsheets as they are. If you have already set up this project, [run the example](#run-the-example).
 
-| Tutorial            | Simulator   | Entry point                                                                                                           | Purpose                                                                 |
-| ------------------- | ----------- | --------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| SUMO workflow       | SUMO        | [`tutorial_realtwin_SUMO.py`](tutorial_realtwin_SUMO.py) or [`tutorial_realtwin_SUMO.ipynb`](tutorial_realtwin_SUMO.ipynb) | Build, prepare, and calibrate a scenario from the example data.           |
-| Vissim workflow     | PTV Vissim  | [`tutorial_realtwin_Vissim.py`](tutorial_realtwin_Vissim.py)                                                             | Import a SUMO network, prepare native Vissim demand/signals, and calibrate. |
-| Aimsun workflow     | Aimsun Next | [`tutorial_realtwin_Aimsun.py`](tutorial_realtwin_Aimsun.py)                                                             | Prepare an Aimsun model or calibrate an already prepared model.           |
-| Autonomous vehicles | SUMO        | [`realtwin_av_config.yaml`](realtwin_av_config.yaml) plus `SimAV`                                                      | Add Human, AV, CAV, or other vehicle types to a SUMO simulation.           |
+Already finished the first run? [Choose your next tutorial](#what-would-you-like-to-do-next).
 
-The first three tutorials use the same broad scenario workflow:
+## Start here
 
-1. Load a YAML configuration.
-2. Check the simulator environment.
-3. Generate or import the network and create `MatchupTable.xlsx`.
-4. Add traffic demand, matchup-table mappings, and optional external signal-control data.
-5. Generate the abstract and concrete scenarios.
-6. Prepare the simulator files; the Vissim preparation method also runs a short simulation.
-7. Calibrate the enabled stages. Post-processing and visualization remain ongoing tutorial hooks.
+### 1. Open the project folder
 
-The scripts share [`realtwin_config.yaml`](realtwin_config.yaml). Its current `input_dir` is `datasets/example1`, and an unset `output_dir` resolves to `datasets/example1/output`. The SUMO and Vissim scripts separately pass `datasets/example2/updated.net.xml` as the network input. Aimsun reads its traffic/control data and matchup table beside `AIMSUN.model_fname`.
+For this Windows tutorial, you need three things.
 
-The AV tutorial is a separate, shorter SUMO workflow. It does not use `RealTwinSUMO.generate_abstract_scenario()` or the matchup table.
+- The **full Real-Twin project folder**, including the example files. If you downloaded a ZIP file, extract it first.
+- [Python](https://www.python.org/) version 3.10 or newer.
+- [Eclipse SUMO](https://sumo.dlr.de/docs/index.html), the traffic simulator. This example needs no commercial license.
 
-## Prerequisites
+In File Explorer, find the folder where you see **`pyproject.toml`, `datasets` and `tutorials` together**. Click the address bar, type `powershell` and press **Enter**. Keep this window open.
 
-- Windows. The current Real-Twin package supports Windows only.
-- Python 3.10 or newer.
-- A clone of this repository, or an installed Real-Twin package.
-- The Python dependencies in [`requirements.txt`](../requirements.txt).
-- SUMO for the SUMO and AV tutorials, and `netconvert` for the Vissim network import. SUMO calibration also requires `sumo`, `jtrrouter`, and `netconvert` on `PATH`, with `SUMO_HOME` pointing to the installation. Real-Twin can check for SUMO and, when requested, install a SUMO version.
-- Windows, PTV Vissim with a valid COM license, and `pywin32` in the Real-Twin Python environment for the Vissim tutorial.
-- Aimsun Next, a valid license, and a compatible Aimsun Python installation for the Aimsun tutorial. Real-Twin cannot replace the Aimsun license or model files.
+### 2. Check your tools
 
-### Install from the repository
+Copy each line into PowerShell and press **Enter**. Wait for each command to finish.
 
-Open a terminal at the repository root (`Real-Twin`) and run:
+```powershell
+python --version
+Get-Command sumo, netconvert, jtrrouter
+```
 
-```text
+Look for a Python version and **three programs**. SUMO runs traffic, `netconvert` prepares the roads and `jtrrouter` creates routes for the vehicles. If a command fails, [check the setup tips](#if-something-goes-wrong) before continuing.
+
+### 3. Install Real-Twin once
+
+These commands create a private Python folder named `.venv` for this project and install Real-Twin there. Copy the final dot too. It tells Python to install the project in the current folder.
+
+```powershell
 python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e .
 ```
 
-Activate the environment:
+If you already use a Python environment for this project, activate it, run `python -m pip install -e .` and use `python` in place of `.\.venv\Scripts\python.exe` throughout the guide.
 
-```text
-# Windows PowerShell
-.venv\Scripts\Activate.ps1
+## Run the example
 
-# Windows Command Prompt
-.venv\Scripts\activate.bat
+Leave all the settings as they are. Run the [SUMO example](tutorial_realtwin_SUMO.py) from the same window.
 
+```powershell
+.\.venv\Scripts\python.exe tutorials\tutorial_realtwin_SUMO.py
 ```
 
-Install Real-Twin and its dependencies:
+If you prefer an editor, select `.venv\Scripts\python.exe` as your Python interpreter, open `tutorial_realtwin_SUMO.py` and click **Run**. You only need to run it once.
 
-```text
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-python -m pip install -e .
+SUMO prints results in the terminal. A pause while it simulates traffic is normal. If you see a request to update `MatchupTable.xlsx`, let the script continue. The example includes a completed workbook.
+
+### Did it work?
+
+Look for **`Requested vehicle entries: 4,061`** and **`SUMO finished`**. The script saves the totals in `tutorials/output/SUMO/statistics.xml`. Here is one run with SUMO 1.21.0.
+
+| What the script prints | Example | What it means |
+| --- | ---: | --- |
+| Entered the roads | 4,061 | These vehicles made it onto the map. |
+| Finished their trips | 3,942 | These vehicles reached the end of their routes by 9 a.m. |
+| Still on the road | 119 | These vehicles entered but had more driving to do. |
+| Still waiting to enter | 0 | No vehicles were waiting outside the map at 9 a.m. |
+
+The clock stops at 9 a.m. even if someone started driving at 8:59. In this run, **3,942 + 119 = 4,061**. Finished trips can vary with your SUMO version.
+
+### Watch the traffic
+
+Open `tutorials/output/SUMO/chatt.sumocfg` in SUMO-GUI, or run the command below. If the clock is paused, press the play button.
+
+```powershell
+sumo-gui -c tutorials/output/SUMO/chatt.sumocfg
 ```
 
-You can also install the published package with `python -m pip install realtwin`, but the tutorial scripts and example datasets are available in the repository checkout.
+**Your first run is complete.** Read `tutorials/output/SUMO/README.md` for a guide to the files. Copy the whole `SUMO` folder before rerunning if you want to keep these results.
 
-The current scenario scripts select Bayesian optimization (`BO`). Install its optional dependencies in the environment that runs Real-Twin:
+## If something goes wrong
 
-```text
-python -m pip install -e ".[bo]"
+| What you see | What to do |
+| --- | --- |
+| Python cannot find the script or `pyproject.toml` | Run `Get-Location`. Open PowerShell again in the folder that contains both `datasets` and `tutorials`. |
+| PowerShell cannot find `python` | Install Python 3.10 or newer, then open a new PowerShell window and try `python --version`. |
+| PowerShell cannot find a SUMO program | Find the `bin` folder containing `sumo.exe` in your SUMO installation. Add that folder to your Windows user `Path`, the list of folders Windows searches for programs. Open a new PowerShell window and repeat step 2. |
+| `No module named ...` or the `.venv` command fails | Repeat step 3 in the project folder. Use the same Python program for installation and the tutorial. In an editor, select `.venv\Scripts\python.exe`. |
+| `Flow ... has no instances` | Some entry roads have zero vehicles in a time period. SUMO skips them. For this example, check that the run reaches `SUMO finished`. |
+| You cannot find `ConcreteScenario` | Saving the shared data is optional. See [Save your scenario](#save-your-scenario). |
+| A saved folder is missing or a file has changed | Check `SCENARIO_DIR` and copy the entire saved folder again. To start fresh with the example, set `LOAD_SCENARIO = False`. |
+
+## What would you like to do next?
+
+- [See how a right turn becomes a percentage](#check-one-movement)
+- [Save the roads, traffic counts and lights for another simulator](#save-your-scenario)
+- [Try Aimsun Next](#aimsun-next) or [PTV Vissim](#ptv-vissim)
+- [Work through the example one step at a time in a notebook](#use-a-notebook)
+- [Use your own data](#use-your-own-data) or [adjust the model to measured travel times](#optional-calibration)
+- [Try a mix of human-driven and automated vehicles](#autonomous-vehicle-experiment)
+
+## How matching works
+
+The [settings file](realtwin_config.yaml) points to four sources in [datasets/example1](../datasets/example1). The scripts copy the files they need into `tutorials/output/` so you can repeat the exercise with the original data.
+
+| Source | Question it answers |
+| --- | --- |
+| `updated.net.xml` | Where are the roads and lanes? Which turns can a driver make? |
+| `Traffic/` | How many vehicles did the cameras count in each 15-minute period? |
+| `Control/Synchro_signal.csv` | When do the traffic lights let drivers move? |
+| `MatchupTable_updated.xlsx` | Which road and turn go with each camera count and traffic light? |
+
+The workbook connects the other three sources. This is **matching**. All three tutorials use SUMO tools during this step because the spreadsheet uses the road numbers in the SUMO map.
+
+You may see two workbooks in `tutorials/output/inputs/`. Real-Twin creates `MatchupTable.xlsx` from the road map. Real-Twin uses the completed `MatchupTable_updated.xlsx` for matching when it exists. In that case, editing the first file alone will have no effect.
+
+## Check one movement
+
+A **movement** is one way through an intersection. For example, a driver arrives at intersection 12 on road `-309` and turns right onto road `-293`. Real-Twin labels that turn `12/-309/-293`. Keep the minus signs when you search for it.
+
+From 8 to 8:15 a.m., **9 vehicles** entered on that road and **5 turned right**.
+
+- The right-turn share is 5 divided by 9, or **55.56%**. It tells the simulator how likely a driver is to turn right.
+- An hourly rate of **36 vehicles per hour** describes the same 9 vehicles in 15 minutes. There are four quarter hours in an hour.
+
+To see the original numbers, [save your scenario](#save-your-scenario) and open the following files in `ConcreteScenario/`. In the first period, `IntervalStart` is `28800` because 8 a.m. is 28,800 seconds after midnight.
+
+| File | What to look for |
+| --- | --- |
+| `Demand/inflow.csv` | Road `-309` has `EntryCount` of 9 and `FlowRate` of 36. |
+| `Demand/observation.csv` | Turn `12/-309/-293` has `Count` of 5. |
+| `Demand/turning_ratio.csv` | `TurnRatio` is about 0.556. SUMO uses this fraction. Aimsun uses 55.56%. |
+| `Signal/movement_control.csv` | In phase 1 the turn is protected. In phase 8 it is permitted, so the driver must yield to conflicting traffic. |
+
+**Missing measurements matter.** The example has 104 movements. For 24 of them, the model has no measured turning share. Real-Twin normally divides traffic equally among ordinary exits on an unmeasured approach. In Vissim, the available lane can limit that choice. In this example, four roads in `Demand/inflow.csv` have `NeedCalibration = Y`. They start at zero entries because counts are missing. Drivers may still use those roads in real life.
+
+## Save your scenario
+
+Real-Twin calls the combined roads, traffic counts and light timings a **concrete scenario**. During the first run, it uses these data directly. You can save them once and give the same data to another simulator.
+
+1. Open [tutorial_realtwin_SUMO.py](tutorial_realtwin_SUMO.py) in a text editor.
+2. Find the lines near the top with these three names. Change them to the values below and **save the file**.
+
+   ```python
+   LOAD_SCENARIO = False
+   SAVE_SCENARIO = True
+   RUN_SUMO = False
+   ```
+
+3. Run the [same SUMO command](#run-the-example) again. This prepares the files without running another hour of traffic.
+4. Open `tutorials/output/ConcreteScenario/README.md`. It explains your saved files and how Real-Twin built them.
+
+Keep the entire `ConcreteScenario` folder together. `Network/` contains the roads, `Demand/` contains the traffic counts and turns, and `Signal/` contains the traffic light plans. The two files `scenario.json` and `validation_report.json` list the contents and the checks Real-Twin performed.
+
+## Replay a saved directory
+
+In the script for the simulator you want to use, set `LOAD_SCENARIO = True` and `SAVE_SCENARIO = False`. Save the script and run it. To simulate in SUMO again, also set `RUN_SUMO = True`.
+
+Real-Twin now reads `SCENARIO_DIR`. It skips the original settings file, workbooks, `Traffic/` and `Control/`. If you moved the folder, change `SCENARIO_DIR` to the folder that directly contains `scenario.json`. Keep `Network/source.xodr` with it for Aimsun and Vissim.
+
+**Changed the original counts or map?** Set `LOAD_SCENARIO = False` to read your changes. Set `SAVE_SCENARIO = True` if you want to update the saved copy too.
+
+## Aimsun Next
+
+**To try it without a license**, open [tutorial_realtwin_Aimsun.py](tutorial_realtwin_Aimsun.py), set `RUN_NATIVE = False` and save. If you already saved a scenario, set `LOAD_SCENARIO = True` to reuse it. Otherwise the script builds the example for you.
+
+```powershell
+.\.venv\Scripts\python.exe tutorials\tutorial_realtwin_Aimsun.py
 ```
 
-For a published release containing BO, use `python -m pip install "realtwin[bo]"`. Genetic algorithm (GA), simulated annealing (SA), and tabu search (TS) do not require this extra. On Windows, install the Vissim COM dependency separately:
+Open `tutorials/output/AIMSUN/README.md`. Keep these four files together.
 
-```text
-python -m pip install pywin32
+- `scenario.json` gives Aimsun the input traffic and signal settings.
+- `chatt.xodr` contains the roads.
+- `road_mapping.csv` connects the old and new road numbers.
+- `import_scenario.py` tells Aimsun how to build the model.
+
+**With an Aimsun license**, set `RUN_NATIVE = True` in the script and run the same command. It builds and runs the model. Open `AIMSUN/chatt.ang` in Aimsun Next. The [Aimsun notebook](tutorial_realtwin_Aimsun.ipynb) starts with the license-free steps.
+
+If the script cannot find Aimsun, set `ACONSOLE_PATH` to the location of `aconsole.exe`. If it needs an empty model, set `TEMPLATE_PATH` to an empty `.ang` file that includes the vehicle type `Car`. For an import error, check `AIMSUN/console.log`.
+
+## PTV Vissim
+
+You need Windows and a Vissim license that lets Python control the program through COM. This applies even if you only want to create the model.
+
+1. Save your work and close any open Vissim windows.
+2. Open [tutorial_realtwin_Vissim.py](tutorial_realtwin_Vissim.py). To reuse saved data, set `LOAD_SCENARIO = True`. To create the model without running traffic, set `RUN_SIMULATION = False`. Save any changes.
+3. Install the Python connection to Vissim once, then run the script.
+
+   ```powershell
+   .\.venv\Scripts\python.exe -m pip install pywin32
+   .\.venv\Scripts\python.exe tutorials\tutorial_realtwin_Vissim.py
+   ```
+
+Open `tutorials/output/VISSIM/chatt_demand_signals.inpx` in Vissim. Keep the `.prbc` files beside it so the traffic lights work. During a full run, look for `Completed Vissim runs` in PowerShell. Leave `VISSIM_PROGID` alone unless you need to choose a specific Vissim version.
+
+### Compare the same hour
+
+Each program should get the same requested entries for the example. Check these before comparing how many trips finished.
+
+| 8:00–8:15 | 8:15–8:30 | 8:30–8:45 | 8:45–9:00 | Total |
+| ---: | ---: | ---: | ---: | ---: |
+| 965 | 975 | 1,030 | 1,091 | **4,061** |
+
+SUMO and Vissim use entry counts for each period. Aimsun stores hourly rates, so divide them by four to get a 15-minute count. Different choices about gaps, lane changes and traffic lights can lead to different numbers of completed trips.
+
+## Use a notebook
+
+A notebook puts instructions, Python code and results on the same page. Install Jupyter once and start it from your project folder.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install notebook
+.\.venv\Scripts\python.exe -m jupyter notebook
 ```
 
-For the optional SUMO notebook, install Jupyter as well:
+In Jupyter, open the `tutorials` folder. Choose [the SUMO notebook](tutorial_realtwin_SUMO.ipynb) to follow one turn through the model or [the Aimsun notebook](tutorial_realtwin_Aimsun.ipynb) to check the planned traffic without a license. Select the first box of code, press **Shift + Enter** and wait for it to finish. Continue down the page in order. If you restart the notebook, run the boxes from the top again.
 
-```text
-python -m pip install notebook
-```
+## Use your own data
 
-## Run the core SUMO workflow
+Start with a copy of [realtwin_config.yaml](realtwin_config.yaml). A YAML file is a text file of settings. Keep the spaces at the start of each line so the settings stay in the right groups.
 
-The SUMO example uses [`realtwin_config.yaml`](realtwin_config.yaml) for the `datasets/example1` demand data and imports `datasets/example2/updated.net.xml`. Run it from the repository root:
+1. Put your map, `Traffic/` folder, `Control/` folder and reviewed `MatchupTable_updated.xlsx` together in a new project folder. Each row in the workbook needs to refer to roads and observations at the same site.
+2. In your copy of the settings, change `input_dir` to that folder, choose a short `NetworkName` and set the start and end times to match the counts. Check `Traffic` and `Control` against your data.
+3. In a copy of the tutorial script inside `tutorials/`, change `CONFIG_FILE` to your settings file and `SUMO_NET` to your map. Choose a **new `OUTPUT_DIR`** for each site. This keeps earlier results and working copies separate.
+4. Set `LOAD_SCENARIO = False` and `SAVE_SCENARIO = True`. Run your copy, then check one known turn in the saved files before comparing simulators.
 
-```text
-python tutorials/tutorial_realtwin_SUMO.py
-```
+If you need to create the workbook first, follow the [input preparation guide](../docs/source/pages/realtwin_prepare.rst). The example scripts expect a completed workbook before they start.
 
-The script performs these operations:
-
-```python
-import realtwin as rt
-
-twin = rt.RealTwinSUMO(
-    input_config_file="./tutorials/realtwin_config.yaml",
-    verbose=True,
-)
-twin.env_setup()  # Defaults to SUMO.
-twin.generate_inputs(incl_sumo_net="./datasets/example2/updated.net.xml")
-twin.generate_abstract_scenario()
-twin.generate_concrete_scenario()
-twin.prepare_simulation()
-sel_behavior_routes = {
-    "route_1": {
-        "time": 100,
-        "route_list": ["-90", "-96", "-103", "-105", "-106", "-99", "-94"],
-    },
-    "route_2": {
-        "time": 150,
-        "route_list": ["-97", "-95", "-100", "-107", "-104", "-102", "-93"],
-    },
-}
-twin.calibrate(
-    sel_algo={"turn_inflow": "BO", "behavior": "BO"},
-    sel_behavior_routes=sel_behavior_routes,
-)
-```
-
-The route IDs and travel times in this snippet match the script's example inputs. Replace them with routes and observed travel times in seconds for your network. The checked-in YAML enables behavior calibration and disables turn/inflow calibration, so only behavior runs even though the script selects algorithms for both stages.
-
-The example script also calls `post_process()` and `visualize()`. Those stages are still marked as ongoing in the example and may require additional result-specific options.
-
-### What to do when the script pauses
-
-`generate_inputs()` creates or refreshes the input folders and generates `datasets/example1/MatchupTable.xlsx`. Before continuing:
-
-1. Put traffic-demand turn-movement files in `datasets/example1/Traffic/`.
-2. If external control loading is enabled, put the Synchro UTDF signal CSV in `datasets/example1/Control/`. Prepare it before starting the script to avoid automatic disabling when the folder is empty.
-3. Open `datasets/example1/MatchupTable.xlsx` and fill in the demand filenames and required mapping values. Fill in control references only when external control is enabled.
-4. Save the table, then press Enter in the terminal.
-5. When asked again during abstract-scenario generation, check that the demand movements and any enabled signal movements match the network bearings, then continue.
-
-The configuration file contains the network name, vertices, input/output directories, simulation time window, calibration targets, and algorithm settings. Change those values for a different dataset. `NetworkName` should not contain spaces.
-
-## Optional external signal-control data
-
-All three scenario classes support demand generation without external signal CSVs. Set `is_control_data: false` in the corresponding simulator section of your existing YAML configuration:
+If you only have traffic counts, change the existing `SUMO:` section in your settings file as shown below. SUMO keeps the traffic lights already in its map. Aimsun and Vissim receive no external signal plans.
 
 ```yaml
 SUMO:
     is_control_data: false
-VISSIM:
-    is_control_data: false
-AIMSUN:
-    is_control_data: false
 ```
 
-Keep the other simulator settings, including Aimsun model/executable paths. Omitting the flag keeps external control loading enabled when data is available; an explicit `false` skips it even when CSVs are present. Traffic data and the simulator's matchup table remain required.
+<details>
+<summary>Optional Python example for reusing a saved scenario</summary>
 
-| Simulator | Control folder | Automatic disabling | Behavior with external control disabled |
-| --------- | -------------- | ------------------- | --------------------------------------- |
-| SUMO | `<input_dir>/Control` | `generate_inputs()` finds a missing or empty folder. | Skip Synchro loading, signal ID reassignment, and external signal import; preserve the source network's existing signals. |
-| Vissim | `<input_dir>/Control` | Input, abstract, or concrete generation finds no signal CSV files. | Skip signal-column derivation and signal loading; simulation and calibration use `<NetworkName>_demand.inpx`. |
-| Aimsun | `Control` beside `AIMSUN.model_fname` | Input, abstract, or concrete generation finds no signal CSV files. | Skip detector/signal/control-plan creation; prepare the scenario without assigning the RealTwin master control plan. Existing model control objects remain unchanged. |
-
-Automatic disabling updates the live `twin.input_config`. Adding CSVs afterwards does not re-enable it. For example, when adding Vissim control data during an interactive workflow:
-
-```python
-twin.input_config["VISSIM"]["is_control_data"] = True
-twin.generate_abstract_scenario()
-twin.generate_concrete_scenario()
-twin.prepare_simulation()
-```
-
-Use `"SUMO"` or `"AIMSUN"` for the other classes, and complete the control references in their matchup tables before regenerating. SUMO's current prompts may still mention control data even when its flag is false; only demand preparation is required in that mode.
-
-## SUMO tutorial
-
-Use the SUMO script when you want a repeatable run:
-
-```text
-python tutorials/tutorial_realtwin_SUMO.py
-```
-
-Use the notebook when you want to inspect each stage interactively:
-
-```text
-python -m jupyter notebook tutorials/tutorial_realtwin_SUMO.ipynb
-```
-
-The SUMO workflow uses the same input conventions as the general example. A SUMO network can be supplied through `generate_inputs(incl_sumo_net="path/to/network.net.xml")`. If that argument is omitted, Real-Twin creates a network from the vertices in the YAML configuration.
-
-To check or select a SUMO installation explicitly:
-
-```python
-twin.env_setup(sel_sim=["SUMO"])
-
-# Search additional directories for SUMO executables.
-twin.env_setup(sel_sim=["SUMO"], sel_dir=[r"C:\path\to\SUMO\bin"])
-
-# Require a particular SUMO version. Installation may be attempted if it is missing.
-twin.env_setup(
-    sel_sim=["SUMO"],
-    strict_sumo_version="1.21.0",
-)
-```
-
-SUMO input generation keeps the supplied network in `<output_dir>/OpenDrive/<NetworkName>.net.xml` and exports a separate `.xodr`. Simulation preparation uses the SUMO network in `<output_dir>/SUMO/` without rebuilding it through an OpenDRIVE round trip. Matchup tables and route definitions retain exact edge IDs, including leading `-` characters and underscores; keep those IDs when entering your observations.
-
-For a deliberate conversion, use separate output paths:
-
-```python
-from realtwin.rt_sumo.xodr_sumo import xodr_from_net_xml, xodr_to_net_xml
-
-xodr_from_net_xml("source.net.xml", "export.xodr")
-xodr_to_net_xml("export.xodr", "converted.net.xml")
-```
-
-Both helpers require `netconvert` and importable `sumolib`. Real-Twin's OpenDRIVE export stores source identities and signal metadata for reverse conversion. Native conversion can change geometry/internal topology, and split roads retain generated segment IDs; an arbitrary OpenDRIVE file without that metadata cannot restore the original SUMO identities.
-
-## Vissim tutorial
-
-Run the Vissim script from the repository root after installing SUMO's conversion tools, Vissim, and `pywin32`:
-
-```text
-python tutorials/tutorial_realtwin_Vissim.py
-```
-
-The workflow uses the native Vissim class:
+After [saving the example](#save-your-scenario), run this Python code from the project folder. It prepares SUMO and Aimsun files under `tutorials/output/replay/` without starting either simulation. Both calls use the same saved data.
 
 ```python
 import realtwin as rt
 
-twin = rt.RealTwinVISSIM(
-    input_config_file="./tutorials/realtwin_config.yaml",
-    verbose=True,
+scenario = rt.ConcreteScenario.load(
+    "tutorials/output/ConcreteScenario", output_dir="tutorials/output/replay"
 )
-twin.env_setup(sel_sim=["VISSIM"])
-twin.generate_inputs(incl_sumo_net="./datasets/example2/updated.net.xml")
-
-# Complete the generated Vissim matchup table at the preparation prompt.
-twin.generate_abstract_scenario()
-twin.generate_concrete_scenario()
-twin.prepare_simulation()
-twin.calibrate(sel_algo={"turn_inflow": "BO", "behavior": "BO"})
+settings = dict(start_time=28800, end_time=32400, seed=812, step_length=0.1)
+prep = rt.SimPrep()
+prep.create_sumo_sim(scenario, **settings)
+job = prep.create_aimsun_sim(scenario, run_native=False, **settings)
+print(job)
 ```
 
-`generate_inputs()` converts the selected SUMO network to OpenDRIVE, imports it into Vissim, and exports native link, movement, and junction tables under `<output_dir>/VISSIM/`. Its `incl_sumo_net` argument takes precedence over `VISSIM.sumo_xml_file` for this non-demo example. If you omit the argument, update `VISSIM.sumo_xml_file` to a valid network path; the checked-in value is machine-specific.
+For only the first 15 minutes, change `end_time` to `29700`. You can also call `prep.create_vissim_sim(scenario, **settings)` with a licensed copy of Vissim. The [scenario generation guide](../docs/source/pages/realtwin_generation.rst) shows the matching calls and other ways to save or load the data.
 
-### Prepare the Vissim matchup table
+</details>
 
-1. Put GridSmart turning-count workbooks in `<input_dir>/Traffic/` and, when enabled, Synchro signal CSVs in `<input_dir>/Control/` before running the script.
-2. Edit `<output_dir>/VISSIM/MatchupTable.xlsx` (`datasets/example1/output/VISSIM/MatchupTable.xlsx` with the current configuration).
-3. Use `<NetworkName>_junctions.csv` to identify each surveyed junction. Fill in `File_GridSmart` and, when control is enabled, `File_Synchro` and `IntersectionID_Synchro`.
-4. Keep the generated `FromLinkNo_Vissim`, `ToLinkNo_Vissim`, and `InternalLinks_Vissim` values. Save and close the workbook, then continue. Abstract generation derives the remaining demand/signal fields.
+## Optional calibration
 
-A SUMO workbook cannot replace the native Vissim table. To copy its observation references through the exported junction mapping, run stage 2 as a package module:
+**Calibration** means adjusting the model to match real measurements. Skip this until you have measured travel times.
 
-```text
-python -m realtwin.rt_vissim.02_matchup_table --movements datasets/example1/output/VISSIM/chatt_movements.csv --outdir datasets/example1/output/VISSIM --traffic-dir datasets/example1/Traffic --control-dir datasets/example1/Control --seed-from datasets/example1/MatchupTable.xlsx
+For example, time a trip between two intersections. Compare it with the same trip in SUMO. The script contains example times of 100 and 150 seconds. Replace them with measured seconds for the listed routes. If you change the routes, use the exact road numbers from your map, including any minus signs.
+
+The SUMO example can try different driving settings automatically. Install the extra tools for this search first.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -e ".[bo]"
 ```
 
-Append `--no-control` for demand-only preparation. A table with missing native link numbers or movement IDs from another network is rejected. Back up that table before using `--regenerate`, then seed or enter its observation references again. Use package-module commands (`python -m realtwin.rt_vissim.<stage>`) for standalone stages so imports resolve correctly.
+Set `SUMO_HOME` to the folder that contains SUMO's `bin` and `tools` folders. Use `LOAD_SCENARIO = False` and `RUN_CALIBRATION = True` in the SUMO script. The example adjusts driving behavior and leaves entry counts unchanged. For other settings, see the [calibration guide](../README.md#bayesian-optimization-for-calibration).
 
-Concrete generation writes `<NetworkName>_demand.inpx` and, with control enabled, `<NetworkName>_demand_signals.inpx`. `prepare_simulation()` runs the appropriate network for 900 seconds. This short run is separate from the YAML calibration window, currently 08:00–09:00.
+For Vissim, the [sample travel time](../datasets/example1/output/VISSIM/behavior_reference/Shallowford_WB_baseline.json) comes from a previous simulation. Use your own route, measurement positions and observed time for a real study.
 
-### Vissim calibration inputs and results
+## Autonomous-vehicle experiment
 
-Turn/inflow calibration uses the native matchup table and observed counts covering the complete calibration window. Mark junctions to adjust with `Need calibration? = Y` and enable `Calibration.turn_inflow.is_calibration`.
+This separate example opens SUMO-GUI and uses [its own map and counts](../datasets/autonomous_veh). It mixes human-driven vehicles (40%), automated vehicles (30%) and connected automated vehicles (30%).
 
-Behavior calibration requires native Vissim parameter ranges, driving-behavior IDs, and routes as `[name, start_link, end_link, observed_seconds]`. The current YAML places these settings under `Calibration.behavior.vissim`: Wiedemann 74 behavior ID 1, `W74ax`/`W74bxAdd` ranges, seed 42, and route `Shallowford_WB_9_to_15` from link 9 to link 15. Its markers are 0.0 and 0.5 metres along those links, and its calibration step is 0.1 seconds for the example's 10/s controller.
+**Start with one minute.** In [realtwin_av_config.yaml](realtwin_av_config.yaml), change `sim_time: 3600` to `sim_time: 60` and save the file. Each run replaces `tutorials/output/AV/output_AV/`. Copy any files you want to keep first.
 
-The route's 39.198670-second target comes from a simulated baseline, with provenance in [`Shallowford_WB_baseline.json`](../datasets/example1/output/VISSIM/behavior_reference/Shallowford_WB_baseline.json). Replace the target, native IDs, marker locations, ranges, and `reference_source` metadata as appropriate for your model and field observations. Calling `calibrate()` without `sel_behavior_routes` uses the configured route; passing routes explicitly takes precedence.
-
-When both stages are enabled, behavior uses the demand stage's saved network. The prepared source network is preserved. Demand calibration writes `<source_stem>_calibrated_<algo>.inpx`; behavior writes `<source_stem>_behavior_<algo>.inpx`, together with history/measurement CSVs and summary JSONs. BO also exports `vissim_bayesopt_*` CSVs and convergence plots in `<calibrated_stem>_bo_result/`. Missing completed route measurements can cause calibration to fail before saving a model.
-
-## Aimsun tutorial
-
-Aimsun uses a separate class and configuration because it imports and drives an Aimsun model. Start with:
-
-```text
-python tutorials/tutorial_realtwin_Aimsun.py
+```powershell
+.\.venv\Scripts\python.exe tutorials\tutorial_autonomous_vehicle.py
 ```
 
-Before running it, edit the `AIMSUN` section of [`realtwin_config.yaml`](realtwin_config.yaml):
-
-- `model_fname`: the absolute path to the `.ang` Aimsun model.
-- `model_xdor`: the path to the model's OpenDRIVE file, when required by the model.
-- `site_packages`: the site-packages directory for the Python version used by Aimsun.
-- `aimsun_exe_path`: the full path to the licensed Aimsun console executable, such as `C:\Program Files\Aimsun\Aimsun Next 23\aconsole.exe`. `sel_dir` can help discover the installation, but the version check and subsequent stages use this configured path.
-
-The Aimsun model and OpenDRIVE paths in the checked-in configuration are machine-specific examples. They must be replaced on another computer. Aimsun Next 23, for example, uses Python 3.10; install packages such as `numpy`, `pandas`, `openpyxl`, and `xlrd` into the site-packages directory used by that Aimsun installation.
-
-The checked-in script currently calls `env_setup()` and BO calibration on an already prepared model. Its input, abstract, concrete, and simulation-preparation calls are commented out. For a new model, enable those calls in the script or run the following sequence interactively before calibration:
-
-```python
-import realtwin as rt
-
-twin = rt.RealTwinAimsun(
-    input_config_file="./tutorials/realtwin_config.yaml",
-    verbose=True,
-)
-twin.env_setup(sel_sim=["AIMSUN"])
-twin.generate_inputs()
-twin.generate_abstract_scenario()
-twin.generate_concrete_scenario()
-twin.prepare_simulation()
-```
-
-`generate_inputs()` opens the configured Aimsun model, creates `Control/` and `Traffic/` folders beside it, and generates `MatchupTable.xlsx` there. Enter the traffic workbook for each surveyed native node and add Synchro file/intersection references when control is enabled. Prepare signal CSVs before input generation or re-enable the live flag afterwards as described above. The integration pauses for manual preparation and movement checks. Work on a copy of your `.ang` model because preparation stages save changes to it.
-
-`prepare_simulation()` creates the RealTwin scenario, experiment, and replication and configures SQLite output. Aimsun calibration requires a prepared model with a replication and SQLite output. The script passes this behavior route:
-
-```python
-twin.calibrate(
-    sel_algo={"turn_inflow": "BO", "behavior": "BO"},
-    sel_behavior_routes=[("Subpath1", 2071, 2092, 60.0)],
-)
-```
-
-Routes are `(name, start_section_id, end_section_id, observed_seconds)` tuples. Replace the example section IDs and 60-second target with your own observations, or configure routes under `Calibration.behavior.sel_behavior_routes`. They are required only when behavior calibration is enabled. A behavior-only run uses demand already in the model. Aimsun BO outputs go to `turn_inflow_bo_result/` or `behavior_bo_result/` beside the `.ang` model, with `aimsun_bayesopt_*` CSVs and convergence plots. Post-processing and visualization remain commented out in the script.
-
-## Calibration settings shared by the scenario tutorials
-
-SUMO, Vissim, and Aimsun support `GA` (genetic algorithm, the default), `SA` (simulated annealing), `TS` (tabu search), and `BO` (Bayesian optimization). Select an algorithm through `sel_algo`; stage switches in the existing YAML independently determine what runs:
-
-```yaml
-Calibration:
-    turn_inflow:
-        is_calibration: false
-    behavior:
-        is_calibration: true
-```
-
-This is the current tutorial's behavior-only selection. Keep the remaining calibration settings when editing these flags. Reverse the flags for turn/inflow only or set both to `true` to run both stages. Disabled stages may be omitted from `sel_algo`; if both are disabled, `calibrate()` returns `False` without running an optimizer.
-
-For a prepared Vissim `twin` with behavior enabled and routes configured in the YAML, a smaller BO search can be selected with:
-
-```python
-twin.calibrate(
-    sel_algo={"behavior": "BO"},
-    update_behavior_algo={"bo_config": {"max_evaluations": 30}},
-)
-```
-
-SUMO and Aimsun accept the same `update_behavior_algo` override; retain their `sel_behavior_routes` argument when supplying observations in Python. Aimsun can instead read routes from the YAML. The current `Calibration.bo_config` uses `kernel_type: RBF`, `target: 0`, `tolerance: 3`, `random_points: 4000`, `max_evaluations: 100`, `total_run: 1`, and `seed: 812`. The candidate pool must contain at least `max_evaluations` points, and the evaluation budget includes initialization. BO can stop early when fitness reaches `target + tolerance`. SUMO/Aimsun apply the best candidate in an additional simulation outside the search budget.
-
-Calibration start/end values are seconds after midnight; the current window is 28800–32400 (08:00–09:00). SUMO's no-argument `prepare_simulation()` defaults to 08:00–10:00. To prepare the same window as calibration, pass `start_time=28800, end_time=32400` explicitly. For objective definitions and further optimizer settings, see the [README calibration guide](../README.md#bayesian-optimization-for-calibration).
-
-## Autonomous-vehicle tutorial
-
-The AV example runs a SUMO simulation using vehicle-type penetration rates and car-following/lane-changing parameters. It uses the files in `datasets/autonomous_veh`:
-
-- `chatt.net.xml`: SUMO network.
-- `chatt.flow.xml`: traffic flow input.
-- `chatt.turn.xml`: turn input.
-- [`realtwin_av_config.yaml`](realtwin_av_config.yaml): example AV configuration.
-
-Run it from Python:
-
-```python
-import realtwin as rt
-
-sim = rt.SimAV(
-    path_config="./tutorials/realtwin_av_config.yaml",
-    verbose=True,
-)
-sim.run_simulation()
-```
-
-The configuration controls `veh_types`, their `pct_penetration`, the SUMO car-following and lane-changing models, and the simulation duration. The penetration percentages must add up to 100. Results and generated SUMO files are placed in `datasets/autonomous_veh/output_AV/`.
-
-To create a starter AV configuration instead of using the checked-in example:
-
-```python
-import realtwin as rt
-
-rt.prepare_av_configs(dest_dir=".")
-```
-
-Edit the generated `config_av.yaml`, especially the input filenames and vehicle parameters, before passing it to `SimAV`.
-
-## Virtual environment helpers
-
-Real-Twin also exposes helpers for creating and deleting a project virtual environment:
-
-```python
-import realtwin as rt
-
-rt.venv_create(venv_name="venv_rt", venv_dir="")
-rt.venv_delete(venv_name="venv_rt", venv_dir="")
-```
-
-In most cases, the standard `python -m venv .venv` commands in the installation section are easier to inspect and activate manually.
-
-## Common problems
-
-- **`ModuleNotFoundError`**: activate the intended virtual environment and install `requirements.txt`.
-- **SUMO is not found**: install SUMO, add its `bin` directory with `sel_dir`, or use `strict_sumo_version`.
-- **BO dependency errors**: install the `bo` extra in the environment running Real-Twin, or select GA, SA, or TS.
-- **The script stops for input**: this is expected. Complete the traffic and matchup-table preparation, plus control references when enabled. Vissim's workbook is under `<output_dir>/VISSIM`; Aimsun's is beside the model.
-- **Signal data is skipped after adding CSVs**: reset the simulator's live `is_control_data` flag to `True`, update the matchup references, and regenerate abstract/concrete scenarios and simulation preparation.
-- **Vissim COM errors**: verify Windows, `pywin32`, and a valid Vissim COM license. `VISSIM.progid` can select a specific installed COM version for calibration.
-- **Vissim rejects the matchup table**: preserve a backup, regenerate from the current native movement table, and seed or enter references again. Keep native link IDs.
-- **Calibration does not run the selected stage**: check its `is_calibration` flag. Algorithm selection alone does not enable a stage. Aimsun behavior also needs routes with observed times; Vissim behavior needs native ranges and driving-behavior IDs.
-- **Aimsun cannot be found**: verify that `aconsole.exe` is installed, licensed, and discoverable, and update `AIMSUN.aimsun_exe_path` to its full path.
-- **Aimsun Python import errors**: use the Python version expected by the Aimsun release and point `site_packages` to that environment.
-- **Missing network or input files**: check that paths in the YAML file are relative to the repository root or are valid absolute paths.
-
-For API details and additional scenario formats, see the [Real-Twin documentation](https://real-twin.readthedocs.io/en/latest/).
+Watch the vehicles in SUMO-GUI. After the run, find `chatt.sumocfg`, the routes and detector output in `tutorials/output/AV/output_AV/`. To try a different mix, edit `pct_penetration` in the same order as `veh_types`. Keep the total at 100. Set `sim_time` back to `3600` for one hour.

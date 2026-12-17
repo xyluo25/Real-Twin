@@ -1,25 +1,28 @@
+# This file is for tutorial_autonomous_vehicle.py only.
+# Try the example as it is, or set sim_time to 60 for a one-minute test.
+# Each run replaces tutorials/output/AV/output_AV/. Copy any results you want to keep first.
 input:
-  input_dir: datasets\autonomous_veh  # Input directory including SUMO network, route, flow, and turn files.
-  net_file: chatt.net.xml  # SUMO network file name (.net.xml)
-  flow_file: chatt.flow.xml  # SUMO flow file name (.flow.xml)
-  turn_file: chatt.turn.xml  # SUMO turn file name(.turn.xml)
+  input_dir: datasets\autonomous_veh  # This experiment has its own road map and traffic files.
+  net_file: chatt.net.xml  # Roads and traffic lights.
+  flow_file: chatt.flow.xml  # How many vehicles enter.
+  turn_file: chatt.turn.xml  # Where drivers turn.
 
-technology: AV # Could be: 'AV', 'CAV', 'EV' etc.
-veh_types: ['Human', 'AVnormal', "CAV"]  # Could be AVsafe, AVaggressive, CAV, EV etc.
-pct_penetration: [40, 30, 30] # Total of 100% penetration rate, e.g. [70, 30] means 70% Human and 30% AV
+# Read both lists from left to right. Of every 100 vehicles, we expect about
+# 40 human-driven cars, 30 automated cars and 30 connected automated cars.
+technology: AV
+veh_types: ['Human', 'AVnormal', "CAV"]
+pct_penetration: [40, 30, 30]  # One percentage per type. The total must be 100.
 
+car_follow_model: 'Krauss'  # How drivers follow the car in front.
+lane_change_model: 'LC2013'  # How drivers decide when to change lanes.
 
-# Car-following and lane changing: https://sumo.dlr.de/docs/Definition_of_Vehicles%2C_Vehicle_Types%2C_and_Routes.html
-car_follow_model: 'Krauss'  # Car-following model can be 'Krauss', 'IDM', 'W99', 'IDMM', 'ACC'
-lane_change_model: 'LC2013'  # Lane change model can be 'LC2013', 'SL2015', 'DK2008'
+sim_name: "chatt"  # Used in the file name chatt.sumocfg.
+sim_start: 0  # Start at the beginning of this example.
+sim_time: 3600  # Duration in seconds. 3,600 seconds is one hour.
 
-# SUMO Simulation parameters
-sim_name: "chatt"  # Simulation name, used for naming of .sumocfg and output files
-sim_start: 0  # Simulation start time in seconds, default is 0 seconds
-sim_time: 3600  # Simulation time in seconds, default is 3600 seconds (1 hour)
-
-# Default values are following the veh_types order,
-# e.g. if veh_types = ['Human', 'AVnormal'], then the first value in each list corresponds to Human and the second value corresponds to AVnormal.
+# Advanced driving settings. You can leave the rest of this file unchanged.
+# Values follow the order of veh_types above. Distances are in metres and times in seconds.
+# https://sumo.dlr.de/docs/Definition_of_Vehicles%2C_Vehicle_Types%2C_and_Routes.html
 
 Wied99Parameters:
   cc0: [4.92, 3.28]
@@ -70,29 +73,8 @@ LCSumoIDMParameters:
   LcStrategic: [1, 1]
   LcCooperative: [1, 1]
 
-# # Desired Speed Distribution Range for AVs
-# desSpeedParameters:
-#   desiredSpeedDistRange: -1
-
-# Parameters(Unit): Description
-
-# CC0(m):
-#  Standstill distance: The desired gap between two vehicles in a stopped condition.
-# CC1(s):
-#  Time headway/gap. The time headway(gap) a following driver maintains for safety when moving.
-# CC2(m):
-#  Car-following distance/following variation. The variation in following distance.
-# CC3(s):
-#  Threshold for entering following. The point at which a driver begins decelerating after perceiving a slower-moving leader and initiates an unconscious following behavior.
-# CC4(m/s):
-#  Defines negative speed difference during the following process. Low values result in a more sensitive driver reaction to the acceleration or deceleration of the preceding vehicle.
-# CC5(m/s):
-#  Defines positive speed difference during the following process. Enter a positive value for CC5 which corresponds to the negative value of CC4. Low values result in a more sensitive driver reaction to the acceleration or deceleration of the preceding vehicle.
-# CC6(1/(m • s)):
-#  Speed dependency of oscillation. The influence of distance on speed oscillation during following.
-# CC7(m/s2):
-#  Oscillation during acceleration. Actual acceleration during oscillation in unconscious following.
-# CC8(m/s2):
-#  Standstill acceleration. Desired acceleration when starting from a standstill.
-# CC9(m/s2):
-#  Desired acceleration at 80 km/h (limited by maximum acceleration defined within the acceleration curves)
+# The CC settings above describe how a driver follows another car in the
+# Wiedemann 99 model. The example uses Krauss, so you can skip these settings.
+# CC0 and CC1 control the gap at a stop (metres) and while moving (seconds).
+# CC2 to CC7 describe how drivers react as the gap and speed change.
+# CC8 and CC9 describe acceleration from a stop and at 80 km/h (metres per second squared).

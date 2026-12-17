@@ -10,66 +10,122 @@
 # Contact: realtwin@ornl.gov                                                 #
 ##############################################################################
 
-""" Sample script to demonstrate the usage of RealTwin for general traffic simulation."""
+"""Prepare the Shallowford Road example for Aimsun Next.
 
+With a license, run this file as it is. To try the example without Aimsun,
+set RUN_NATIVE to False below and open tutorials/output/AIMSUN/README.md.
+"""
+
+import json
 import os
+import shutil
+import subprocess
 import sys
 from pathlib import Path
-# change the  current working directory to the location of RealTwin package.
-os.chdir(Path(__file__).parents[1].absolute())
-sys.path.append(str(Path(__file__).parents[1].absolute()))
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import realtwin as rt
+from realtwin.rt_aimsun.unified import _console_path
 
-# Please refer to the official documentation for more details on RealTwin preparation before running the simulation
-# # https://real-twin.readthedocs.io/en/latest/index.html
+# The example already includes roads, traffic counts and traffic light timings.
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG_FILE = ROOT / "tutorials/realtwin_config.yaml"
+SUMO_NET = ROOT / "datasets/example1/updated.net.xml"
+OUTPUT_DIR = ROOT / "tutorials/output"
+SCENARIO_DIR = OUTPUT_DIR / "ConcreteScenario"
 
-if __name__ == '__main__':
+# First run? Leave both settings as False. Simulator files are always written.
+LOAD_SCENARIO = False  # True reads a saved folder and skips the original inputs.
+SAVE_SCENARIO = False  # True saves the matched roads, counts and signals for later.
+RUN_NATIVE = True  # False prepares the files without opening Aimsun or using a license.
 
-    # Step 1: Prepare your configuration file (in YAML format)
-    CONFIG_FILE = "./tutorials/realtwin_config.yaml"
+# Leave these alone unless Real-Twin cannot find your Aimsun installation.
+ACONSOLE_PATH: Path | None = None  # Path to aconsole.exe if needed.
+TEMPLATE_PATH: Path | None = None  # Path to an empty .ang model containing the Car vehicle type.
 
-    # Step 2: initialize the realtwin object
-    twin = rt.RealTwinAimsun(input_config_file=CONFIG_FILE, verbose=True)
 
-    # Step 3: check simulator env: if SUMO, VISSIM, Aimsun, etc... are installed
-    twin.env_setup()
+def run_replication(model: Path, aconsole: Path | None = None) -> None:
+    """Ask Aimsun to run the simulation it created for this model."""
+    mapping = json.loads((model.parent / "network_mapping.json").read_text(encoding="utf-8"))
+    replication = str(mapping["replication_id"])
+    print(f"Running Aimsun simulation {replication} in {model}")
+    subprocess.run(
+        [
+            str(_console_path(aconsole)),
+            "--project",
+            str(model),
+            "--command",
+            "execute",
+            "--target",
+            replication,
+        ],
+        cwd=model.parent,
+        check=True,
+    )
 
-    # Step 4: load/generate network, then prepare Matchup Table
-    # twin.generate_inputs()
 
-    # BEFORE step 5, there are three steps to be performed:
-    # 1. Prepare demand data in Traffic beside AIMSUN.model_fname.
-    # 2. Optional: prepare signal data in Control beside AIMSUN.model_fname.
-    #    Set twin.input_config["AIMSUN"]["is_control_data"] = False to skip it.
-    #    Missing signal CSVs disable control automatically; set the flag to True
-    #    after adding them, then regenerate abstract and concrete scenarios.
-    # 3. Manually fill in MatchupTable.xlsx beside AIMSUN.model_fname.
-    # 3.1: As an example, open the aimsun network, double click on the left-most intersection (Shallowford & Amin),
-    #  get its node id, close aimsun! In the MatchupTable.xlsx, find the row with this node id,
-    #  fill in column G of this row with Shallowford+Amin_07112023.xls.
-    #  When control is enabled, fill in column K with Synchro_signal.csv
-    #  and column L with 4. Then save and close.
+def main() -> rt.ConcreteScenario:
+    """Prepare the files for Aimsun and run the model if requested."""
+    if LOAD_SCENARIO:
+        print(f"Reading the saved roads, traffic counts and signals from {SCENARIO_DIR}")
+        scenario = rt.ConcreteScenario.load(SCENARIO_DIR, output_dir=OUTPUT_DIR)
+    else:
+        # The spreadsheet uses road numbers from the SUMO map, even for Aimsun and Vissim.
+        print("Matching roads, traffic counts and traffic lights. The example workbook is already filled in.")
+        if not SUMO_NET.is_file():
+            raise FileNotFoundError(f"Cannot find the road map at {SUMO_NET}. Check SUMO_NET above.")
+        twin = rt.RealTwinSUMO(input_config_file=str(CONFIG_FILE), verbose=True, input_confirm=False)
+        twin.env_setup()
 
-    # Step 5: generate abstract scenario
-    # twin.generate_abstract_scenario()
+        # Work on copies so you can run the example again with the original files.
+        source = Path(twin.input_config["input_dir"])
+        inputs = OUTPUT_DIR / "inputs"
+        inputs.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source / "MatchupTable_updated.xlsx", inputs / "MatchupTable_updated.xlsx")
+        shutil.copytree(source / "Traffic", inputs / "Traffic", dirs_exist_ok=True)
+        if (twin.input_config.get("SUMO") or {}).get("is_control_data", True):
+            shutil.copytree(source / "Control", inputs / "Control", dirs_exist_ok=True)
+        twin.input_config.update(input_dir=str(inputs), output_dir=str(OUTPUT_DIR))
+        twin.generate_inputs(incl_sumo_net=str(SUMO_NET))
 
-    # AFTER step 5, Double-check the Matchup Table in the input directory to ensure it is correct.
+        # Connect each turn to its counts and traffic lights. Save the result only if requested.
+        twin.generate_abstract_scenario()
+        twin.generate_concrete_scenario(save=False)
+        scenario = twin.concrete_scenario
+        if SAVE_SCENARIO:
+            print(f"Saved scenario to {twin.save_concrete_scenario(SCENARIO_DIR)}")
 
-    # Step 6: generate scenarios
-    # twin.generate_concrete_scenario()
+    # Use the hours in the traffic counts. In example1 they cover 8 to 9 a.m.
+    observations = scenario.Demand.Observation
+    if observations.empty:
+        raise ValueError("No traffic counts found. Check that the selected hours match your traffic data.")
+    settings = {
+        "start_time": int(observations.IntervalStart.min()),
+        "end_time": int(observations.IntervalEnd.max()),
+        "seed": 812,  # Use the same starting value for random choices on each run.
+        "step_length": 0.1,  # Advance the simulation by one tenth of a second at a time.
+    }
 
-    # Step 7: simulate the scenario
-    # twin.prepare_simulation()
+    print(f"Requested vehicle entries: {scenario.Demand.Inflow.EntryCount.sum():,}")
+    print("Preparing the files for Aimsun.", flush=True)
+    artifact = rt.SimPrep().create_aimsun_sim(
+        scenario,
+        **settings,
+        run_native=RUN_NATIVE,
+        aconsole=ACONSOLE_PATH,
+        template=TEMPLATE_PATH,
+    )
+    if RUN_NATIVE:
+        run_replication(artifact, ACONSOLE_PATH)
+        print(f"Aimsun finished. Open {artifact} in Aimsun Next.")
+    else:
+        print(f"Aimsun files are ready. Open {artifact} to see the planned traffic and signals.")
+        print("No simulation ran because RUN_NATIVE = False.")
+    print(f"For a guide to these files, open {artifact.parent / 'README.md'}.")
+    return scenario
 
-#     # Step 8: perform calibration, Available algorithms: GA: Genetic Algorithm, SA: Simulated Annealing, TS: Tabu Search, BO: Bayesian Optimization
-    # Calibration.turn_inflow.is_calibration and Calibration.behavior.is_calibration
-    # independently enable stages; sel_algo may omit a disabled stage.
-    sel_behavior_routes = [("Subpath1", 2071, 2092, 60)]
-    twin.calibrate(sel_algo={"turn_inflow": "BO", "behavior": "BO"}, sel_behavior_routes=sel_behavior_routes)
-#
-#     # Step 9 (ongoing): post-process the simulation results
-#     twin.post_process()  # keyword arguments can be passed to specify the post-processing options
-#
-#     # Step 10 (ongoing): visualize the simulation results
-#     twin.visualize()  # keyword arguments can be passed to specify the visualization options
+
+if __name__ == "__main__":
+    os.chdir(ROOT)  # Find the example files even if you started Python in another folder.
+    scenario = main()

@@ -10,64 +10,126 @@
 # Contact: realtwin@ornl.gov                                                 #
 ##############################################################################
 
-""" Sample script to demonstrate the usage of RealTwin for general traffic simulation."""
+"""Run one hour of morning traffic on Shallowford Road with SUMO.
+
+The first run needs no edits. Read the counts at the end of the terminal output.
+Open tutorials/output/SUMO/chatt.sumocfg in SUMO-GUI to watch the traffic.
+"""
 
 import os
+import shutil
+import subprocess
 import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
-# change the  current working directory to the location of RealTwin package.
-os.chdir(Path(__file__).parents[1].absolute())
-sys.path.append(str(Path(__file__).parents[1].absolute()))
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import realtwin as rt
 
-# Please refer to the official documentation for more details on RealTwin preparation before running the simulation
-# # https://real-twin.readthedocs.io/en/latest/index.html
+# The example already includes roads, traffic counts and traffic light timings.
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG_FILE = ROOT / "tutorials/realtwin_config.yaml"
+SUMO_NET = ROOT / "datasets/example1/updated.net.xml"
+OUTPUT_DIR = ROOT / "tutorials/output"
+SCENARIO_DIR = OUTPUT_DIR / "ConcreteScenario"
 
-if __name__ == '__main__':
+# First run? Leave both settings as False. Simulator files are always written.
+LOAD_SCENARIO = False  # True reads a saved folder and skips the original inputs.
+SAVE_SCENARIO = False  # True saves the matched roads, counts and signals for later.
+RUN_SUMO = True  # False creates the SUMO files and stops before the simulation.
+RUN_CALIBRATION = False  # Leave off until you have measured travel times. See tutorial_realtwin.md.
 
-    # Step 1: Prepare your configuration file (in YAML format)
-    CONFIG_FILE = "./tutorials/realtwin_config.yaml"
 
-    # Step 2: initialize the realtwin object
-    twin = rt.RealTwinSUMO(input_config_file=CONFIG_FILE, verbose=True)
+def main() -> rt.ConcreteScenario:
+    """Create the SUMO files, then run the steps you chose above."""
+    if LOAD_SCENARIO and RUN_CALIBRATION:
+        raise ValueError("Set LOAD_SCENARIO = False to calibrate the original project.")
 
-    # Step 3: check simulator env: if SUMO installed or not
-    twin.env_setup()
+    if LOAD_SCENARIO:
+        print(f"Reading the saved roads, traffic counts and signals from {SCENARIO_DIR}")
+        scenario = rt.ConcreteScenario.load(SCENARIO_DIR, output_dir=OUTPUT_DIR)
+    else:
+        # The spreadsheet uses road numbers from the SUMO map, even for Aimsun and Vissim.
+        print("Matching roads, traffic counts and traffic lights. The example workbook is already filled in.")
+        if not SUMO_NET.is_file():
+            raise FileNotFoundError(f"Cannot find the road map at {SUMO_NET}. Check SUMO_NET above.")
+        twin = rt.RealTwinSUMO(input_config_file=str(CONFIG_FILE), verbose=True, input_confirm=False)
+        twin.env_setup()
 
-    # Step 4: Create Matchup Table from SUMO network
-    # twin.generate_inputs()
+        # Work on copies so you can run the example again with the original files.
+        source = Path(twin.input_config["input_dir"])
+        inputs = OUTPUT_DIR / "inputs"
+        inputs.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source / "MatchupTable_updated.xlsx", inputs / "MatchupTable_updated.xlsx")
+        shutil.copytree(source / "Traffic", inputs / "Traffic", dirs_exist_ok=True)
+        if (twin.input_config.get("SUMO") or {}).get("is_control_data", True):
+            shutil.copytree(source / "Control", inputs / "Control", dirs_exist_ok=True)
+        twin.input_config.update(input_dir=str(inputs), output_dir=str(OUTPUT_DIR))
+        twin.generate_inputs(incl_sumo_net=str(SUMO_NET))
 
-    updated_sumo_net = r"./datasets/chicago_roosevelt/updated.net.xml"
-    twin.generate_inputs(incl_sumo_net=updated_sumo_net)
+        # Connect each turn to its counts and traffic lights. Save the result only if requested.
+        twin.generate_abstract_scenario()
+        twin.generate_concrete_scenario(save=False)
+        scenario = twin.concrete_scenario
+        if SAVE_SCENARIO:
+            print(f"Saved scenario to {twin.save_concrete_scenario(SCENARIO_DIR)}")
 
-    # BEFORE step 5, there are three steps to be performed:
-    # 1. Prepare Traffic Demand and save it to Traffic Folder in input directory
-    # 2. Prepare Control Data (Signal) and save it to Control Folder in input directory
-    # 3. Manually fill in the Matchup Table in the input directory
+    # Use the hours in the traffic counts. In example1 they cover 8 to 9 a.m.
+    observations = scenario.Demand.Observation
+    if observations.empty:
+        raise ValueError("No traffic counts found. Check that the selected hours match your traffic data.")
+    settings = {
+        "start_time": int(observations.IntervalStart.min()),
+        "end_time": int(observations.IntervalEnd.max()),
+        "seed": 812,  # Use the same starting value for random choices on each run.
+        "step_length": 0.1,  # Advance the simulation by one tenth of a second at a time.
+    }
 
-    # Step 5: generate abstract scenario
-    twin.generate_abstract_scenario()
+    print(f"Requested vehicle entries: {scenario.Demand.Inflow.EntryCount.sum():,}")
+    if LOAD_SCENARIO:
+        rt.SimPrep().create_sumo_sim(scenario, **settings)
+    else:
+        twin.prepare_simulation(**settings)
 
-    # AFTER step 5, Double-check the Matchup Table in the input directory to ensure it is correct.
+    config = OUTPUT_DIR / "SUMO" / f"{scenario.Supply.NetworkName}.sumocfg"
+    print(f"To watch the traffic in SUMO-GUI, open {config}")
+    if RUN_SUMO:
+        print("Running SUMO here in the terminal. Wait for the traffic counts below.", flush=True)
+        subprocess.run(
+            ["sumo", "-c", config.name, "--duration-log.statistics", "--statistic-output", "statistics.xml"],
+            cwd=config.parent,
+            check=True,
+        )
+        results = config.parent / "statistics.xml"
+        statistics = ET.parse(results)
+        vehicles = statistics.find("vehicles")
+        trips = statistics.find("vehicleTripStatistics")
+        print(f"SUMO finished. Results are in {results}")
+        if vehicles is not None and trips is not None:
+            print(f"Entered the roads: {vehicles.get('inserted')}")
+            print(f"Finished their trips: {trips.get('count')}")
+            print(f"Still on the road: {vehicles.get('running')}")
+            print(f"Still waiting to enter: {vehicles.get('waiting')}")
+    else:
+        print("The SUMO files are ready. Set RUN_SUMO = True to run the simulation.")
 
-    # Step 6: generate scenarios
-    twin.generate_concrete_scenario()
+    if RUN_CALIBRATION:
+        # The times below are examples. Replace them with times you measured in seconds.
+        routes = {
+            "route_1": {
+                "time": 100,
+                "route_list": ["-312", "-293", "-297", "-288", "-2881", "-286", "-302", "-323"],
+            },
+            "route_2": {
+                "time": 150,
+                "route_list": ["-310", "-286", "-302", "-3221", "-322", "-314"],
+            },
+        }
+        twin.calibrate(sel_algo={"turn_inflow": "BO", "behavior": "BO"}, sel_behavior_routes=routes)
+    return scenario
 
-    # Step 7: simulate the scenario
-    twin.prepare_simulation()
 
-    # Step 8: perform calibration, Available algorithms: GA: Genetic Algorithm, SA: Simulated Annealing, TS: Tabu Search, BO: Bayesian Optimization
-    # Stage flags in Calibration are independent; behavior-only runs can use
-    # the network and demand from prepare_simulation().
-    sel_behavior_routes = {
-        "route_1": {"time": 100, "route_list": ['-90', '-96', '-103', '-105', '-106', '-99', '-94']},
-        "route_2": {"time": 150, "route_list": ['-97', '-95', '-100', '-107', '-104', '-102', '-93']}
-    } # Optional, if not provided, the system will automatically select two routes from the network
-    twin.calibrate(sel_algo={"turn_inflow": "BO", "behavior": "BO"}, sel_behavior_routes=sel_behavior_routes)
-
-    # Step 9 (ongoing): post-process the simulation results
-    twin.post_process()  # keyword arguments can be passed to specify the post-processing options
-
-    # Step 10 (ongoing): visualize the simulation results
-    twin.visualize()  # keyword arguments can be passed to specify the visualization options
+if __name__ == "__main__":
+    os.chdir(ROOT)  # Find the example files even if you started Python in another folder.
+    scenario = main()

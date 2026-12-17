@@ -1,36 +1,43 @@
-# if true, the demo data will be used for the simulation, use default data: "chattanooga"
-# or string of the name of the demo data, we provide a list of demo data ["chattanooga",]
-demo_data:
+# First run? Leave this file as it is. Run tutorial_realtwin_SUMO.py.
+# These settings tell Real-Twin where to find the Shallowford Road example.
+# To use your own data later, copy this file and change CONFIG_FILE and SUMO_NET
+# in your script. Use a separate OUTPUT_DIR so you keep your first results.
+demo_data:  # Leave blank to use the files in input_dir.
 
-input_dir: datasets/chicago_roosevelt  # optional, if not provided, the default data will be used
-output_dir:  # optional
+input_dir: datasets/example1  # Includes the reviewed Excel workbook, Traffic and Control folders.
+output_dir:  # The tutorial scripts choose tutorials/output/ for you.
 Network:
-    NetworkName: chatt  # the name of the network should not have space between words
-    # polygon points for the network in the format of [lon, lat]
+    NetworkName: chatt  # Short name for files such as chatt.sumocfg. Avoid spaces.
+    # The points below outline the study area. Each pair gives longitude, then latitude.
     NetworkVertices: [[-85.14977588011192, 35.040346288414916], [-85.15823020212477, 35.04345144844759], [-85.15829457513502, 35.043293338482925], [-85.14986171079225, 35.04018378032611]]
-Traffic: GridSmart
-Control: Synchro_signal.csv
+Traffic: GridSmart  # The format of the traffic counts in Traffic/.
+Control: Synchro_signal.csv  # The traffic light timing file in Control/.
+
+# The start and end times select the counts to read, even if you skip calibration.
+# Use seconds since midnight. For example, 8 hours times 3,600 seconds gives 28,800.
 Calibration:
-    # overall configuration for the calibration
     scenario_config:
-        sim_start_time: 28800  # 8:00 AM In seconds
-        sim_end_time: 32400  # 9:00 AM In seconds
+        sim_start_time: 28800  # 8 a.m.
+        sim_end_time: 32400  # 9 a.m.
+        # Everything below this point can stay as it is for the first run.
         calibration_target:
             GEH: 5  # https://en.wikipedia.org/wiki/GEH_statistic
-            GEHPercent: 0.85  # accepted match
+            GEHPercent: 0.85  # Aim for 85% of the counts to meet the GEH target above.
         calibration_time_step: 1
         allow_u_turn: false  # if true, the u-turns are allowed in the simulation
 
+    # Calibration adjusts the model to better match measurements. It only runs
+    # when you ask for it in Python. RUN_CALIBRATION is off in the SUMO example.
     turn_inflow:
-        # Independent switch: false keeps the prepared/current demand.
+        # Leave this off to keep the same entry counts and turning percentages.
         is_calibration: false
-        max_inflow: 200  # max inflow for during the turn-flow calibration
-        calibration_time_step: 0.1  # Vissim stage override for the 10/s controller
+        max_inflow: 200  # Upper limit when adjusting entry counts.
+        calibration_time_step: 0.1  # Vissim checks the traffic lights ten times a second.
 
     behavior:
-        # Independent switch: behavior can run without turn-flow calibration.
+        # If you turn on calibration, adjust driving behavior to match measured travel times.
         is_calibration: true
-        google_api_key:  # Optional, if not provided, user need manually provide the selected routes in twin.calibrate(sel_behavior_routes=[["route1", "route2"]])
+        google_api_key:  # Leave blank. The tutorial supplies its own example travel times.
         initial_params:
             min_gap: 2.5  # min gap between vehicles in meters [1,3]
             acceleration: 2.6  #  max acceleration in m/s^2 [2.5,3.0]
@@ -39,24 +46,26 @@ Calibration:
             tau: 1.00  # desired headway time in seconds [0.25,1.25]
             emergencyDecel: 9.0  # emergency deceleration in m/s^2 [5.0,9.3]
 
-        # Vissim uses native Wiedemann attributes; keep shared SUMO/Aimsun values above.
+        # Only Vissim uses the driving settings below.
         vissim:
             driving_behavior_ids: [1]  # Urban (motorized), Wiedemann 74 in this example
-            calibration_time_step: 0.1  # Controller frequency is 10/s; shared step stays above
+            calibration_time_step: 0.1  # Match the ten traffic light updates per second.
             seed: 42
             params_ranges:
                 W74ax: [1.0, 3.0]  # average standstill distance, metres
                 W74bxAdd: [1.0, 4.0]  # additive safety-distance term
-            # Tutorial reference from a Vissim baseline, not a field observation.
+            # An earlier Vissim run supplied this time. Replace it with a measured time for your study.
             sel_behavior_routes:
                 - [Shallowford_WB_9_to_15, 9, 15, 39.198670326443576]
             route_positions:
                 Shallowford_WB_9_to_15: {start: 0.0, end: 0.5}  # metres along each link
             reference_source:
                 kind: simulated_baseline
-                record: datasets/chicago_roosevelt/output/VISSIM/behavior_reference/Shallowford_WB_baseline.json
+                record: datasets/example1/output/VISSIM/behavior_reference/Shallowford_WB_baseline.json
 
-    ga_config:  # generic algorithm configuration
+    # These are different ways to search for settings that fit your measurements.
+    # Only the method selected in Python runs. The optional SUMO example uses bo_config.
+    ga_config:  # Genetic algorithm
         model_selection: "BaseGA"  #  BaseGA, EliteSingleGA, EliteMultiGA, MultiGA, SingleGA
         epoch: 10  # number of generations [1, 100000]
         pop_size: 10  # population size [10, 10000]
@@ -86,14 +95,17 @@ Calibration:
         total_run: 1  # independent runs, 1 to 1000
         seed: 812  # each run uses seed + run_index
 
+# A blank SUMO section uses the traffic light file named above.
 SUMO:
 
+# You can stop here. The tutorials ignore the computer-specific paths below.
+# For Aimsun or Vissim, choose the program in the matching tutorial script.
 AIMSUN:
 
     model_fname: C:\Users\xh8\ORNL_Work\github_workspace\Real-Twin\datasets\example_aimsun\Model\Chatt_test.ang
     model_xdor: C:\Users\xh8\ORNL_Work\github_workspace\Real-Twin\datasets\example_aimsun\Model\chatt.xodr
 
-    # include user's python site-packages directory, please make sure your python version aligns with the Aimsun's python version, e.g., Aimsun Next 23 uses python 3.10, so you need to use python 3.10 to install the packages, required packages: numpy, pandas, openpyxl, xlrd
+    # For separate Aimsun workbook projects, use the Python version that comes with Aimsun.
     site_packages: C:\Users\xh8\AppData\Local\Programs\Python\Python310\Lib\site-packages
     # path to the Aimsun executable
     aimsun_exe_path: C:\Program Files\Aimsun\Aimsun Next 23\aconsole.exe

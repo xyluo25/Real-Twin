@@ -10,29 +10,40 @@
 # Contact: realtwin@ornl.gov                                                 #
 ##############################################################################
 
-""" Sample script to demonstrate the usage of RealTwin for autonomous vehicle simulation using SUMO."""
+"""Watch human-driven and automated vehicles share the road in SUMO-GUI.
+
+This example uses its own files. To try a one-minute run, change sim_time
+to 60 in tutorials/realtwin_av_config.yaml. Copy any previous results you
+want to keep before starting. Each run replaces the output_AV folder.
+"""
 
 import os
+import shutil
 import sys
 from pathlib import Path
-# change the  current working directory to the location of RealTwin package.
-os.chdir(Path(__file__).parents[1].absolute())
-sys.path.append(str(Path(__file__).parents[1].absolute()))
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import realtwin as rt
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
+    # Find the example files even if you started Python in another folder.
+    os.chdir(Path(__file__).resolve().parents[1])
+    config_file = Path("tutorials/realtwin_av_config.yaml")
+    config = rt.load_av_configs(config_file)
+    inputs = config["input"]
 
-    # Step 1: Prepare/generate configuration file (in YAML format)
-    # rt.prepare_av_configs()
-    CONFIG_FILE = "path-to-generated-config-file"
+    # Use copies so the original road map and traffic files stay unchanged.
+    working_dir = Path("tutorials/output/AV")
+    working_dir.mkdir(parents=True, exist_ok=True)
+    for key in ("net_file", "flow_file", "turn_file"):
+        shutil.copy(Path(inputs["input_dir"]) / inputs[key], working_dir)
+    inputs["input_dir"] = str(working_dir)
 
-    # Step 2: Update the configuration file
-    # Manually update the configuration file from User.
+    print(f"Starting SUMO-GUI for {config['sim_time']} seconds of simulated traffic.")
+    for vehicle, share in zip(config["veh_types"], config["pct_penetration"]):
+        print(f"Planned share for {vehicle}: {share}%")
 
-    # Step 3: initialize the SimAV object
-    sim = rt.SimAV(path_config=CONFIG_FILE, verbose=True)
-
-    # Step 4: Simulation generation
-    sim.run_simulation()
+    simulation = rt.SimAV(path_config=config_file)
+    simulation.run_simulation(av_config=config)

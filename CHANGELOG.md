@@ -6,6 +6,30 @@ ORNL’s Real-Twin project is a streamlined scenario generation tool that automa
 
 ## Change Log
 
+### 2026-12-17
+
+#### Walk first-time users through the Shallowford Road example
+
+* Updated the quick start in `README.md` and rewrote
+  `tutorials/tutorial_realtwin.md` around a first SUMO run with
+  `datasets/example1`. Added setup checks, a sample result, fixes for
+  common problems and steps for saving the same traffic data for reuse.
+* The SUMO, Aimsun and Vissim Python tutorials explain the settings and
+  where to find the files. The SUMO script prints how many vehicles
+  entered, finished, remained on the road or were waiting to enter.
+  The SUMO and Aimsun notebooks follow one right turn from a count of
+  five out of nine vehicles to a 55.56% share. Clarified the separate
+  automated vehicle example in `tutorial_autonomous_vehicle.py` and the
+  comments in `realtwin_config.yaml` and `realtwin_av_config.yaml`.
+  The settings, default actions and package APIs are unchanged.
+* Ran the SUMO script and both notebooks with example1. SUMO 1.21.0
+  recorded 4,061 entries, 3,942 completed trips and 119 vehicles on the
+  road at 9 a.m. Verified that the saved example reproduced 4,061 entries
+  in SUMO and the offline Aimsun files. Checked 47 local links, both YAML
+  files and the Python replay example. Ten targeted tests, Ruff checks
+  and `git diff --check` passed. This tutorial check did not launch licensed
+  Aimsun or Vissim simulations, the separate SUMO-GUI experiment or calibration.
+
 ### 2026-12-16
 
 #### Trace scenario generation, movement matching and calibration
