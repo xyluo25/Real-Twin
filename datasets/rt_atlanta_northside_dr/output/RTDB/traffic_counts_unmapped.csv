@@ -1,0 +1,35 @@
+workbook,junction_id,traffic_turn,issue,positive_intervals,veh_count,detail
+334.xls,334,EBL,unmatched_turn,70,82,No connected SUMO edge pair matched this turn label.
+386.xls,386,NBR,unmatched_turn,35,69,No connected SUMO edge pair matched this turn label.
+386.xls,386,WBR,unmatched_turn,30,187,No connected SUMO edge pair matched this turn label.
+420.xls,420,EBL,unmatched_turn,77,433,No connected SUMO edge pair matched this turn label.
+420.xls,420,EBR,unmatched_turn,73,299,No connected SUMO edge pair matched this turn label.
+420.xls,420,EBT,unmatched_turn,95,3089,No connected SUMO edge pair matched this turn label.
+420.xls,420,EBU,unmatched_turn,16,20,No connected SUMO edge pair matched this turn label.
+420.xls,420,NBL,unmatched_turn,78,546,No connected SUMO edge pair matched this turn label.
+420.xls,420,NBR,unmatched_turn,96,7142,No connected SUMO edge pair matched this turn label.
+420.xls,420,NBT,unmatched_turn,71,267,No connected SUMO edge pair matched this turn label.
+420.xls,420,NBU,unmatched_turn,76,318,No connected SUMO edge pair matched this turn label.
+420.xls,420,SBL,unmatched_turn,96,8673,No connected SUMO edge pair matched this turn label.
+420.xls,420,SBR,unmatched_turn,68,161,No connected SUMO edge pair matched this turn label.
+420.xls,420,SBT,unmatched_turn,96,5100,No connected SUMO edge pair matched this turn label.
+85.xls,85,EBL,unmatched_turn,75,182,No connected SUMO edge pair matched this turn label.
+85.xls,85,EBR,unmatched_turn,96,3951,No connected SUMO edge pair matched this turn label.
+85.xls,85,EBT,unmatched_turn,96,3990,No connected SUMO edge pair matched this turn label.
+85.xls,85,NBL,ambiguous_turn,96,2739,Multiple connected edge pairs: -5047.17 -> -5504 | -5655.40 -> -5503
+85.xls,85,NBR,ambiguous_turn,92,948,Multiple connected edge pairs: -5047.17 -> -5502 | -5655.40 -> -5501
+85.xls,85,NBT,ambiguous_turn,96,11790,Multiple connected edge pairs: -5047.17 -> -5501 | -5655.40 -> -5504
+85.xls,85,SBL,ambiguous_turn,95,1697,Multiple connected edge pairs: -5000.68 -> -5501 | -5000.68 -> -5502
+85.xls,85,SBT,ambiguous_turn,96,13134,Multiple connected edge pairs: -5000.68 -> -5503 | -5106.12 -> -5502
+85.xls,85,SBU,unmatched_turn,93,553,No connected SUMO edge pair matched this turn label.
+85.xls,85,WBL,unmatched_turn,91,1102,No connected SUMO edge pair matched this turn label.
+85.xls,85,WBR,unmatched_turn,96,2165,No connected SUMO edge pair matched this turn label.
+85.xls,85,WBT,unmatched_turn,96,3636,No connected SUMO edge pair matched this turn label.
+cluster105_262_cluster_107_364_365_366.xls,cluster105_262_cluster_107_364_365_366,WBR,unmatched_turn,96,4665,No connected SUMO edge pair matched this turn label.
+cluster141_cluster_140_25.xls,cluster141_cluster_140_25,NBL,unmatched_turn,69,100,No connected SUMO edge pair matched this turn label.
+cluster234_347.xls,cluster234_347,NBR,unmatched_turn,96,3070,No connected SUMO edge pair matched this turn label.
+cluster_123_124_125.xls,cluster_123_124_125,EBR,unmatched_turn,96,7438,No connected SUMO edge pair matched this turn label.
+cluster_78_79.xls,cluster_78_79,NBL,unmatched_turn,87,168,No connected SUMO edge pair matched this turn label.
+cluster_87_90.xls,cluster_87_90,NBU,unmatched_turn,93,1486,No connected SUMO edge pair matched this turn label.
+cluster_87_90.xls,cluster_87_90,WBR,unmatched_turn,96,8422,No connected SUMO edge pair matched this turn label.
+cluster_87_90.xls,cluster_87_90,WBU,unmatched_turn,48,77,No connected SUMO edge pair matched this turn label.

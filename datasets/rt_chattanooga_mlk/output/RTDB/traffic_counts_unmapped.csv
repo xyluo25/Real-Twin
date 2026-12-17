@@ -1,0 +1,9 @@
+workbook,junction_id,traffic_turn,issue,positive_intervals,veh_count,detail
+1.xls,1,EBR,unmatched_turn,10,15,No connected SUMO edge pair matched this turn label.
+1.xls,1,EBU,unmatched_turn,28,48,No connected SUMO edge pair matched this turn label.
+1.xls,1,SBL,unmatched_turn,1,1,No connected SUMO edge pair matched this turn label.
+1.xls,1,SBR,unmatched_turn,68,437,No connected SUMO edge pair matched this turn label.
+1.xls,1,SBT,unmatched_turn,36,78,No connected SUMO edge pair matched this turn label.
+1.xls,1,WBL,unmatched_turn,2,2,No connected SUMO edge pair matched this turn label.
+1.xls,1,WBU,unmatched_turn,3,3,No connected SUMO edge pair matched this turn label.
+5.xls,5,SBU,unmatched_turn,3,3,No connected SUMO edge pair matched this turn label.

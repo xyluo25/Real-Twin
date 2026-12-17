@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<types xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/types_file.xsd">
+    <type id="highway.residential"/>
+    <type id="highway.secondary"/>
+    <type id="highway.secondary_link"/>
+    <type id="highway.service"/>
+    <type id="highway.tertiary"/>
+    <type id="highway.unclassified"/>
+</types>

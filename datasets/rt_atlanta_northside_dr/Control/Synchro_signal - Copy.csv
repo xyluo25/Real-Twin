@@ -1,0 +1,1966 @@
+[Lanes]
+Lane Group Data
+RECORDNAME,INTID,NBL,NBT,NBR,SBL,SBT,SBR,EBL,EBT,EBR,WBL,WBT,WBR
+Up Node,40,,,,,,,,,,,,
+Dest Node,40,,,,,,,,,,,,
+Lanes,40,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Shared,40,0.0,0.0,2.0,0.0,0.0,2.0,1.0,1.0,2.0,1.0,1.0,2.0
+Width,40,,,,,,,,,,,,
+Storage,40,,,,,,,,,,,,
+Taper,40,,,,,,,,,,,,
+StLanes,40,,,,,,,,,,,,
+Grade,40,,,,,,,,,,,,
+Speed,40,,,,,,,,,,,,
+Phase1,40,1.0,6.0,,5.0,2.0,,4.0,4.0,,8.0,8.0,
+PermPhase1,40,2.0,,6.0,6.0,,2.0,4.0,,4.0,8.0,,8.0
+LostTime,40,,,,,,,,,,,,
+Lost Time Adjust,40,,,,,,,,,,,,
+IdealFlow,40,,,,,,,,,,,,
+SatFlow,40,,,,,,,,,,,,
+SatFlowPerm,40,,,,,,,,,,,,
+Allow RTOR,40,,,1.0,,,1.0,,,1.0,,,1.0
+SatFlowRTOR,40,,,,,,,,,,,,
+Volume,40,,,,,,,,,,,,
+Peds,40,,,,,,,,,,,,
+Bicycles,40,,,,,,,,,,,,
+PHF,40,,,,,,,,,,,,
+Growth,40,,,,,,,,,,,,
+HeavyVehicles,40,,,,,,,,,,,,
+BusStops,40,,,,,,,,,,,,
+Midblock,40,,,,,,,,,,,,
+Distance,40,,,,,,,,,,,,
+TravelTime,40,,,,,,,,,,,,
+Right Channeled,40,,,,,,,,,,,,
+Alignment,40,,,,,,,,,,,,
+Enter Blocked,40,,,,,,,,,,,,
+HeadwayFact,40,,,,,,,,,,,,
+Turning Speed,40,,,,,,,,,,,,
+FirstDetect,40,,,,,,,,,,,,
+LastDetect,40,,,,,,,,,,,,
+DetectPhase1,40,,,,,,,,,,,,
+DetectPhase2,40,,,,,,,,,,,,
+DetectPhase3,40,,,,,,,,,,,,
+DetectPhase4,40,,,,,,,,,,,,
+SwitchPhase,40,,,,,,,,,,,,
+numDetects,40,,,,,,,,,,,,
+DetectPos1,40,,,,,,,,,,,,
+DetectSize1,40,25.0,50.0,,25.0,50.0,,25.0,50.0,,25.0,50.0,
+DetectType1,40,,,,,,,,,,,,
+DetectExtend1,40,,,,,,,,,,,,
+DetectQueue1,40,,,,,,,,,,,,
+DetectDelay1,40,,,,,,,,,,,,
+Exit Lanes,40,,,,,,,,,,,,
+CBD,40,,,,,,,,,,,,
+Lane Group Flow,40,,,,,,,,,,,,
+Up Node,85,,,,,,,,,,,,
+Dest Node,85,,,,,,,,,,,,
+Lanes,85,2.0,2.0,2.0,1.0,2.0,1.0,,,,,,
+Shared,85,0.0,2.0,2.0,0.0,0.0,2.0,,,,,,
+Width,85,,,,,,,,,,,,
+Storage,85,,,,,,,,,,,,
+Taper,85,,,,,,,,,,,,
+StLanes,85,,,,,,,,,,,,
+Grade,85,,,,,,,,,,,,
+Speed,85,,,,,,,,,,,,
+Phase1,85,1.0,6.0,,5.0,2.0,,,,,,,
+PermPhase1,85,6.0,,6.0,6.0,,2.0,,,,,,
+LostTime,85,,,,,,,,,,,,
+Lost Time Adjust,85,,,,,,,,,,,,
+IdealFlow,85,,,,,,,,,,,,
+SatFlow,85,,,,,,,,,,,,
+SatFlowPerm,85,,,,,,,,,,,,
+Allow RTOR,85,,,1.0,,,1.0,,,,,,
+SatFlowRTOR,85,,,,,,,,,,,,
+Volume,85,,,,,,,,,,,,
+Peds,85,,,,,,,,,,,,
+Bicycles,85,,,,,,,,,,,,
+PHF,85,,,,,,,,,,,,
+Growth,85,,,,,,,,,,,,
+HeavyVehicles,85,,,,,,,,,,,,
+BusStops,85,,,,,,,,,,,,
+Midblock,85,,,,,,,,,,,,
+Distance,85,,,,,,,,,,,,
+TravelTime,85,,,,,,,,,,,,
+Right Channeled,85,,,,,,,,,,,,
+Alignment,85,,,,,,,,,,,,
+Enter Blocked,85,,,,,,,,,,,,
+HeadwayFact,85,,,,,,,,,,,,
+Turning Speed,85,,,,,,,,,,,,
+FirstDetect,85,,,,,,,,,,,,
+LastDetect,85,,,,,,,,,,,,
+DetectPhase1,85,,,,,,,,,,,,
+DetectPhase2,85,,,,,,,,,,,,
+DetectPhase3,85,,,,,,,,,,,,
+DetectPhase4,85,,,,,,,,,,,,
+SwitchPhase,85,,,,,,,,,,,,
+numDetects,85,,,,,,,,,,,,
+DetectPos1,85,,,,,,,,,,,,
+DetectSize1,85,25.0,50.0,,25.0,50.0,,,,,,,
+DetectType1,85,,,,,,,,,,,,
+DetectExtend1,85,,,,,,,,,,,,
+DetectQueue1,85,,,,,,,,,,,,
+DetectDelay1,85,,,,,,,,,,,,
+Exit Lanes,85,,,,,,,,,,,,
+CBD,85,,,,,,,,,,,,
+Lane Group Flow,85,,,,,,,,,,,,
+Up Node,128,,,,,,,,,,,,
+Dest Node,128,,,,,,,,,,,,
+Lanes,128,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Shared,128,0.0,0.0,2.0,0.0,0.0,2.0,0.0,2.0,2.0,0.0,2.0,2.0
+Width,128,,,,,,,,,,,,
+Storage,128,,,,,,,,,,,,
+Taper,128,,,,,,,,,,,,
+StLanes,128,,,,,,,,,,,,
+Grade,128,,,,,,,,,,,,
+Speed,128,,,,,,,,,,,,
+Phase1,128,1.0,6.0,,5.0,2.0,,7.0,4.0,,3.0,8.0,
+PermPhase1,128,2.0,,6.0,6.0,,2.0,8.0,,4.0,4.0,,8.0
+LostTime,128,,,,,,,,,,,,
+Lost Time Adjust,128,,,,,,,,,,,,
+IdealFlow,128,,,,,,,,,,,,
+SatFlow,128,,,,,,,,,,,,
+SatFlowPerm,128,,,,,,,,,,,,
+Allow RTOR,128,,,1.0,,,1.0,,,1.0,,,1.0
+SatFlowRTOR,128,,,,,,,,,,,,
+Volume,128,,,,,,,,,,,,
+Peds,128,,,,,,,,,,,,
+Bicycles,128,,,,,,,,,,,,
+PHF,128,,,,,,,,,,,,
+Growth,128,,,,,,,,,,,,
+HeavyVehicles,128,,,,,,,,,,,,
+BusStops,128,,,,,,,,,,,,
+Midblock,128,,,,,,,,,,,,
+Distance,128,,,,,,,,,,,,
+TravelTime,128,,,,,,,,,,,,
+Right Channeled,128,,,,,,,,,,,,
+Alignment,128,,,,,,,,,,,,
+Enter Blocked,128,,,,,,,,,,,,
+HeadwayFact,128,,,,,,,,,,,,
+Turning Speed,128,,,,,,,,,,,,
+FirstDetect,128,,,,,,,,,,,,
+LastDetect,128,,,,,,,,,,,,
+DetectPhase1,128,,,,,,,,,,,,
+DetectPhase2,128,,,,,,,,,,,,
+DetectPhase3,128,,,,,,,,,,,,
+DetectPhase4,128,,,,,,,,,,,,
+SwitchPhase,128,,,,,,,,,,,,
+numDetects,128,,,,,,,,,,,,
+DetectPos1,128,,,,,,,,,,,,
+DetectSize1,128,25.0,50.0,,25.0,50.0,,25.0,50.0,,25.0,50.0,
+DetectType1,128,,,,,,,,,,,,
+DetectExtend1,128,,,,,,,,,,,,
+DetectQueue1,128,,,,,,,,,,,,
+DetectDelay1,128,,,,,,,,,,,,
+Exit Lanes,128,,,,,,,,,,,,
+CBD,128,,,,,,,,,,,,
+Lane Group Flow,128,,,,,,,,,,,,
+Up Node,133,,,,,,,,,,,,
+Dest Node,133,,,,,,,,,,,,
+Lanes,133,1.0,1.0,,,1.0,1.0,1.0,,1.0,,,
+Shared,133,0.0,0.0,,,0.0,2.0,0.0,,0.0,,,
+Width,133,,,,,,,,,,,,
+Storage,133,,,,,,,,,,,,
+Taper,133,,,,,,,,,,,,
+StLanes,133,,,,,,,,,,,,
+Grade,133,,,,,,,,,,,,
+Speed,133,,,,,,,,,,,,
+Phase1,133,5.0,6.0,,,2.0,,4.0,,,,,
+PermPhase1,133,2.0,,,,,2.0,8.0,,4.0,,,
+LostTime,133,,,,,,,,,,,,
+Lost Time Adjust,133,,,,,,,,,,,,
+IdealFlow,133,,,,,,,,,,,,
+SatFlow,133,,,,,,,,,,,,
+SatFlowPerm,133,,,,,,,,,,,,
+Allow RTOR,133,,,,,,1.0,,,1.0,,,
+SatFlowRTOR,133,,,,,,,,,,,,
+Volume,133,,,,,,,,,,,,
+Peds,133,,,,,,,,,,,,
+Bicycles,133,,,,,,,,,,,,
+PHF,133,,,,,,,,,,,,
+Growth,133,,,,,,,,,,,,
+HeavyVehicles,133,,,,,,,,,,,,
+BusStops,133,,,,,,,,,,,,
+Midblock,133,,,,,,,,,,,,
+Distance,133,,,,,,,,,,,,
+TravelTime,133,,,,,,,,,,,,
+Right Channeled,133,,,,,,,,,,,,
+Alignment,133,,,,,,,,,,,,
+Enter Blocked,133,,,,,,,,,,,,
+HeadwayFact,133,,,,,,,,,,,,
+Turning Speed,133,,,,,,,,,,,,
+FirstDetect,133,,,,,,,,,,,,
+LastDetect,133,,,,,,,,,,,,
+DetectPhase1,133,,,,,,,,,,,,
+DetectPhase2,133,,,,,,,,,,,,
+DetectPhase3,133,,,,,,,,,,,,
+DetectPhase4,133,,,,,,,,,,,,
+SwitchPhase,133,,,,,,,,,,,,
+numDetects,133,,,,,,,,,,,,
+DetectPos1,133,,,,,,,,,,,,
+DetectSize1,133,25.0,50.0,,,50.0,,25.0,,,,,
+DetectType1,133,,,,,,,,,,,,
+DetectExtend1,133,,,,,,,,,,,,
+DetectQueue1,133,,,,,,,,,,,,
+DetectDelay1,133,,,,,,,,,,,,
+Exit Lanes,133,,,,,,,,,,,,
+CBD,133,,,,,,,,,,,,
+Lane Group Flow,133,,,,,,,,,,,,
+Up Node,241,,,,,,,,,,,,
+Dest Node,241,,,,,,,,,,,,
+Lanes,241,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Shared,241,0.0,0.0,0.0,0.0,2.0,2.0,1.0,1.0,2.0,0.0,2.0,2.0
+Width,241,,,,,,,,,,,,
+Storage,241,,,,,,,,,,,,
+Taper,241,,,,,,,,,,,,
+StLanes,241,,,,,,,,,,,,
+Grade,241,,,,,,,,,,,,
+Speed,241,,,,,,,,,,,,
+Phase1,241,5.0,6.0,,5.0,2.0,,4.0,4.0,,7.0,8.0,
+PermPhase1,241,2.0,,6.0,6.0,,2.0,8.0,,4.0,8.0,,8.0
+LostTime,241,,,,,,,,,,,,
+Lost Time Adjust,241,,,,,,,,,,,,
+IdealFlow,241,,,,,,,,,,,,
+SatFlow,241,,,,,,,,,,,,
+SatFlowPerm,241,,,,,,,,,,,,
+Allow RTOR,241,,,1.0,,,1.0,,,1.0,,,1.0
+SatFlowRTOR,241,,,,,,,,,,,,
+Volume,241,,,,,,,,,,,,
+Peds,241,,,,,,,,,,,,
+Bicycles,241,,,,,,,,,,,,
+PHF,241,,,,,,,,,,,,
+Growth,241,,,,,,,,,,,,
+HeavyVehicles,241,,,,,,,,,,,,
+BusStops,241,,,,,,,,,,,,
+Midblock,241,,,,,,,,,,,,
+Distance,241,,,,,,,,,,,,
+TravelTime,241,,,,,,,,,,,,
+Right Channeled,241,,,,,,,,,,,,
+Alignment,241,,,,,,,,,,,,
+Enter Blocked,241,,,,,,,,,,,,
+HeadwayFact,241,,,,,,,,,,,,
+Turning Speed,241,,,,,,,,,,,,
+FirstDetect,241,,,,,,,,,,,,
+LastDetect,241,,,,,,,,,,,,
+DetectPhase1,241,,,,,,,,,,,,
+DetectPhase2,241,,,,,,,,,,,,
+DetectPhase3,241,,,,,,,,,,,,
+DetectPhase4,241,,,,,,,,,,,,
+SwitchPhase,241,,,,,,,,,,,,
+numDetects,241,,,,,,,,,,,,
+DetectPos1,241,,,,,,,,,,,,
+DetectSize1,241,25.0,50.0,,25.0,50.0,,25.0,50.0,,25.0,50.0,
+DetectType1,241,,,,,,,,,,,,
+DetectExtend1,241,,,,,,,,,,,,
+DetectQueue1,241,,,,,,,,,,,,
+DetectDelay1,241,,,,,,,,,,,,
+Exit Lanes,241,,,,,,,,,,,,
+CBD,241,,,,,,,,,,,,
+Lane Group Flow,241,,,,,,,,,,,,
+Up Node,273,,,,,,,,,,,,
+Dest Node,273,,,,,,,,,,,,
+Lanes,273,2.0,2.0,2.0,2.0,2.0,2.0,,,,,,
+Shared,273,1.0,0.0,2.0,0.0,0.0,2.0,,,,,,
+Width,273,,,,,,,,,,,,
+Storage,273,,,,,,,,,,,,
+Taper,273,,,,,,,,,,,,
+StLanes,273,,,,,,,,,,,,
+Grade,273,,,,,,,,,,,,
+Speed,273,,,,,,,,,,,,
+Phase1,273,5.0,6.0,,5.0,2.0,,,,,,,
+PermPhase1,273,2.0,,6.0,6.0,,2.0,,,,,,
+LostTime,273,,,,,,,,,,,,
+Lost Time Adjust,273,,,,,,,,,,,,
+IdealFlow,273,,,,,,,,,,,,
+SatFlow,273,,,,,,,,,,,,
+SatFlowPerm,273,,,,,,,,,,,,
+Allow RTOR,273,,,1.0,,,1.0,,,,,,
+SatFlowRTOR,273,,,,,,,,,,,,
+Volume,273,,,,,,,,,,,,
+Peds,273,,,,,,,,,,,,
+Bicycles,273,,,,,,,,,,,,
+PHF,273,,,,,,,,,,,,
+Growth,273,,,,,,,,,,,,
+HeavyVehicles,273,,,,,,,,,,,,
+BusStops,273,,,,,,,,,,,,
+Midblock,273,,,,,,,,,,,,
+Distance,273,,,,,,,,,,,,
+TravelTime,273,,,,,,,,,,,,
+Right Channeled,273,,,,,,,,,,,,
+Alignment,273,,,,,,,,,,,,
+Enter Blocked,273,,,,,,,,,,,,
+HeadwayFact,273,,,,,,,,,,,,
+Turning Speed,273,,,,,,,,,,,,
+FirstDetect,273,,,,,,,,,,,,
+LastDetect,273,,,,,,,,,,,,
+DetectPhase1,273,,,,,,,,,,,,
+DetectPhase2,273,,,,,,,,,,,,
+DetectPhase3,273,,,,,,,,,,,,
+DetectPhase4,273,,,,,,,,,,,,
+SwitchPhase,273,,,,,,,,,,,,
+numDetects,273,,,,,,,,,,,,
+DetectPos1,273,,,,,,,,,,,,
+DetectSize1,273,25.0,50.0,,25.0,50.0,,,,,,,
+DetectType1,273,,,,,,,,,,,,
+DetectExtend1,273,,,,,,,,,,,,
+DetectQueue1,273,,,,,,,,,,,,
+DetectDelay1,273,,,,,,,,,,,,
+Exit Lanes,273,,,,,,,,,,,,
+CBD,273,,,,,,,,,,,,
+Lane Group Flow,273,,,,,,,,,,,,
+Up Node,282,,,,,,,,,,,,
+Dest Node,282,,,,,,,,,,,,
+Lanes,282,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Shared,282,1.0,3.0,2.0,0.0,3.0,2.0,1.0,0.0,2.0,1.0,1.0,0.0
+Width,282,,,,,,,,,,,,
+Storage,282,,,,,,,,,,,,
+Taper,282,,,,,,,,,,,,
+StLanes,282,,,,,,,,,,,,
+Grade,282,,,,,,,,,,,,
+Speed,282,,,,,,,,,,,,
+Phase1,282,1.0,2.0,,5.0,6.0,,7.0,8.0,,4.0,4.0,
+PermPhase1,282,6.0,,2.0,6.0,,6.0,4.0,,8.0,8.0,,4.0
+LostTime,282,,,,,,,,,,,,
+Lost Time Adjust,282,,,,,,,,,,,,
+IdealFlow,282,,,,,,,,,,,,
+SatFlow,282,,,,,,,,,,,,
+SatFlowPerm,282,,,,,,,,,,,,
+Allow RTOR,282,,,1.0,,,1.0,,,1.0,,,1.0
+SatFlowRTOR,282,,,,,,,,,,,,
+Volume,282,,,,,,,,,,,,
+Peds,282,,,,,,,,,,,,
+Bicycles,282,,,,,,,,,,,,
+PHF,282,,,,,,,,,,,,
+Growth,282,,,,,,,,,,,,
+HeavyVehicles,282,,,,,,,,,,,,
+BusStops,282,,,,,,,,,,,,
+Midblock,282,,,,,,,,,,,,
+Distance,282,,,,,,,,,,,,
+TravelTime,282,,,,,,,,,,,,
+Right Channeled,282,,,,,,,,,,,,
+Alignment,282,,,,,,,,,,,,
+Enter Blocked,282,,,,,,,,,,,,
+HeadwayFact,282,,,,,,,,,,,,
+Turning Speed,282,,,,,,,,,,,,
+FirstDetect,282,,,,,,,,,,,,
+LastDetect,282,,,,,,,,,,,,
+DetectPhase1,282,,,,,,,,,,,,
+DetectPhase2,282,,,,,,,,,,,,
+DetectPhase3,282,,,,,,,,,,,,
+DetectPhase4,282,,,,,,,,,,,,
+SwitchPhase,282,,,,,,,,,,,,
+numDetects,282,,,,,,,,,,,,
+DetectPos1,282,,,,,,,,,,,,
+DetectSize1,282,25.0,50.0,,25.0,50.0,,25.0,50.0,,25.0,50.0,
+DetectType1,282,,,,,,,,,,,,
+DetectExtend1,282,,,,,,,,,,,,
+DetectQueue1,282,,,,,,,,,,,,
+DetectDelay1,282,,,,,,,,,,,,
+Exit Lanes,282,,,,,,,,,,,,
+CBD,282,,,,,,,,,,,,
+Lane Group Flow,282,,,,,,,,,,,,
+Up Node,310,,,,,,,,,,,,
+Dest Node,310,,,,,,,,,,,,
+Lanes,310,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Shared,310,1.0,0.0,2.0,1.0,0.0,2.0,1.0,1.0,2.0,1.0,1.0,2.0
+Width,310,,,,,,,,,,,,
+Storage,310,,,,,,,,,,,,
+Taper,310,,,,,,,,,,,,
+StLanes,310,,,,,,,,,,,,
+Grade,310,,,,,,,,,,,,
+Speed,310,,,,,,,,,,,,
+Phase1,310,5.0,6.0,,1.0,2.0,,8.0,8.0,,4.0,4.0,
+PermPhase1,310,2.0,,6.0,6.0,,2.0,8.0,,8.0,4.0,,4.0
+LostTime,310,,,,,,,,,,,,
+Lost Time Adjust,310,,,,,,,,,,,,
+IdealFlow,310,,,,,,,,,,,,
+SatFlow,310,,,,,,,,,,,,
+SatFlowPerm,310,,,,,,,,,,,,
+Allow RTOR,310,,,1.0,,,1.0,,,1.0,,,1.0
+SatFlowRTOR,310,,,,,,,,,,,,
+Volume,310,,,,,,,,,,,,
+Peds,310,,,,,,,,,,,,
+Bicycles,310,,,,,,,,,,,,
+PHF,310,,,,,,,,,,,,
+Growth,310,,,,,,,,,,,,
+HeavyVehicles,310,,,,,,,,,,,,
+BusStops,310,,,,,,,,,,,,
+Midblock,310,,,,,,,,,,,,
+Distance,310,,,,,,,,,,,,
+TravelTime,310,,,,,,,,,,,,
+Right Channeled,310,,,,,,,,,,,,
+Alignment,310,,,,,,,,,,,,
+Enter Blocked,310,,,,,,,,,,,,
+HeadwayFact,310,,,,,,,,,,,,
+Turning Speed,310,,,,,,,,,,,,
+FirstDetect,310,,,,,,,,,,,,
+LastDetect,310,,,,,,,,,,,,
+DetectPhase1,310,,,,,,,,,,,,
+DetectPhase2,310,,,,,,,,,,,,
+DetectPhase3,310,,,,,,,,,,,,
+DetectPhase4,310,,,,,,,,,,,,
+SwitchPhase,310,,,,,,,,,,,,
+numDetects,310,,,,,,,,,,,,
+DetectPos1,310,,,,,,,,,,,,
+DetectSize1,310,25.0,50.0,,25.0,50.0,,25.0,50.0,,25.0,50.0,
+DetectType1,310,,,,,,,,,,,,
+DetectExtend1,310,,,,,,,,,,,,
+DetectQueue1,310,,,,,,,,,,,,
+DetectDelay1,310,,,,,,,,,,,,
+Exit Lanes,310,,,,,,,,,,,,
+CBD,310,,,,,,,,,,,,
+Lane Group Flow,310,,,,,,,,,,,,
+Up Node,334,,,,,,,,,,,,
+Dest Node,334,,,,,,,,,,,,
+Lanes,334,1.0,1.0,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,1.0
+Shared,334,0.0,0.0,2.0,0.0,2.0,2.0,,2.0,2.0,0.0,0.0,0.0
+Width,334,,,,,,,,,,,,
+Storage,334,,,,,,,,,,,,
+Taper,334,,,,,,,,,,,,
+StLanes,334,,,,,,,,,,,,
+Grade,334,,,,,,,,,,,,
+Speed,334,,,,,,,,,,,,
+Phase1,334,1.0,6.0,,5.0,2.0,,,8.0,,7.0,4.0,
+PermPhase1,334,2.0,,6.0,6.0,,2.0,,,8.0,4.0,,4.0
+LostTime,334,,,,,,,,,,,,
+Lost Time Adjust,334,,,,,,,,,,,,
+IdealFlow,334,,,,,,,,,,,,
+SatFlow,334,,,,,,,,,,,,
+SatFlowPerm,334,,,,,,,,,,,,
+Allow RTOR,334,,,1.0,,,1.0,,,1.0,,,1.0
+SatFlowRTOR,334,,,,,,,,,,,,
+Volume,334,,,,,,,,,,,,
+Peds,334,,,,,,,,,,,,
+Bicycles,334,,,,,,,,,,,,
+PHF,334,,,,,,,,,,,,
+Growth,334,,,,,,,,,,,,
+HeavyVehicles,334,,,,,,,,,,,,
+BusStops,334,,,,,,,,,,,,
+Midblock,334,,,,,,,,,,,,
+Distance,334,,,,,,,,,,,,
+TravelTime,334,,,,,,,,,,,,
+Right Channeled,334,,,,,,,,,,,,
+Alignment,334,,,,,,,,,,,,
+Enter Blocked,334,,,,,,,,,,,,
+HeadwayFact,334,,,,,,,,,,,,
+Turning Speed,334,,,,,,,,,,,,
+FirstDetect,334,,,,,,,,,,,,
+LastDetect,334,,,,,,,,,,,,
+DetectPhase1,334,,,,,,,,,,,,
+DetectPhase2,334,,,,,,,,,,,,
+DetectPhase3,334,,,,,,,,,,,,
+DetectPhase4,334,,,,,,,,,,,,
+SwitchPhase,334,,,,,,,,,,,,
+numDetects,334,,,,,,,,,,,,
+DetectPos1,334,,,,,,,,,,,,
+DetectSize1,334,25.0,50.0,,25.0,50.0,,,50.0,,25.0,50.0,
+DetectType1,334,,,,,,,,,,,,
+DetectExtend1,334,,,,,,,,,,,,
+DetectQueue1,334,,,,,,,,,,,,
+DetectDelay1,334,,,,,,,,,,,,
+Exit Lanes,334,,,,,,,,,,,,
+CBD,334,,,,,,,,,,,,
+Lane Group Flow,334,,,,,,,,,,,,
+Up Node,386,,,,,,,,,,,,
+Dest Node,386,,,,,,,,,,,,
+Lanes,386,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,
+Shared,386,0.0,2.0,,0.0,2.0,2.0,0.0,2.0,2.0,1.0,1.0,
+Width,386,,,,,,,,,,,,
+Storage,386,,,,,,,,,,,,
+Taper,386,,,,,,,,,,,,
+StLanes,386,,,,,,,,,,,,
+Grade,386,,,,,,,,,,,,
+Speed,386,,,,,,,,,,,,
+Phase1,386,1.0,6.0,,5.0,2.0,,3.0,8.0,,4.0,4.0,
+PermPhase1,386,2.0,,,6.0,,2.0,8.0,,8.0,4.0,,
+LostTime,386,,,,,,,,,,,,
+Lost Time Adjust,386,,,,,,,,,,,,
+IdealFlow,386,,,,,,,,,,,,
+SatFlow,386,,,,,,,,,,,,
+SatFlowPerm,386,,,,,,,,,,,,
+Allow RTOR,386,,,,,,1.0,,,1.0,,,
+SatFlowRTOR,386,,,,,,,,,,,,
+Volume,386,,,,,,,,,,,,
+Peds,386,,,,,,,,,,,,
+Bicycles,386,,,,,,,,,,,,
+PHF,386,,,,,,,,,,,,
+Growth,386,,,,,,,,,,,,
+HeavyVehicles,386,,,,,,,,,,,,
+BusStops,386,,,,,,,,,,,,
+Midblock,386,,,,,,,,,,,,
+Distance,386,,,,,,,,,,,,
+TravelTime,386,,,,,,,,,,,,
+Right Channeled,386,,,,,,,,,,,,
+Alignment,386,,,,,,,,,,,,
+Enter Blocked,386,,,,,,,,,,,,
+HeadwayFact,386,,,,,,,,,,,,
+Turning Speed,386,,,,,,,,,,,,
+FirstDetect,386,,,,,,,,,,,,
+LastDetect,386,,,,,,,,,,,,
+DetectPhase1,386,,,,,,,,,,,,
+DetectPhase2,386,,,,,,,,,,,,
+DetectPhase3,386,,,,,,,,,,,,
+DetectPhase4,386,,,,,,,,,,,,
+SwitchPhase,386,,,,,,,,,,,,
+numDetects,386,,,,,,,,,,,,
+DetectPos1,386,,,,,,,,,,,,
+DetectSize1,386,25.0,50.0,,25.0,50.0,,25.0,50.0,,25.0,50.0,
+DetectType1,386,,,,,,,,,,,,
+DetectExtend1,386,,,,,,,,,,,,
+DetectQueue1,386,,,,,,,,,,,,
+DetectDelay1,386,,,,,,,,,,,,
+Exit Lanes,386,,,,,,,,,,,,
+CBD,386,,,,,,,,,,,,
+Lane Group Flow,386,,,,,,,,,,,,
+Up Node,399,,,,,,,,,,,,
+Dest Node,399,,,,,,,,,,,,
+Lanes,399,1.0,1.0,,,1.0,1.0,1.0,,1.0,,,
+Shared,399,0.0,0.0,,,2.0,2.0,0.0,,0.0,,,
+Width,399,,,,,,,,,,,,
+Storage,399,,,,,,,,,,,,
+Taper,399,,,,,,,,,,,,
+StLanes,399,,,,,,,,,,,,
+Grade,399,,,,,,,,,,,,
+Speed,399,,,,,,,,,,,,
+Phase1,399,1.0,6.0,,,2.0,,4.0,,,,,
+PermPhase1,399,2.0,,,,,2.0,8.0,,4.0,,,
+LostTime,399,,,,,,,,,,,,
+Lost Time Adjust,399,,,,,,,,,,,,
+IdealFlow,399,,,,,,,,,,,,
+SatFlow,399,,,,,,,,,,,,
+SatFlowPerm,399,,,,,,,,,,,,
+Allow RTOR,399,,,,,,1.0,,,1.0,,,
+SatFlowRTOR,399,,,,,,,,,,,,
+Volume,399,,,,,,,,,,,,
+Peds,399,,,,,,,,,,,,
+Bicycles,399,,,,,,,,,,,,
+PHF,399,,,,,,,,,,,,
+Growth,399,,,,,,,,,,,,
+HeavyVehicles,399,,,,,,,,,,,,
+BusStops,399,,,,,,,,,,,,
+Midblock,399,,,,,,,,,,,,
+Distance,399,,,,,,,,,,,,
+TravelTime,399,,,,,,,,,,,,
+Right Channeled,399,,,,,,,,,,,,
+Alignment,399,,,,,,,,,,,,
+Enter Blocked,399,,,,,,,,,,,,
+HeadwayFact,399,,,,,,,,,,,,
+Turning Speed,399,,,,,,,,,,,,
+FirstDetect,399,,,,,,,,,,,,
+LastDetect,399,,,,,,,,,,,,
+DetectPhase1,399,,,,,,,,,,,,
+DetectPhase2,399,,,,,,,,,,,,
+DetectPhase3,399,,,,,,,,,,,,
+DetectPhase4,399,,,,,,,,,,,,
+SwitchPhase,399,,,,,,,,,,,,
+numDetects,399,,,,,,,,,,,,
+DetectPos1,399,,,,,,,,,,,,
+DetectSize1,399,25.0,50.0,,,50.0,,25.0,,,,,
+DetectType1,399,,,,,,,,,,,,
+DetectExtend1,399,,,,,,,,,,,,
+DetectQueue1,399,,,,,,,,,,,,
+DetectDelay1,399,,,,,,,,,,,,
+Exit Lanes,399,,,,,,,,,,,,
+CBD,399,,,,,,,,,,,,
+Lane Group Flow,399,,,,,,,,,,,,
+Up Node,418,,,,,,,,,,,,
+Dest Node,418,,,,,,,,,,,,
+Lanes,418,1.0,1.0,2.0,1.0,1.0,,,,,,,
+Shared,418,1.0,0.0,2.0,0.0,0.0,,,,,,,
+Width,418,,,,,,,,,,,,
+Storage,418,,,,,,,,,,,,
+Taper,418,,,,,,,,,,,,
+StLanes,418,,,,,,,,,,,,
+Grade,418,,,,,,,,,,,,
+Speed,418,,,,,,,,,,,,
+Phase1,418,5.0,6.0,,5.0,2.0,,,,,,,
+PermPhase1,418,2.0,,6.0,6.0,,,,,,,,
+LostTime,418,,,,,,,,,,,,
+Lost Time Adjust,418,,,,,,,,,,,,
+IdealFlow,418,,,,,,,,,,,,
+SatFlow,418,,,,,,,,,,,,
+SatFlowPerm,418,,,,,,,,,,,,
+Allow RTOR,418,,,1.0,,,,,,,,,
+SatFlowRTOR,418,,,,,,,,,,,,
+Volume,418,,,,,,,,,,,,
+Peds,418,,,,,,,,,,,,
+Bicycles,418,,,,,,,,,,,,
+PHF,418,,,,,,,,,,,,
+Growth,418,,,,,,,,,,,,
+HeavyVehicles,418,,,,,,,,,,,,
+BusStops,418,,,,,,,,,,,,
+Midblock,418,,,,,,,,,,,,
+Distance,418,,,,,,,,,,,,
+TravelTime,418,,,,,,,,,,,,
+Right Channeled,418,,,,,,,,,,,,
+Alignment,418,,,,,,,,,,,,
+Enter Blocked,418,,,,,,,,,,,,
+HeadwayFact,418,,,,,,,,,,,,
+Turning Speed,418,,,,,,,,,,,,
+FirstDetect,418,,,,,,,,,,,,
+LastDetect,418,,,,,,,,,,,,
+DetectPhase1,418,,,,,,,,,,,,
+DetectPhase2,418,,,,,,,,,,,,
+DetectPhase3,418,,,,,,,,,,,,
+DetectPhase4,418,,,,,,,,,,,,
+SwitchPhase,418,,,,,,,,,,,,
+numDetects,418,,,,,,,,,,,,
+DetectPos1,418,,,,,,,,,,,,
+DetectSize1,418,25.0,50.0,,25.0,50.0,,,,,,,
+DetectType1,418,,,,,,,,,,,,
+DetectExtend1,418,,,,,,,,,,,,
+DetectQueue1,418,,,,,,,,,,,,
+DetectDelay1,418,,,,,,,,,,,,
+Exit Lanes,418,,,,,,,,,,,,
+CBD,418,,,,,,,,,,,,
+Lane Group Flow,418,,,,,,,,,,,,
+Up Node,420,,,,,,,,,,,,
+Dest Node,420,,,,,,,,,,,,
+Lanes,420,2.0,2.0,2.0,1.0,1.0,1.0,,,,,,
+Shared,420,1.0,3.0,2.0,1.0,3.0,2.0,,,,,,
+Width,420,,,,,,,,,,,,
+Storage,420,,,,,,,,,,,,
+Taper,420,,,,,,,,,,,,
+StLanes,420,,,,,,,,,,,,
+Grade,420,,,,,,,,,,,,
+Speed,420,,,,,,,,,,,,
+Phase1,420,4.0,4.0,,2.0,2.0,,,,,,,
+PermPhase1,420,2.0,,4.0,2.0,,2.0,,,,,,
+LostTime,420,,,,,,,,,,,,
+Lost Time Adjust,420,,,,,,,,,,,,
+IdealFlow,420,,,,,,,,,,,,
+SatFlow,420,,,,,,,,,,,,
+SatFlowPerm,420,,,,,,,,,,,,
+Allow RTOR,420,,,1.0,,,1.0,,,,,,
+SatFlowRTOR,420,,,,,,,,,,,,
+Volume,420,,,,,,,,,,,,
+Peds,420,,,,,,,,,,,,
+Bicycles,420,,,,,,,,,,,,
+PHF,420,,,,,,,,,,,,
+Growth,420,,,,,,,,,,,,
+HeavyVehicles,420,,,,,,,,,,,,
+BusStops,420,,,,,,,,,,,,
+Midblock,420,,,,,,,,,,,,
+Distance,420,,,,,,,,,,,,
+TravelTime,420,,,,,,,,,,,,
+Right Channeled,420,,,,,,,,,,,,
+Alignment,420,,,,,,,,,,,,
+Enter Blocked,420,,,,,,,,,,,,
+HeadwayFact,420,,,,,,,,,,,,
+Turning Speed,420,,,,,,,,,,,,
+FirstDetect,420,,,,,,,,,,,,
+LastDetect,420,,,,,,,,,,,,
+DetectPhase1,420,,,,,,,,,,,,
+DetectPhase2,420,,,,,,,,,,,,
+DetectPhase3,420,,,,,,,,,,,,
+DetectPhase4,420,,,,,,,,,,,,
+SwitchPhase,420,,,,,,,,,,,,
+numDetects,420,,,,,,,,,,,,
+DetectPos1,420,,,,,,,,,,,,
+DetectSize1,420,25.0,50.0,,25.0,50.0,,,,,,,
+DetectType1,420,,,,,,,,,,,,
+DetectExtend1,420,,,,,,,,,,,,
+DetectQueue1,420,,,,,,,,,,,,
+DetectDelay1,420,,,,,,,,,,,,
+Exit Lanes,420,,,,,,,,,,,,
+CBD,420,,,,,,,,,,,,
+Lane Group Flow,420,,,,,,,,,,,,
+Up Node,M22,,,,,,,,,,,,
+Dest Node,M22,,,,,,,,,,,,
+Lanes,M22,,,1.0,,1.0,1.0,,,,,,
+Shared,M22,,,0.0,,0.0,2.0,,,,,,
+Width,M22,,,,,,,,,,,,
+Storage,M22,,,,,,,,,,,,
+Taper,M22,,,,,,,,,,,,
+StLanes,M22,,,,,,,,,,,,
+Grade,M22,,,,,,,,,,,,
+Speed,M22,,,,,,,,,,,,
+Phase1,M22,,,,,2.0,,,,,,,
+PermPhase1,M22,,,4.0,,,2.0,,,,,,
+LostTime,M22,,,,,,,,,,,,
+Lost Time Adjust,M22,,,,,,,,,,,,
+IdealFlow,M22,,,,,,,,,,,,
+SatFlow,M22,,,,,,,,,,,,
+SatFlowPerm,M22,,,,,,,,,,,,
+Allow RTOR,M22,,,1.0,,,1.0,,,,,,
+SatFlowRTOR,M22,,,,,,,,,,,,
+Volume,M22,,,,,,,,,,,,
+Peds,M22,,,,,,,,,,,,
+Bicycles,M22,,,,,,,,,,,,
+PHF,M22,,,,,,,,,,,,
+Growth,M22,,,,,,,,,,,,
+HeavyVehicles,M22,,,,,,,,,,,,
+BusStops,M22,,,,,,,,,,,,
+Midblock,M22,,,,,,,,,,,,
+Distance,M22,,,,,,,,,,,,
+TravelTime,M22,,,,,,,,,,,,
+Right Channeled,M22,,,,,,,,,,,,
+Alignment,M22,,,,,,,,,,,,
+Enter Blocked,M22,,,,,,,,,,,,
+HeadwayFact,M22,,,,,,,,,,,,
+Turning Speed,M22,,,,,,,,,,,,
+FirstDetect,M22,,,,,,,,,,,,
+LastDetect,M22,,,,,,,,,,,,
+DetectPhase1,M22,,,,,,,,,,,,
+DetectPhase2,M22,,,,,,,,,,,,
+DetectPhase3,M22,,,,,,,,,,,,
+DetectPhase4,M22,,,,,,,,,,,,
+SwitchPhase,M22,,,,,,,,,,,,
+numDetects,M22,,,,,,,,,,,,
+DetectPos1,M22,,,,,,,,,,,,
+DetectSize1,M22,,,,,50.0,,,,,,,
+DetectType1,M22,,,,,,,,,,,,
+DetectExtend1,M22,,,,,,,,,,,,
+DetectQueue1,M22,,,,,,,,,,,,
+DetectDelay1,M22,,,,,,,,,,,,
+Exit Lanes,M22,,,,,,,,,,,,
+CBD,M22,,,,,,,,,,,,
+Lane Group Flow,M22,,,,,,,,,,,,
+Up Node,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Dest Node,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Lanes,cluster105_262_cluster_107_364_365_366,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,
+Shared,cluster105_262_cluster_107_364_365_366,0.0,0.0,2.0,0.0,0.0,2.0,1.0,3.0,2.0,1.0,1.0,
+Width,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Storage,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Taper,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+StLanes,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Grade,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Speed,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Phase1,cluster105_262_cluster_107_364_365_366,5.0,6.0,,5.0,2.0,,4.0,4.0,,3.0,3.0,
+PermPhase1,cluster105_262_cluster_107_364_365_366,2.0,,6.0,6.0,,2.0,3.0,,4.0,4.0,,
+LostTime,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Lost Time Adjust,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+IdealFlow,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+SatFlow,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+SatFlowPerm,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Allow RTOR,cluster105_262_cluster_107_364_365_366,,,1.0,,,1.0,,,1.0,,,
+SatFlowRTOR,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Volume,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Peds,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Bicycles,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+PHF,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Growth,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+HeavyVehicles,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+BusStops,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Midblock,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Distance,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+TravelTime,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Right Channeled,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Alignment,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Enter Blocked,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+HeadwayFact,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Turning Speed,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+FirstDetect,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+LastDetect,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+DetectPhase1,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+DetectPhase2,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+DetectPhase3,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+DetectPhase4,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+SwitchPhase,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+numDetects,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+DetectPos1,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+DetectSize1,cluster105_262_cluster_107_364_365_366,25.0,50.0,,25.0,50.0,,25.0,50.0,,25.0,50.0,
+DetectType1,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+DetectExtend1,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+DetectQueue1,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+DetectDelay1,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Exit Lanes,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+CBD,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Lane Group Flow,cluster105_262_cluster_107_364_365_366,,,,,,,,,,,,
+Up Node,cluster138_70,,,,,,,,,,,,
+Dest Node,cluster138_70,,,,,,,,,,,,
+Lanes,cluster138_70,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Shared,cluster138_70,0.0,3.0,2.0,0.0,3.0,2.0,1.0,3.0,2.0,1.0,3.0,2.0
+Width,cluster138_70,,,,,,,,,,,,
+Storage,cluster138_70,,,,,,,,,,,,
+Taper,cluster138_70,,,,,,,,,,,,
+StLanes,cluster138_70,,,,,,,,,,,,
+Grade,cluster138_70,,,,,,,,,,,,
+Speed,cluster138_70,,,,,,,,,,,,
+Phase1,cluster138_70,1.0,2.0,,5.0,6.0,,7.0,8.0,,7.0,4.0,
+PermPhase1,cluster138_70,6.0,,2.0,6.0,,6.0,4.0,,8.0,4.0,,4.0
+LostTime,cluster138_70,,,,,,,,,,,,
+Lost Time Adjust,cluster138_70,,,,,,,,,,,,
+IdealFlow,cluster138_70,,,,,,,,,,,,
+SatFlow,cluster138_70,,,,,,,,,,,,
+SatFlowPerm,cluster138_70,,,,,,,,,,,,
+Allow RTOR,cluster138_70,,,1.0,,,1.0,,,1.0,,,1.0
+SatFlowRTOR,cluster138_70,,,,,,,,,,,,
+Volume,cluster138_70,,,,,,,,,,,,
+Peds,cluster138_70,,,,,,,,,,,,
+Bicycles,cluster138_70,,,,,,,,,,,,
+PHF,cluster138_70,,,,,,,,,,,,
+Growth,cluster138_70,,,,,,,,,,,,
+HeavyVehicles,cluster138_70,,,,,,,,,,,,
+BusStops,cluster138_70,,,,,,,,,,,,
+Midblock,cluster138_70,,,,,,,,,,,,
+Distance,cluster138_70,,,,,,,,,,,,
+TravelTime,cluster138_70,,,,,,,,,,,,
+Right Channeled,cluster138_70,,,,,,,,,,,,
+Alignment,cluster138_70,,,,,,,,,,,,
+Enter Blocked,cluster138_70,,,,,,,,,,,,
+HeadwayFact,cluster138_70,,,,,,,,,,,,
+Turning Speed,cluster138_70,,,,,,,,,,,,
+FirstDetect,cluster138_70,,,,,,,,,,,,
+LastDetect,cluster138_70,,,,,,,,,,,,
+DetectPhase1,cluster138_70,,,,,,,,,,,,
+DetectPhase2,cluster138_70,,,,,,,,,,,,
+DetectPhase3,cluster138_70,,,,,,,,,,,,
+DetectPhase4,cluster138_70,,,,,,,,,,,,
+SwitchPhase,cluster138_70,,,,,,,,,,,,
+numDetects,cluster138_70,,,,,,,,,,,,
+DetectPos1,cluster138_70,,,,,,,,,,,,
+DetectSize1,cluster138_70,25.0,50.0,,25.0,50.0,,25.0,50.0,,25.0,50.0,
+DetectType1,cluster138_70,,,,,,,,,,,,
+DetectExtend1,cluster138_70,,,,,,,,,,,,
+DetectQueue1,cluster138_70,,,,,,,,,,,,
+DetectDelay1,cluster138_70,,,,,,,,,,,,
+Exit Lanes,cluster138_70,,,,,,,,,,,,
+CBD,cluster138_70,,,,,,,,,,,,
+Lane Group Flow,cluster138_70,,,,,,,,,,,,
+Up Node,cluster141_cluster_140_25,,,,,,,,,,,,
+Dest Node,cluster141_cluster_140_25,,,,,,,,,,,,
+Lanes,cluster141_cluster_140_25,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Shared,cluster141_cluster_140_25,,0.0,2.0,0.0,0.0,2.0,0.0,2.0,2.0,1.0,3.0,0.0
+Width,cluster141_cluster_140_25,,,,,,,,,,,,
+Storage,cluster141_cluster_140_25,,,,,,,,,,,,
+Taper,cluster141_cluster_140_25,,,,,,,,,,,,
+StLanes,cluster141_cluster_140_25,,,,,,,,,,,,
+Grade,cluster141_cluster_140_25,,,,,,,,,,,,
+Speed,cluster141_cluster_140_25,,,,,,,,,,,,
+Phase1,cluster141_cluster_140_25,,6.0,,5.0,2.0,,7.0,4.0,,3.0,4.0,
+PermPhase1,cluster141_cluster_140_25,,,6.0,6.0,,2.0,8.0,,4.0,8.0,,4.0
+LostTime,cluster141_cluster_140_25,,,,,,,,,,,,
+Lost Time Adjust,cluster141_cluster_140_25,,,,,,,,,,,,
+IdealFlow,cluster141_cluster_140_25,,,,,,,,,,,,
+SatFlow,cluster141_cluster_140_25,,,,,,,,,,,,
+SatFlowPerm,cluster141_cluster_140_25,,,,,,,,,,,,
+Allow RTOR,cluster141_cluster_140_25,,,1.0,,,1.0,,,1.0,,,1.0
+SatFlowRTOR,cluster141_cluster_140_25,,,,,,,,,,,,
+Volume,cluster141_cluster_140_25,,,,,,,,,,,,
+Peds,cluster141_cluster_140_25,,,,,,,,,,,,
+Bicycles,cluster141_cluster_140_25,,,,,,,,,,,,
+PHF,cluster141_cluster_140_25,,,,,,,,,,,,
+Growth,cluster141_cluster_140_25,,,,,,,,,,,,
+HeavyVehicles,cluster141_cluster_140_25,,,,,,,,,,,,
+BusStops,cluster141_cluster_140_25,,,,,,,,,,,,
+Midblock,cluster141_cluster_140_25,,,,,,,,,,,,
+Distance,cluster141_cluster_140_25,,,,,,,,,,,,
+TravelTime,cluster141_cluster_140_25,,,,,,,,,,,,
+Right Channeled,cluster141_cluster_140_25,,,,,,,,,,,,
+Alignment,cluster141_cluster_140_25,,,,,,,,,,,,
+Enter Blocked,cluster141_cluster_140_25,,,,,,,,,,,,
+HeadwayFact,cluster141_cluster_140_25,,,,,,,,,,,,
+Turning Speed,cluster141_cluster_140_25,,,,,,,,,,,,
+FirstDetect,cluster141_cluster_140_25,,,,,,,,,,,,
+LastDetect,cluster141_cluster_140_25,,,,,,,,,,,,
+DetectPhase1,cluster141_cluster_140_25,,,,,,,,,,,,
+DetectPhase2,cluster141_cluster_140_25,,,,,,,,,,,,
+DetectPhase3,cluster141_cluster_140_25,,,,,,,,,,,,
+DetectPhase4,cluster141_cluster_140_25,,,,,,,,,,,,
+SwitchPhase,cluster141_cluster_140_25,,,,,,,,,,,,
+numDetects,cluster141_cluster_140_25,,,,,,,,,,,,
+DetectPos1,cluster141_cluster_140_25,,,,,,,,,,,,
+DetectSize1,cluster141_cluster_140_25,,50.0,,25.0,50.0,,25.0,50.0,,25.0,50.0,
+DetectType1,cluster141_cluster_140_25,,,,,,,,,,,,
+DetectExtend1,cluster141_cluster_140_25,,,,,,,,,,,,
+DetectQueue1,cluster141_cluster_140_25,,,,,,,,,,,,
+DetectDelay1,cluster141_cluster_140_25,,,,,,,,,,,,
+Exit Lanes,cluster141_cluster_140_25,,,,,,,,,,,,
+CBD,cluster141_cluster_140_25,,,,,,,,,,,,
+Lane Group Flow,cluster141_cluster_140_25,,,,,,,,,,,,
+Up Node,cluster153_394,,,,,,,,,,,,
+Dest Node,cluster153_394,,,,,,,,,,,,
+Lanes,cluster153_394,,1.0,,,1.0,,1.0,,1.0,,,
+Shared,cluster153_394,,0.0,,,1.0,,0.0,,0.0,,,
+Width,cluster153_394,,,,,,,,,,,,
+Storage,cluster153_394,,,,,,,,,,,,
+Taper,cluster153_394,,,,,,,,,,,,
+StLanes,cluster153_394,,,,,,,,,,,,
+Grade,cluster153_394,,,,,,,,,,,,
+Speed,cluster153_394,,,,,,,,,,,,
+Phase1,cluster153_394,,6.0,,,2.0,,4.0,,,,,
+PermPhase1,cluster153_394,,,,,,,8.0,,4.0,,,
+LostTime,cluster153_394,,,,,,,,,,,,
+Lost Time Adjust,cluster153_394,,,,,,,,,,,,
+IdealFlow,cluster153_394,,,,,,,,,,,,
+SatFlow,cluster153_394,,,,,,,,,,,,
+SatFlowPerm,cluster153_394,,,,,,,,,,,,
+Allow RTOR,cluster153_394,,,,,,,,,1.0,,,
+SatFlowRTOR,cluster153_394,,,,,,,,,,,,
+Volume,cluster153_394,,,,,,,,,,,,
+Peds,cluster153_394,,,,,,,,,,,,
+Bicycles,cluster153_394,,,,,,,,,,,,
+PHF,cluster153_394,,,,,,,,,,,,
+Growth,cluster153_394,,,,,,,,,,,,
+HeavyVehicles,cluster153_394,,,,,,,,,,,,
+BusStops,cluster153_394,,,,,,,,,,,,
+Midblock,cluster153_394,,,,,,,,,,,,
+Distance,cluster153_394,,,,,,,,,,,,
+TravelTime,cluster153_394,,,,,,,,,,,,
+Right Channeled,cluster153_394,,,,,,,,,,,,
+Alignment,cluster153_394,,,,,,,,,,,,
+Enter Blocked,cluster153_394,,,,,,,,,,,,
+HeadwayFact,cluster153_394,,,,,,,,,,,,
+Turning Speed,cluster153_394,,,,,,,,,,,,
+FirstDetect,cluster153_394,,,,,,,,,,,,
+LastDetect,cluster153_394,,,,,,,,,,,,
+DetectPhase1,cluster153_394,,,,,,,,,,,,
+DetectPhase2,cluster153_394,,,,,,,,,,,,
+DetectPhase3,cluster153_394,,,,,,,,,,,,
+DetectPhase4,cluster153_394,,,,,,,,,,,,
+SwitchPhase,cluster153_394,,,,,,,,,,,,
+numDetects,cluster153_394,,,,,,,,,,,,
+DetectPos1,cluster153_394,,,,,,,,,,,,
+DetectSize1,cluster153_394,,50.0,,,50.0,,25.0,,,,,
+DetectType1,cluster153_394,,,,,,,,,,,,
+DetectExtend1,cluster153_394,,,,,,,,,,,,
+DetectQueue1,cluster153_394,,,,,,,,,,,,
+DetectDelay1,cluster153_394,,,,,,,,,,,,
+Exit Lanes,cluster153_394,,,,,,,,,,,,
+CBD,cluster153_394,,,,,,,,,,,,
+Lane Group Flow,cluster153_394,,,,,,,,,,,,
+Up Node,cluster234_347,,,,,,,,,,,,
+Dest Node,cluster234_347,,,,,,,,,,,,
+Lanes,cluster234_347,1.0,1.0,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Shared,cluster234_347,1.0,1.0,,0.0,0.0,2.0,0.0,2.0,2.0,0.0,2.0,2.0
+Width,cluster234_347,,,,,,,,,,,,
+Storage,cluster234_347,,,,,,,,,,,,
+Taper,cluster234_347,,,,,,,,,,,,
+StLanes,cluster234_347,,,,,,,,,,,,
+Grade,cluster234_347,,,,,,,,,,,,
+Speed,cluster234_347,,,,,,,,,,,,
+Phase1,cluster234_347,1.0,6.0,,5.0,2.0,,7.0,4.0,,3.0,8.0,
+PermPhase1,cluster234_347,2.0,,,6.0,,2.0,8.0,,4.0,4.0,,8.0
+LostTime,cluster234_347,,,,,,,,,,,,
+Lost Time Adjust,cluster234_347,,,,,,,,,,,,
+IdealFlow,cluster234_347,,,,,,,,,,,,
+SatFlow,cluster234_347,,,,,,,,,,,,
+SatFlowPerm,cluster234_347,,,,,,,,,,,,
+Allow RTOR,cluster234_347,,,,,,1.0,,,1.0,,,1.0
+SatFlowRTOR,cluster234_347,,,,,,,,,,,,
+Volume,cluster234_347,,,,,,,,,,,,
+Peds,cluster234_347,,,,,,,,,,,,
+Bicycles,cluster234_347,,,,,,,,,,,,
+PHF,cluster234_347,,,,,,,,,,,,
+Growth,cluster234_347,,,,,,,,,,,,
+HeavyVehicles,cluster234_347,,,,,,,,,,,,
+BusStops,cluster234_347,,,,,,,,,,,,
+Midblock,cluster234_347,,,,,,,,,,,,
+Distance,cluster234_347,,,,,,,,,,,,
+TravelTime,cluster234_347,,,,,,,,,,,,
+Right Channeled,cluster234_347,,,,,,,,,,,,
+Alignment,cluster234_347,,,,,,,,,,,,
+Enter Blocked,cluster234_347,,,,,,,,,,,,
+HeadwayFact,cluster234_347,,,,,,,,,,,,
+Turning Speed,cluster234_347,,,,,,,,,,,,
+FirstDetect,cluster234_347,,,,,,,,,,,,
+LastDetect,cluster234_347,,,,,,,,,,,,
+DetectPhase1,cluster234_347,,,,,,,,,,,,
+DetectPhase2,cluster234_347,,,,,,,,,,,,
+DetectPhase3,cluster234_347,,,,,,,,,,,,
+DetectPhase4,cluster234_347,,,,,,,,,,,,
+SwitchPhase,cluster234_347,,,,,,,,,,,,
+numDetects,cluster234_347,,,,,,,,,,,,
+DetectPos1,cluster234_347,,,,,,,,,,,,
+DetectSize1,cluster234_347,25.0,50.0,,25.0,50.0,,25.0,50.0,,25.0,50.0,
+DetectType1,cluster234_347,,,,,,,,,,,,
+DetectExtend1,cluster234_347,,,,,,,,,,,,
+DetectQueue1,cluster234_347,,,,,,,,,,,,
+DetectDelay1,cluster234_347,,,,,,,,,,,,
+Exit Lanes,cluster234_347,,,,,,,,,,,,
+CBD,cluster234_347,,,,,,,,,,,,
+Lane Group Flow,cluster234_347,,,,,,,,,,,,
+Up Node,cluster_123_124_125,,,,,,,,,,,,
+Dest Node,cluster_123_124_125,,,,,,,,,,,,
+Lanes,cluster_123_124_125,1.0,1.0,1.0,,1.0,1.0,1.0,1.0,,1.0,1.0,1.0
+Shared,cluster_123_124_125,0.0,0.0,2.0,,0.0,2.0,1.0,1.0,,0.0,3.0,2.0
+Width,cluster_123_124_125,,,,,,,,,,,,
+Storage,cluster_123_124_125,,,,,,,,,,,,
+Taper,cluster_123_124_125,,,,,,,,,,,,
+StLanes,cluster_123_124_125,,,,,,,,,,,,
+Grade,cluster_123_124_125,,,,,,,,,,,,
+Speed,cluster_123_124_125,,,,,,,,,,,,
+Phase1,cluster_123_124_125,1.0,6.0,,,2.0,,4.0,4.0,,3.0,2.0,
+PermPhase1,cluster_123_124_125,6.0,,6.0,,,2.0,2.0,,,8.0,,2.0
+LostTime,cluster_123_124_125,,,,,,,,,,,,
+Lost Time Adjust,cluster_123_124_125,,,,,,,,,,,,
+IdealFlow,cluster_123_124_125,,,,,,,,,,,,
+SatFlow,cluster_123_124_125,,,,,,,,,,,,
+SatFlowPerm,cluster_123_124_125,,,,,,,,,,,,
+Allow RTOR,cluster_123_124_125,,,1.0,,,1.0,,,,,,1.0
+SatFlowRTOR,cluster_123_124_125,,,,,,,,,,,,
+Volume,cluster_123_124_125,,,,,,,,,,,,
+Peds,cluster_123_124_125,,,,,,,,,,,,
+Bicycles,cluster_123_124_125,,,,,,,,,,,,
+PHF,cluster_123_124_125,,,,,,,,,,,,
+Growth,cluster_123_124_125,,,,,,,,,,,,
+HeavyVehicles,cluster_123_124_125,,,,,,,,,,,,
+BusStops,cluster_123_124_125,,,,,,,,,,,,
+Midblock,cluster_123_124_125,,,,,,,,,,,,
+Distance,cluster_123_124_125,,,,,,,,,,,,
+TravelTime,cluster_123_124_125,,,,,,,,,,,,
+Right Channeled,cluster_123_124_125,,,,,,,,,,,,
+Alignment,cluster_123_124_125,,,,,,,,,,,,
+Enter Blocked,cluster_123_124_125,,,,,,,,,,,,
+HeadwayFact,cluster_123_124_125,,,,,,,,,,,,
+Turning Speed,cluster_123_124_125,,,,,,,,,,,,
+FirstDetect,cluster_123_124_125,,,,,,,,,,,,
+LastDetect,cluster_123_124_125,,,,,,,,,,,,
+DetectPhase1,cluster_123_124_125,,,,,,,,,,,,
+DetectPhase2,cluster_123_124_125,,,,,,,,,,,,
+DetectPhase3,cluster_123_124_125,,,,,,,,,,,,
+DetectPhase4,cluster_123_124_125,,,,,,,,,,,,
+SwitchPhase,cluster_123_124_125,,,,,,,,,,,,
+numDetects,cluster_123_124_125,,,,,,,,,,,,
+DetectPos1,cluster_123_124_125,,,,,,,,,,,,
+DetectSize1,cluster_123_124_125,25.0,50.0,,,50.0,,25.0,50.0,,25.0,50.0,
+DetectType1,cluster_123_124_125,,,,,,,,,,,,
+DetectExtend1,cluster_123_124_125,,,,,,,,,,,,
+DetectQueue1,cluster_123_124_125,,,,,,,,,,,,
+DetectDelay1,cluster_123_124_125,,,,,,,,,,,,
+Exit Lanes,cluster_123_124_125,,,,,,,,,,,,
+CBD,cluster_123_124_125,,,,,,,,,,,,
+Lane Group Flow,cluster_123_124_125,,,,,,,,,,,,
+Up Node,cluster_61_62_71_76,,,,,,,,,,,,
+Dest Node,cluster_61_62_71_76,,,,,,,,,,,,
+Lanes,cluster_61_62_71_76,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,,1.0,1.0,
+Shared,cluster_61_62_71_76,0.0,0.0,2.0,0.0,0.0,2.0,0.0,0.0,,0.0,0.0,
+Width,cluster_61_62_71_76,,,,,,,,,,,,
+Storage,cluster_61_62_71_76,,,,,,,,,,,,
+Taper,cluster_61_62_71_76,,,,,,,,,,,,
+StLanes,cluster_61_62_71_76,,,,,,,,,,,,
+Grade,cluster_61_62_71_76,,,,,,,,,,,,
+Speed,cluster_61_62_71_76,,,,,,,,,,,,
+Phase1,cluster_61_62_71_76,1.0,6.0,,5.0,2.0,,3.0,8.0,,7.0,4.0,
+PermPhase1,cluster_61_62_71_76,6.0,,6.0,2.0,,2.0,8.0,,,4.0,,
+LostTime,cluster_61_62_71_76,,,,,,,,,,,,
+Lost Time Adjust,cluster_61_62_71_76,,,,,,,,,,,,
+IdealFlow,cluster_61_62_71_76,,,,,,,,,,,,
+SatFlow,cluster_61_62_71_76,,,,,,,,,,,,
+SatFlowPerm,cluster_61_62_71_76,,,,,,,,,,,,
+Allow RTOR,cluster_61_62_71_76,,,1.0,,,1.0,,,,,,
+SatFlowRTOR,cluster_61_62_71_76,,,,,,,,,,,,
+Volume,cluster_61_62_71_76,,,,,,,,,,,,
+Peds,cluster_61_62_71_76,,,,,,,,,,,,
+Bicycles,cluster_61_62_71_76,,,,,,,,,,,,
+PHF,cluster_61_62_71_76,,,,,,,,,,,,
+Growth,cluster_61_62_71_76,,,,,,,,,,,,
+HeavyVehicles,cluster_61_62_71_76,,,,,,,,,,,,
+BusStops,cluster_61_62_71_76,,,,,,,,,,,,
+Midblock,cluster_61_62_71_76,,,,,,,,,,,,
+Distance,cluster_61_62_71_76,,,,,,,,,,,,
+TravelTime,cluster_61_62_71_76,,,,,,,,,,,,
+Right Channeled,cluster_61_62_71_76,,,,,,,,,,,,
+Alignment,cluster_61_62_71_76,,,,,,,,,,,,
+Enter Blocked,cluster_61_62_71_76,,,,,,,,,,,,
+HeadwayFact,cluster_61_62_71_76,,,,,,,,,,,,
+Turning Speed,cluster_61_62_71_76,,,,,,,,,,,,
+FirstDetect,cluster_61_62_71_76,,,,,,,,,,,,
+LastDetect,cluster_61_62_71_76,,,,,,,,,,,,
+DetectPhase1,cluster_61_62_71_76,,,,,,,,,,,,
+DetectPhase2,cluster_61_62_71_76,,,,,,,,,,,,
+DetectPhase3,cluster_61_62_71_76,,,,,,,,,,,,
+DetectPhase4,cluster_61_62_71_76,,,,,,,,,,,,
+SwitchPhase,cluster_61_62_71_76,,,,,,,,,,,,
+numDetects,cluster_61_62_71_76,,,,,,,,,,,,
+DetectPos1,cluster_61_62_71_76,,,,,,,,,,,,
+DetectSize1,cluster_61_62_71_76,25.0,50.0,,25.0,50.0,,25.0,50.0,,25.0,50.0,
+DetectType1,cluster_61_62_71_76,,,,,,,,,,,,
+DetectExtend1,cluster_61_62_71_76,,,,,,,,,,,,
+DetectQueue1,cluster_61_62_71_76,,,,,,,,,,,,
+DetectDelay1,cluster_61_62_71_76,,,,,,,,,,,,
+Exit Lanes,cluster_61_62_71_76,,,,,,,,,,,,
+CBD,cluster_61_62_71_76,,,,,,,,,,,,
+Lane Group Flow,cluster_61_62_71_76,,,,,,,,,,,,
+Up Node,cluster_78_79,,,,,,,,,,,,
+Dest Node,cluster_78_79,,,,,,,,,,,,
+Lanes,cluster_78_79,,1.0,1.0,1.0,1.0,1.0,1.0,,1.0,1.0,1.0,1.0
+Shared,cluster_78_79,,0.0,2.0,0.0,2.0,2.0,0.0,,2.0,0.0,2.0,2.0
+Width,cluster_78_79,,,,,,,,,,,,
+Storage,cluster_78_79,,,,,,,,,,,,
+Taper,cluster_78_79,,,,,,,,,,,,
+StLanes,cluster_78_79,,,,,,,,,,,,
+Grade,cluster_78_79,,,,,,,,,,,,
+Speed,cluster_78_79,,,,,,,,,,,,
+Phase1,cluster_78_79,,6.0,,2.0,2.0,,4.0,,,3.0,3.0,
+PermPhase1,cluster_78_79,,,6.0,6.0,,2.0,8.0,,4.0,4.0,,3.0
+LostTime,cluster_78_79,,,,,,,,,,,,
+Lost Time Adjust,cluster_78_79,,,,,,,,,,,,
+IdealFlow,cluster_78_79,,,,,,,,,,,,
+SatFlow,cluster_78_79,,,,,,,,,,,,
+SatFlowPerm,cluster_78_79,,,,,,,,,,,,
+Allow RTOR,cluster_78_79,,,1.0,,,1.0,,,1.0,,,1.0
+SatFlowRTOR,cluster_78_79,,,,,,,,,,,,
+Volume,cluster_78_79,,,,,,,,,,,,
+Peds,cluster_78_79,,,,,,,,,,,,
+Bicycles,cluster_78_79,,,,,,,,,,,,
+PHF,cluster_78_79,,,,,,,,,,,,
+Growth,cluster_78_79,,,,,,,,,,,,
+HeavyVehicles,cluster_78_79,,,,,,,,,,,,
+BusStops,cluster_78_79,,,,,,,,,,,,
+Midblock,cluster_78_79,,,,,,,,,,,,
+Distance,cluster_78_79,,,,,,,,,,,,
+TravelTime,cluster_78_79,,,,,,,,,,,,
+Right Channeled,cluster_78_79,,,,,,,,,,,,
+Alignment,cluster_78_79,,,,,,,,,,,,
+Enter Blocked,cluster_78_79,,,,,,,,,,,,
+HeadwayFact,cluster_78_79,,,,,,,,,,,,
+Turning Speed,cluster_78_79,,,,,,,,,,,,
+FirstDetect,cluster_78_79,,,,,,,,,,,,
+LastDetect,cluster_78_79,,,,,,,,,,,,
+DetectPhase1,cluster_78_79,,,,,,,,,,,,
+DetectPhase2,cluster_78_79,,,,,,,,,,,,
+DetectPhase3,cluster_78_79,,,,,,,,,,,,
+DetectPhase4,cluster_78_79,,,,,,,,,,,,
+SwitchPhase,cluster_78_79,,,,,,,,,,,,
+numDetects,cluster_78_79,,,,,,,,,,,,
+DetectPos1,cluster_78_79,,,,,,,,,,,,
+DetectSize1,cluster_78_79,,50.0,,25.0,50.0,,25.0,,,25.0,50.0,
+DetectType1,cluster_78_79,,,,,,,,,,,,
+DetectExtend1,cluster_78_79,,,,,,,,,,,,
+DetectQueue1,cluster_78_79,,,,,,,,,,,,
+DetectDelay1,cluster_78_79,,,,,,,,,,,,
+Exit Lanes,cluster_78_79,,,,,,,,,,,,
+CBD,cluster_78_79,,,,,,,,,,,,
+Lane Group Flow,cluster_78_79,,,,,,,,,,,,
+Up Node,cluster_87_90,,,,,,,,,,,,
+Dest Node,cluster_87_90,,,,,,,,,,,,
+Lanes,cluster_87_90,,1.0,1.0,1.0,1.0,,,,,1.0,,
+Shared,cluster_87_90,,2.0,2.0,0.0,1.0,,,,,0.0,,
+Width,cluster_87_90,,,,,,,,,,,,
+Storage,cluster_87_90,,,,,,,,,,,,
+Taper,cluster_87_90,,,,,,,,,,,,
+StLanes,cluster_87_90,,,,,,,,,,,,
+Grade,cluster_87_90,,,,,,,,,,,,
+Speed,cluster_87_90,,,,,,,,,,,,
+Phase1,cluster_87_90,,6.0,,5.0,2.0,,,,,4.0,,
+PermPhase1,cluster_87_90,,,6.0,6.0,,,,,,4.0,,
+LostTime,cluster_87_90,,,,,,,,,,,,
+Lost Time Adjust,cluster_87_90,,,,,,,,,,,,
+IdealFlow,cluster_87_90,,,,,,,,,,,,
+SatFlow,cluster_87_90,,,,,,,,,,,,
+SatFlowPerm,cluster_87_90,,,,,,,,,,,,
+Allow RTOR,cluster_87_90,,,1.0,,,,,,,,,
+SatFlowRTOR,cluster_87_90,,,,,,,,,,,,
+Volume,cluster_87_90,,,,,,,,,,,,
+Peds,cluster_87_90,,,,,,,,,,,,
+Bicycles,cluster_87_90,,,,,,,,,,,,
+PHF,cluster_87_90,,,,,,,,,,,,
+Growth,cluster_87_90,,,,,,,,,,,,
+HeavyVehicles,cluster_87_90,,,,,,,,,,,,
+BusStops,cluster_87_90,,,,,,,,,,,,
+Midblock,cluster_87_90,,,,,,,,,,,,
+Distance,cluster_87_90,,,,,,,,,,,,
+TravelTime,cluster_87_90,,,,,,,,,,,,
+Right Channeled,cluster_87_90,,,,,,,,,,,,
+Alignment,cluster_87_90,,,,,,,,,,,,
+Enter Blocked,cluster_87_90,,,,,,,,,,,,
+HeadwayFact,cluster_87_90,,,,,,,,,,,,
+Turning Speed,cluster_87_90,,,,,,,,,,,,
+FirstDetect,cluster_87_90,,,,,,,,,,,,
+LastDetect,cluster_87_90,,,,,,,,,,,,
+DetectPhase1,cluster_87_90,,,,,,,,,,,,
+DetectPhase2,cluster_87_90,,,,,,,,,,,,
+DetectPhase3,cluster_87_90,,,,,,,,,,,,
+DetectPhase4,cluster_87_90,,,,,,,,,,,,
+SwitchPhase,cluster_87_90,,,,,,,,,,,,
+numDetects,cluster_87_90,,,,,,,,,,,,
+DetectPos1,cluster_87_90,,,,,,,,,,,,
+DetectSize1,cluster_87_90,,50.0,,25.0,50.0,,,,,25.0,,
+DetectType1,cluster_87_90,,,,,,,,,,,,
+DetectExtend1,cluster_87_90,,,,,,,,,,,,
+DetectQueue1,cluster_87_90,,,,,,,,,,,,
+DetectDelay1,cluster_87_90,,,,,,,,,,,,
+Exit Lanes,cluster_87_90,,,,,,,,,,,,
+CBD,cluster_87_90,,,,,,,,,,,,
+Lane Group Flow,cluster_87_90,,,,,,,,,,,,
+
+[Timeplans]
+Timing Plan Settings
+RECORDNAME,INTID,DATA
+Control Type,128,3
+Cycle Length,128,140
+Lock Timings,128,1
+Referenced To,128,3
+Reference Phase,128,206
+Offset,128,110
+Master,128,0
+Yield,128,0
+Node 0,128,7158
+Node 1,128,0
+Control Type,133,3
+Cycle Length,133,140
+Lock Timings,133,1
+Referenced To,133,3
+Reference Phase,133,206
+Offset,133,30
+Master,133,0
+Yield,133,0
+Node 0,133,7159
+Node 1,133,0
+Control Type,241,3
+Cycle Length,241,140
+Lock Timings,241,1
+Referenced To,241,3
+Reference Phase,241,206
+Offset,241,16
+Master,241,0
+Yield,241,0
+Node 0,241,7160
+Node 1,241,0
+Control Type,273,3
+Cycle Length,273,140
+Lock Timings,273,1
+Referenced To,273,3
+Reference Phase,273,206
+Offset,273,59
+Master,273,0
+Yield,273,0
+Node 0,273,7176
+Node 1,273,0
+Control Type,282,3
+Cycle Length,282,140
+Lock Timings,282,1
+Referenced To,282,3
+Reference Phase,282,206
+Offset,282,98
+Master,282,0
+Yield,282,0
+Node 0,282,7143
+Node 1,282,0
+Control Type,310,3
+Cycle Length,310,140
+Lock Timings,310,1
+Referenced To,310,3
+Reference Phase,310,206
+Offset,310,65
+Master,310,0
+Yield,310,0
+Node 0,310,7181
+Node 1,310,0
+Control Type,334,3
+Cycle Length,334,140
+Lock Timings,334,1
+Referenced To,334,3
+Reference Phase,334,206
+Offset,334,138
+Master,334,0
+Yield,334,0
+Node 0,334,7162
+Node 1,334,0
+Control Type,386,3
+Cycle Length,386,140
+Lock Timings,386,1
+Referenced To,386,3
+Reference Phase,386,206
+Offset,386,125
+Master,386,0
+Yield,386,0
+Node 0,386,7157
+Node 1,386,0
+Control Type,399,3
+Cycle Length,399,140
+Lock Timings,399,1
+Referenced To,399,3
+Reference Phase,399,206
+Offset,399,4
+Master,399,0
+Yield,399,0
+Node 0,399,7186
+Node 1,399,0
+Control Type,40,3
+Cycle Length,40,140
+Lock Timings,40,1
+Referenced To,40,3
+Reference Phase,40,206
+Offset,40,113
+Master,40,0
+Yield,40,0
+Node 0,40,7177
+Node 1,40,0
+Control Type,418,3
+Cycle Length,418,140
+Lock Timings,418,1
+Referenced To,418,3
+Reference Phase,418,206
+Offset,418,108
+Master,418,0
+Yield,418,0
+Node 0,418,7178
+Node 1,418,0
+Control Type,420,3
+Cycle Length,420,140
+Lock Timings,420,1
+Referenced To,420,3
+Reference Phase,420,206
+Offset,420,51
+Master,420,0
+Yield,420,0
+Node 0,420,7187
+Node 1,420,0
+Control Type,85,3
+Cycle Length,85,140
+Lock Timings,85,1
+Referenced To,85,3
+Reference Phase,85,206
+Offset,85,107
+Master,85,0
+Yield,85,0
+Node 0,85,7153
+Node 1,85,0
+Control Type,M22,3
+Cycle Length,M22,70
+Lock Timings,M22,1
+Referenced To,M22,3
+Reference Phase,M22,2
+Offset,M22,50
+Master,M22,0
+Yield,M22,0
+Node 0,M22,7470
+Node 1,M22,0
+Control Type,cluster105_262_cluster_107_364_365_366,3
+Cycle Length,cluster105_262_cluster_107_364_365_366,140
+Lock Timings,cluster105_262_cluster_107_364_365_366,1
+Referenced To,cluster105_262_cluster_107_364_365_366,3
+Reference Phase,cluster105_262_cluster_107_364_365_366,206
+Offset,cluster105_262_cluster_107_364_365_366,46
+Master,cluster105_262_cluster_107_364_365_366,0
+Yield,cluster105_262_cluster_107_364_365_366,0
+Node 0,cluster105_262_cluster_107_364_365_366,7179
+Node 1,cluster105_262_cluster_107_364_365_366,0
+Control Type,cluster138_70,3
+Cycle Length,cluster138_70,140
+Lock Timings,cluster138_70,1
+Referenced To,cluster138_70,3
+Reference Phase,cluster138_70,206
+Offset,cluster138_70,20
+Master,cluster138_70,0
+Yield,cluster138_70,0
+Node 0,cluster138_70,7152
+Node 1,cluster138_70,0
+Control Type,cluster141_cluster_140_25,3
+Cycle Length,cluster141_cluster_140_25,140
+Lock Timings,cluster141_cluster_140_25,1
+Referenced To,cluster141_cluster_140_25,3
+Reference Phase,cluster141_cluster_140_25,206
+Offset,cluster141_cluster_140_25,48
+Master,cluster141_cluster_140_25,0
+Yield,cluster141_cluster_140_25,0
+Node 0,cluster141_cluster_140_25,7121952
+Node 1,cluster141_cluster_140_25,0
+Control Type,cluster153_394,3
+Cycle Length,cluster153_394,140
+Lock Timings,cluster153_394,1
+Referenced To,cluster153_394,3
+Reference Phase,cluster153_394,206
+Offset,cluster153_394,117
+Master,cluster153_394,0
+Yield,cluster153_394,0
+Node 0,cluster153_394,7150
+Node 1,cluster153_394,0
+Control Type,cluster234_347,3
+Cycle Length,cluster234_347,140
+Lock Timings,cluster234_347,1
+Referenced To,cluster234_347,3
+Reference Phase,cluster234_347,206
+Offset,cluster234_347,24
+Master,cluster234_347,0
+Yield,cluster234_347,0
+Node 0,cluster234_347,7142
+Node 1,cluster234_347,0
+Control Type,cluster_123_124_125,3
+Cycle Length,cluster_123_124_125,140
+Lock Timings,cluster_123_124_125,1
+Referenced To,cluster_123_124_125,3
+Reference Phase,cluster_123_124_125,206
+Offset,cluster_123_124_125,94
+Master,cluster_123_124_125,0
+Yield,cluster_123_124_125,0
+Node 0,cluster_123_124_125,7180
+Node 1,cluster_123_124_125,0
+Control Type,cluster_61_62_71_76,3
+Cycle Length,cluster_61_62_71_76,140
+Lock Timings,cluster_61_62_71_76,1
+Referenced To,cluster_61_62_71_76,3
+Reference Phase,cluster_61_62_71_76,206
+Offset,cluster_61_62_71_76,55
+Master,cluster_61_62_71_76,0
+Yield,cluster_61_62_71_76,0
+Node 0,cluster_61_62_71_76,7141
+Node 1,cluster_61_62_71_76,0
+Control Type,cluster_78_79,3
+Cycle Length,cluster_78_79,140
+Lock Timings,cluster_78_79,1
+Referenced To,cluster_78_79,3
+Reference Phase,cluster_78_79,206
+Offset,cluster_78_79,128
+Master,cluster_78_79,0
+Yield,cluster_78_79,0
+Node 0,cluster_78_79,7161
+Node 1,cluster_78_79,0
+Control Type,cluster_87_90,3
+Cycle Length,cluster_87_90,140
+Lock Timings,cluster_87_90,1
+Referenced To,cluster_87_90,3
+Reference Phase,cluster_87_90,206
+Offset,cluster_87_90,133
+Master,cluster_87_90,0
+Yield,cluster_87_90,0
+Node 0,cluster_87_90,7149
+Node 1,cluster_87_90,0
+
+[Phases]
+Phasing Data
+RECORDNAME,INTID,D1,D2,D3,D4,D5,D6,D7,D8
+BRP,128,112.0,111.0,211.0,212.0,121.0,122.0,221.0,222.0
+MinGreen,128,5.0,12.0,5.0,8.0,5.0,12.0,5.0,8.0
+MaxGreen,128,11.5,65.4,18.2,19.2,12.8,63.4,11.9,25.2
+VehExt,128,2.0,5.0,4.5,3.0,2.0,5.0,2.0,3.0
+TimeBeforeReduce,128,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,128,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,128,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,128,3.5,3.7,3.1,3.8,4.2,3.7,3.1,3.8
+AllRed,128,3.0,2.9,2.7,3.0,3.0,2.9,3.0,3.0
+Recall,128,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,128,0.0,7.0,0.0,5.0,0.0,7.0,0.0,7.0
+DontWalk,128,0.0,15.0,0.0,23.0,0.0,27.0,0.0,19.0
+PedCalls,128,,0.0,,0.0,,0.0,,0.0
+MinSplit,128,,,,,,,,
+DualEntry,128,,,,,,,,
+InhibitMax,128,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,128,,,,,,,,
+End,128,,,,,,,,
+Yield,128,,,,,,,,
+Yield170,128,,,,,,,,
+LocalStart,128,,,,,,,,
+LocalYield,128,,,,,,,,
+LocalYield170,128,,,,,,,,
+ActGreen,128,,,,,,,,
+BRP,133,,111.0,,211.0,,121.0,,
+MinGreen,133,0.0,12.0,0.0,5.0,0.0,12.0,0.0,5.0
+MaxGreen,133,0.0,96.4,0.0,30.3,0.0,96.4,0.0,0.0
+VehExt,133,0.0,5.0,0.0,3.0,0.0,5.0,0.0,3.0
+TimeBeforeReduce,133,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,133,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,133,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,133,0.0,4.4,0.0,3.7,0.0,4.4,0.0,0.0
+AllRed,133,0.0,2.2,0.0,3.0,0.0,2.2,0.0,0.0
+Recall,133,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,133,0.0,7.0,0.0,7.0,0.0,0.0,0.0,7.0
+DontWalk,133,0.0,10.0,0.0,20.0,0.0,0.0,0.0,18.0
+PedCalls,133,,0.0,,0.0,,,,0.0
+MinSplit,133,,,,,,,,
+DualEntry,133,,,,,,,,
+InhibitMax,133,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,133,,,,,,,,
+End,133,,,,,,,,
+Yield,133,,,,,,,,
+Yield170,133,,,,,,,,
+LocalStart,133,,,,,,,,
+LocalYield,133,,,,,,,,
+LocalYield170,133,,,,,,,,
+ActGreen,133,,,,,,,,
+BRP,241,,111.0,,211.0,121.0,122.0,,221.0
+MinGreen,241,0.0,12.0,0.0,10.0,5.0,12.0,0.0,10.0
+MaxGreen,241,0.0,103.3,0.0,23.6,8.6,88.3,0.0,23.6
+VehExt,241,0.0,5.0,0.0,3.0,3.0,5.0,0.0,6.0
+TimeBeforeReduce,241,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,241,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,241,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,241,0.0,4.0,0.0,3.4,3.4,4.0,0.0,3.4
+AllRed,241,0.0,2.7,0.0,3.0,3.0,2.7,0.0,3.0
+Recall,241,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,241,0.0,7.0,0.0,7.0,0.0,7.0,0.0,7.0
+DontWalk,241,0.0,10.0,0.0,24.0,0.0,16.0,0.0,24.0
+PedCalls,241,,0.0,,0.0,,0.0,,0.0
+MinSplit,241,,,,,,,,
+DualEntry,241,,,,,,,,
+InhibitMax,241,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,241,,,,,,,,
+End,241,,,,,,,,
+Yield,241,,,,,,,,
+Yield170,241,,,,,,,,
+LocalStart,241,,,,,,,,
+LocalYield,241,,,,,,,,
+LocalYield170,241,,,,,,,,
+ActGreen,241,,,,,,,,
+BRP,273,,111.0,,211.0,121.0,122.0,221.0,222.0
+MinGreen,273,0.0,12.0,0.0,8.0,5.0,12.0,5.0,8.0
+MaxGreen,273,0.0,75.6,0.0,51.9,9.4,60.6,9.4,36.9
+VehExt,273,0.0,5.0,0.0,3.0,3.0,5.0,2.0,3.0
+TimeBeforeReduce,273,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,273,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,273,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,273,0.0,4.0,0.0,3.1,3.0,4.0,3.0,3.1
+AllRed,273,0.0,2.4,0.0,3.0,2.6,2.4,2.6,3.0
+Recall,273,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,273,0.0,7.0,0.0,7.0,0.0,7.0,0.0,7.0
+DontWalk,273,0.0,16.0,0.0,21.0,0.0,11.0,0.0,21.0
+PedCalls,273,,0.0,,0.0,,0.0,,0.0
+MinSplit,273,,,,,,,,
+DualEntry,273,,,,,,,,
+InhibitMax,273,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,273,,,,,,,,
+End,273,,,,,,,,
+Yield,273,,,,,,,,
+Yield170,273,,,,,,,,
+LocalStart,273,,,,,,,,
+LocalYield,273,,,,,,,,
+LocalYield170,273,,,,,,,,
+ActGreen,273,,,,,,,,
+BRP,282,,111.0,,211.0,121.0,122.0,,221.0
+MinGreen,282,0.0,15.0,0.0,8.0,5.0,15.0,0.0,8.0
+MaxGreen,282,0.0,111.6,0.0,15.3,19.0,63.6,0.0,15.3
+VehExt,282,0.0,4.0,0.0,5.0,3.0,5.0,0.0,3.0
+TimeBeforeReduce,282,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,282,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,282,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,282,0.0,4.2,0.0,4.2,3.0,4.2,0.0,4.2
+AllRed,282,0.0,2.2,0.0,2.5,2.0,2.2,0.0,2.5
+Recall,282,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,282,0.0,0.0,0.0,7.0,0.0,7.0,0.0,7.0
+DontWalk,282,0.0,0.0,0.0,16.0,0.0,11.0,0.0,13.0
+PedCalls,282,,,,0.0,,0.0,,0.0
+MinSplit,282,,,,,,,,
+DualEntry,282,,,,,,,,
+InhibitMax,282,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,282,,,,,,,,
+End,282,,,,,,,,
+Yield,282,,,,,,,,
+Yield170,282,,,,,,,,
+LocalStart,282,,,,,,,,
+LocalYield,282,,,,,,,,
+LocalYield170,282,,,,,,,,
+ActGreen,282,,,,,,,,
+BRP,310,,111.0,,211.0,,121.0,,221.0
+MinGreen,310,0.0,12.0,0.0,8.0,0.0,12.0,0.0,8.0
+MaxGreen,310,0.0,101.4,0.0,26.6,0.0,101.4,0.0,26.6
+VehExt,310,0.0,5.0,0.0,3.0,0.0,5.0,0.0,3.0
+TimeBeforeReduce,310,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,310,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,310,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,310,0.0,3.8,0.0,3.4,0.0,3.8,0.0,3.4
+AllRed,310,0.0,1.8,0.0,3.0,0.0,1.8,0.0,3.0
+Recall,310,0.0,2.0,0.0,2.0,0.0,2.0,0.0,2.0
+Walk,310,0.0,7.0,0.0,7.0,0.0,7.0,0.0,7.0
+DontWalk,310,0.0,11.0,0.0,20.0,0.0,10.0,0.0,20.0
+PedCalls,310,,0.0,,0.0,,0.0,,0.0
+MinSplit,310,,,,,,,,
+DualEntry,310,,,,,,,,
+InhibitMax,310,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,310,,,,,,,,
+End,310,,,,,,,,
+Yield,310,,,,,,,,
+Yield170,310,,,,,,,,
+LocalStart,310,,,,,,,,
+LocalYield,310,,,,,,,,
+LocalYield170,310,,,,,,,,
+ActGreen,310,,,,,,,,
+BRP,334,111.0,112.0,,211.0,122.0,121.0,,221.0
+MinGreen,334,5.0,12.0,0.0,8.0,5.0,12.0,0.0,8.0
+MaxGreen,334,9.2,77.4,0.0,35.5,19.1,67.4,0.0,35.5
+VehExt,334,3.0,5.0,0.0,3.0,4.0,5.0,0.0,3.0
+TimeBeforeReduce,334,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,334,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,334,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,334,3.0,3.6,0.0,3.7,3.0,3.6,0.0,3.7
+AllRed,334,2.8,2.0,0.0,2.8,2.9,2.0,0.0,2.8
+Recall,334,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,334,0.0,10.0,0.0,10.0,0.0,10.0,0.0,10.0
+DontWalk,334,0.0,14.0,0.0,25.0,0.0,20.0,0.0,25.0
+PedCalls,334,,0.0,,0.0,,0.0,,0.0
+MinSplit,334,,,,,,,,
+DualEntry,334,,,,,,,,
+InhibitMax,334,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,334,,,,,,,,
+End,334,,,,,,,,
+Yield,334,,,,,,,,
+Yield170,334,,,,,,,,
+LocalStart,334,,,,,,,,
+LocalYield,334,,,,,,,,
+LocalYield170,334,,,,,,,,
+ActGreen,334,,,,,,,,
+BRP,386,111.0,112.0,,211.0,122.0,121.0,,221.0
+MinGreen,386,5.0,15.0,0.0,8.0,5.0,15.0,0.0,15.0
+MaxGreen,386,14.2,78.7,0.0,28.3,8.7,83.7,0.0,28.3
+VehExt,386,3.5,5.0,0.0,3.0,2.0,5.0,0.0,2.0
+TimeBeforeReduce,386,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,386,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,386,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,386,3.0,4.5,0.0,4.2,3.5,4.5,0.0,4.2
+AllRed,386,2.8,1.8,0.0,2.5,2.8,1.8,0.0,2.5
+Recall,386,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,386,0.0,7.0,0.0,7.0,0.0,7.0,0.0,7.0
+DontWalk,386,0.0,10.0,0.0,13.0,0.0,10.0,0.0,13.0
+PedCalls,386,,0.0,,0.0,,0.0,,0.0
+MinSplit,386,,,,,,,,
+DualEntry,386,,,,,,,,
+InhibitMax,386,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,386,,,,,,,,
+End,386,,,,,,,,
+Yield,386,,,,,,,,
+Yield170,386,,,,,,,,
+LocalStart,386,,,,,,,,
+LocalYield,386,,,,,,,,
+LocalYield170,386,,,,,,,,
+ActGreen,386,,,,,,,,
+BRP,399,,111.0,,211.0,,121.0,,221.0
+MinGreen,399,0.0,12.0,0.0,5.0,0.0,12.0,0.0,8.0
+MaxGreen,399,0.0,98.1,0.0,29.5,0.0,98.1,0.0,29.5
+VehExt,399,0.0,5.0,0.0,3.0,0.0,5.0,0.0,3.0
+TimeBeforeReduce,399,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,399,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,399,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,399,0.0,3.9,0.0,3.0,0.0,3.9,0.0,3.0
+AllRed,399,0.0,3.0,0.0,2.5,0.0,3.0,0.0,2.5
+Recall,399,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,399,0.0,7.0,0.0,7.0,0.0,7.0,0.0,7.0
+DontWalk,399,0.0,10.0,0.0,19.0,0.0,21.0,0.0,18.0
+PedCalls,399,,0.0,,0.0,,0.0,,0.0
+MinSplit,399,,,,,,,,
+DualEntry,399,,,,,,,,
+InhibitMax,399,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,399,,,,,,,,
+End,399,,,,,,,,
+Yield,399,,,,,,,,
+Yield170,399,,,,,,,,
+LocalStart,399,,,,,,,,
+LocalYield,399,,,,,,,,
+LocalYield170,399,,,,,,,,
+ActGreen,399,,,,,,,,
+BRP,40,111.0,112.0,,211.0,,121.0,,221.0
+MinGreen,40,5.0,12.0,0.0,15.0,0.0,12.0,0.0,15.0
+MaxGreen,40,14.5,79.7,0.0,28.3,0.0,99.7,0.0,28.3
+VehExt,40,3.0,5.0,0.0,3.0,0.0,5.0,0.0,3.0
+TimeBeforeReduce,40,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,40,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,40,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,40,3.0,3.5,0.0,3.7,0.0,3.5,0.0,3.7
+AllRed,40,2.5,1.8,0.0,3.0,0.0,1.8,0.0,3.0
+Recall,40,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,40,0.0,7.0,0.0,7.0,0.0,7.0,0.0,7.0
+DontWalk,40,0.0,10.0,0.0,21.0,0.0,10.0,0.0,23.0
+PedCalls,40,,0.0,,0.0,,0.0,,0.0
+MinSplit,40,,,,,,,,
+DualEntry,40,,,,,,,,
+InhibitMax,40,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,40,,,,,,,,
+End,40,,,,,,,,
+Yield,40,,,,,,,,
+Yield170,40,,,,,,,,
+LocalStart,40,,,,,,,,
+LocalYield,40,,,,,,,,
+LocalYield170,40,,,,,,,,
+ActGreen,40,,,,,,,,
+BRP,418,,111.0,,,121.0,122.0,,221.0
+MinGreen,418,0.0,12.0,0.0,0.0,7.0,12.0,0.0,8.0
+MaxGreen,418,0.0,102.0,0.0,0.0,11.2,85.0,0.0,26.5
+VehExt,418,0.0,5.0,0.0,0.0,2.0,5.0,0.0,3.0
+TimeBeforeReduce,418,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,418,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,418,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,418,0.0,4.2,0.0,0.0,3.3,4.2,0.0,3.0
+AllRed,418,0.0,1.8,0.0,0.0,2.5,1.8,0.0,2.5
+Recall,418,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,418,0.0,0.0,0.0,0.0,0.0,7.0,0.0,7.0
+DontWalk,418,0.0,0.0,0.0,0.0,0.0,11.0,0.0,20.0
+PedCalls,418,,,,,,0.0,,0.0
+MinSplit,418,,,,,,,,
+DualEntry,418,,,,,,,,
+InhibitMax,418,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,418,,,,,,,,
+End,418,,,,,,,,
+Yield,418,,,,,,,,
+Yield170,418,,,,,,,,
+LocalStart,418,,,,,,,,
+LocalYield,418,,,,,,,,
+LocalYield170,418,,,,,,,,
+ActGreen,418,,,,,,,,
+BRP,420,111.0,112.0,211.0,212.0,121.0,122.0,,213.0
+MinGreen,420,8.0,12.0,0.0,8.0,5.0,12.0,0.0,0.0
+MaxGreen,420,8.6,42.5,8.0,26.1,8.0,42.5,0.0,27.0
+VehExt,420,3.0,5.0,0.0,3.0,3.0,5.0,0.0,0.0
+TimeBeforeReduce,420,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,420,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,420,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,420,3.4,3.5,3.0,4.0,3.0,3.5,0.0,3.0
+AllRed,420,3.0,4.0,0.0,3.9,4.0,4.0,0.0,0.0
+Recall,420,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,420,0.0,7.0,7.0,7.0,0.0,0.0,0.0,7.0
+DontWalk,420,0.0,17.0,23.0,24.0,0.0,0.0,0.0,26.0
+PedCalls,420,,0.0,0.0,0.0,,,,0.0
+MinSplit,420,,,,,,,,
+DualEntry,420,,,,,,,,
+InhibitMax,420,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,420,,,,,,,,
+End,420,,,,,,,,
+Yield,420,,,,,,,,
+Yield170,420,,,,,,,,
+LocalStart,420,,,,,,,,
+LocalYield,420,,,,,,,,
+LocalYield170,420,,,,,,,,
+ActGreen,420,,,,,,,,
+BRP,85,111.0,112.0,211.0,212.0,121.0,122.0,,221.0
+MinGreen,85,5.0,12.0,5.0,8.0,7.0,12.0,0.0,8.0
+MaxGreen,85,13.4,62.8,8.7,28.9,20.9,54.8,0.0,43.9
+VehExt,85,4.0,5.0,2.0,3.0,3.0,5.0,0.0,3.0
+TimeBeforeReduce,85,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,85,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,85,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,85,3.0,3.7,3.0,3.4,3.0,3.7,0.0,3.4
+AllRed,85,3.6,2.5,3.3,3.7,4.1,2.5,0.0,3.7
+Recall,85,3.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,85,0.0,7.0,0.0,7.0,0.0,7.0,0.0,7.0
+DontWalk,85,0.0,10.0,0.0,21.0,0.0,11.0,0.0,12.0
+PedCalls,85,,0.0,,0.0,,0.0,,0.0
+MinSplit,85,,,,,,,,
+DualEntry,85,,,,,,,,
+InhibitMax,85,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,85,,,,,,,,
+End,85,,,,,,,,
+Yield,85,,,,,,,,
+Yield170,85,,,,,,,,
+LocalStart,85,,,,,,,,
+LocalYield,85,,,,,,,,
+LocalYield170,85,,,,,,,,
+ActGreen,85,,,,,,,,
+BRP,M22,,111.0,,211.0,,,,
+MinGreen,M22,0.0,15.0,0.0,8.0,0.0,0.0,0.0,0.0
+MaxGreen,M22,0.0,38.5,0.0,19.5,0.0,0.0,0.0,0.0
+VehExt,M22,0.0,4.5,0.0,3.0,0.0,0.0,0.0,0.0
+TimeBeforeReduce,M22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,M22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,M22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,M22,0.0,3.3,0.0,3.5,0.0,0.0,0.0,0.0
+AllRed,M22,0.0,2.2,0.0,3.0,0.0,0.0,0.0,0.0
+Recall,M22,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,M22,0.0,7.0,0.0,7.0,0.0,0.0,0.0,0.0
+DontWalk,M22,0.0,10.0,0.0,10.0,0.0,0.0,0.0,0.0
+PedCalls,M22,,0.0,,0.0,,,,
+MinSplit,M22,,,,,,,,
+DualEntry,M22,,,,,,,,
+InhibitMax,M22,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,M22,,,,,,,,
+End,M22,,,,,,,,
+Yield,M22,,,,,,,,
+Yield170,M22,,,,,,,,
+LocalStart,M22,,,,,,,,
+LocalYield,M22,,,,,,,,
+LocalYield170,M22,,,,,,,,
+ActGreen,M22,,,,,,,,
+BRP,cluster105_262_cluster_107_364_365_366,,111.0,212.0,211.0,121.0,122.0,,
+MinGreen,cluster105_262_cluster_107_364_365_366,1.0,8.0,12.0,8.0,8.0,12.0,1.0,1.0
+MaxGreen,cluster105_262_cluster_107_364_365_366,0.0,84.1,21.9,11.2,28.5,49.1,0.0,0.0
+VehExt,cluster105_262_cluster_107_364_365_366,0.0,5.0,2.2,3.0,3.0,5.0,0.0,0.0
+TimeBeforeReduce,cluster105_262_cluster_107_364_365_366,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,cluster105_262_cluster_107_364_365_366,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,cluster105_262_cluster_107_364_365_366,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,cluster105_262_cluster_107_364_365_366,0.0,3.6,3.5,3.6,3.0,3.6,0.0,0.0
+AllRed,cluster105_262_cluster_107_364_365_366,0.0,3.3,3.6,5.2,3.5,3.3,0.0,0.0
+Recall,cluster105_262_cluster_107_364_365_366,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,cluster105_262_cluster_107_364_365_366,0.0,7.0,7.0,7.0,0.0,7.0,0.0,0.0
+DontWalk,cluster105_262_cluster_107_364_365_366,0.0,20.0,26.0,26.0,0.0,19.0,0.0,0.0
+PedCalls,cluster105_262_cluster_107_364_365_366,,0.0,0.0,0.0,,0.0,,
+MinSplit,cluster105_262_cluster_107_364_365_366,,,,,,,,
+DualEntry,cluster105_262_cluster_107_364_365_366,,,,,,,,
+InhibitMax,cluster105_262_cluster_107_364_365_366,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,cluster105_262_cluster_107_364_365_366,,,,,,,,
+End,cluster105_262_cluster_107_364_365_366,,,,,,,,
+Yield,cluster105_262_cluster_107_364_365_366,,,,,,,,
+Yield170,cluster105_262_cluster_107_364_365_366,,,,,,,,
+LocalStart,cluster105_262_cluster_107_364_365_366,,,,,,,,
+LocalYield,cluster105_262_cluster_107_364_365_366,,,,,,,,
+LocalYield170,cluster105_262_cluster_107_364_365_366,,,,,,,,
+ActGreen,cluster105_262_cluster_107_364_365_366,,,,,,,,
+BRP,cluster138_70,111.0,112.0,,211.0,121.0,122.0,221.0,222.0
+MinGreen,cluster138_70,5.0,12.0,0.0,8.0,5.0,12.0,5.0,8.0
+MaxGreen,cluster138_70,9.4,68.3,0.0,43.4,9.0,68.3,11.4,26.4
+VehExt,cluster138_70,2.0,5.0,0.0,3.0,2.0,5.0,2.0,3.0
+TimeBeforeReduce,cluster138_70,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,cluster138_70,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,cluster138_70,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,cluster138_70,3.0,3.9,0.0,3.9,3.2,3.9,3.0,3.9
+AllRed,cluster138_70,2.6,2.8,0.0,2.7,2.8,2.8,2.6,2.7
+Recall,cluster138_70,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,cluster138_70,0.0,7.0,0.0,7.0,0.0,7.0,0.0,7.0
+DontWalk,cluster138_70,0.0,11.0,0.0,19.0,0.0,13.0,0.0,18.0
+PedCalls,cluster138_70,,0.0,,0.0,,0.0,,0.0
+MinSplit,cluster138_70,,,,,,,,
+DualEntry,cluster138_70,,,,,,,,
+InhibitMax,cluster138_70,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,cluster138_70,,,,,,,,
+End,cluster138_70,,,,,,,,
+Yield,cluster138_70,,,,,,,,
+Yield170,cluster138_70,,,,,,,,
+LocalStart,cluster138_70,,,,,,,,
+LocalYield,cluster138_70,,,,,,,,
+LocalYield170,cluster138_70,,,,,,,,
+ActGreen,cluster138_70,,,,,,,,
+BRP,cluster141_cluster_140_25,,111.0,,211.0,121.0,122.0,221.0,222.0
+MinGreen,cluster141_cluster_140_25,6.0,15.0,6.0,8.0,6.0,15.0,6.0,8.0
+MaxGreen,cluster141_cluster_140_25,0.0,98.7,0.0,28.8,13.9,78.7,13.9,8.8
+VehExt,cluster141_cluster_140_25,2.0,4.0,2.0,2.0,2.0,4.0,2.0,2.0
+TimeBeforeReduce,cluster141_cluster_140_25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,cluster141_cluster_140_25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,cluster141_cluster_140_25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,cluster141_cluster_140_25,0.0,4.1,0.0,3.2,3.3,4.1,3.2,3.2
+AllRed,cluster141_cluster_140_25,0.0,2.2,0.0,3.0,2.8,2.2,2.9,3.0
+Recall,cluster141_cluster_140_25,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,cluster141_cluster_140_25,0.0,7.0,0.0,7.0,0.0,7.0,0.0,7.0
+DontWalk,cluster141_cluster_140_25,0.0,10.0,0.0,19.0,0.0,10.0,0.0,19.0
+PedCalls,cluster141_cluster_140_25,,0.0,,0.0,,0.0,,0.0
+MinSplit,cluster141_cluster_140_25,,,,,,,,
+DualEntry,cluster141_cluster_140_25,,,,,,,,
+InhibitMax,cluster141_cluster_140_25,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,cluster141_cluster_140_25,,,,,,,,
+End,cluster141_cluster_140_25,,,,,,,,
+Yield,cluster141_cluster_140_25,,,,,,,,
+Yield170,cluster141_cluster_140_25,,,,,,,,
+LocalStart,cluster141_cluster_140_25,,,,,,,,
+LocalYield,cluster141_cluster_140_25,,,,,,,,
+LocalYield170,cluster141_cluster_140_25,,,,,,,,
+ActGreen,cluster141_cluster_140_25,,,,,,,,
+BRP,cluster153_394,,111.0,211.0,212.0,,121.0,,
+MinGreen,cluster153_394,0.0,15.0,7.0,8.0,0.0,15.0,0.0,0.0
+MaxGreen,cluster153_394,0.0,79.2,10.4,31.9,0.0,79.2,0.0,0.0
+VehExt,cluster153_394,0.0,5.0,3.0,3.5,0.0,5.0,0.0,0.0
+TimeBeforeReduce,cluster153_394,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,cluster153_394,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,cluster153_394,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,cluster153_394,0.0,3.8,3.6,3.1,0.0,3.8,0.0,0.0
+AllRed,cluster153_394,0.0,2.0,3.0,3.0,0.0,2.0,0.0,0.0
+Recall,cluster153_394,0.0,3.0,0.0,0.0,0.0,3.0,0.0,0.0
+Walk,cluster153_394,0.0,7.0,7.0,0.0,0.0,7.0,0.0,0.0
+DontWalk,cluster153_394,0.0,11.0,28.0,0.0,0.0,19.0,0.0,0.0
+PedCalls,cluster153_394,,0.0,0.0,,,0.0,,
+MinSplit,cluster153_394,,,,,,,,
+DualEntry,cluster153_394,,,,,,,,
+InhibitMax,cluster153_394,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,cluster153_394,,,,,,,,
+End,cluster153_394,,,,,,,,
+Yield,cluster153_394,,,,,,,,
+Yield170,cluster153_394,,,,,,,,
+LocalStart,cluster153_394,,,,,,,,
+LocalYield,cluster153_394,,,,,,,,
+LocalYield170,cluster153_394,,,,,,,,
+ActGreen,cluster153_394,,,,,,,,
+BRP,cluster234_347,112.0,111.0,212.0,211.0,122.0,121.0,222.0,221.0
+MinGreen,cluster234_347,5.0,15.0,5.0,8.0,5.0,15.0,5.0,8.0
+MaxGreen,cluster234_347,9.3,64.3,8.4,32.9,19.1,54.3,24.0,17.9
+VehExt,cluster234_347,2.5,5.0,2.5,3.0,2.5,5.0,2.5,3.0
+TimeBeforeReduce,cluster234_347,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,cluster234_347,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,cluster234_347,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,cluster234_347,3.0,3.7,3.6,4.7,3.0,3.7,3.0,4.7
+AllRed,cluster234_347,2.7,2.0,3.0,2.4,2.9,2.0,3.0,2.4
+Recall,cluster234_347,0.0,0.0,0.0,3.0,0.0,0.0,3.0,0.0
+Walk,cluster234_347,0.0,7.0,0.0,7.0,0.0,7.0,0.0,7.0
+DontWalk,cluster234_347,0.0,11.0,0.0,19.0,0.0,10.0,0.0,18.0
+PedCalls,cluster234_347,,0.0,,0.0,,0.0,,0.0
+MinSplit,cluster234_347,,,,,,,,
+DualEntry,cluster234_347,,,,,,,,
+InhibitMax,cluster234_347,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,cluster234_347,,,,,,,,
+End,cluster234_347,,,,,,,,
+Yield,cluster234_347,,,,,,,,
+Yield170,cluster234_347,,,,,,,,
+LocalStart,cluster234_347,,,,,,,,
+LocalYield,cluster234_347,,,,,,,,
+LocalYield170,cluster234_347,,,,,,,,
+ActGreen,cluster234_347,,,,,,,,
+BRP,cluster_123_124_125,111.0,112.0,211.0,212.0,,121.0,,
+MinGreen,cluster_123_124_125,5.0,12.0,5.0,8.0,0.0,12.0,0.0,0.0
+MaxGreen,cluster_123_124_125,16.9,35.7,22.6,38.8,0.0,58.7,0.0,0.0
+VehExt,cluster_123_124_125,3.0,6.0,5.0,6.0,0.0,6.0,0.0,0.0
+TimeBeforeReduce,cluster_123_124_125,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,cluster_123_124_125,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,cluster_123_124_125,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,cluster_123_124_125,3.1,3.8,3.5,4.2,0.0,3.8,0.0,0.0
+AllRed,cluster_123_124_125,3.0,2.5,2.9,3.0,0.0,2.5,0.0,0.0
+Recall,cluster_123_124_125,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,cluster_123_124_125,0.0,7.0,7.0,7.0,0.0,7.0,0.0,0.0
+DontWalk,cluster_123_124_125,0.0,19.0,12.0,31.0,0.0,13.0,0.0,0.0
+PedCalls,cluster_123_124_125,,0.0,0.0,0.0,,0.0,,
+MinSplit,cluster_123_124_125,,,,,,,,
+DualEntry,cluster_123_124_125,,,,,,,,
+InhibitMax,cluster_123_124_125,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,cluster_123_124_125,,,,,,,,
+End,cluster_123_124_125,,,,,,,,
+Yield,cluster_123_124_125,,,,,,,,
+Yield170,cluster_123_124_125,,,,,,,,
+LocalStart,cluster_123_124_125,,,,,,,,
+LocalYield,cluster_123_124_125,,,,,,,,
+LocalYield170,cluster_123_124_125,,,,,,,,
+ActGreen,cluster_123_124_125,,,,,,,,
+BRP,cluster_61_62_71_76,111.0,112.0,211.0,212.0,122.0,121.0,222.0,221.0
+MinGreen,cluster_61_62_71_76,5.0,15.0,5.0,8.0,5.0,15.0,5.0,8.0
+MaxGreen,cluster_61_62_71_76,9.1,63.0,11.4,28.7,10.9,60.0,11.9,28.7
+VehExt,cluster_61_62_71_76,2.0,5.0,2.3,2.5,2.0,5.0,2.0,2.5
+TimeBeforeReduce,cluster_61_62_71_76,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,cluster_61_62_71_76,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,cluster_61_62_71_76,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,cluster_61_62_71_76,3.0,5.0,3.6,4.3,4.1,5.0,3.1,4.3
+AllRed,cluster_61_62_71_76,2.9,3.0,3.0,3.0,3.0,3.0,3.0,3.0
+Recall,cluster_61_62_71_76,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,cluster_61_62_71_76,0.0,7.0,0.0,7.0,0.0,7.0,0.0,7.0
+DontWalk,cluster_61_62_71_76,0.0,14.0,0.0,24.0,0.0,21.0,0.0,22.0
+PedCalls,cluster_61_62_71_76,,0.0,,0.0,,0.0,,0.0
+MinSplit,cluster_61_62_71_76,,,,,,,,
+DualEntry,cluster_61_62_71_76,,,,,,,,
+InhibitMax,cluster_61_62_71_76,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,cluster_61_62_71_76,,,,,,,,
+End,cluster_61_62_71_76,,,,,,,,
+Yield,cluster_61_62_71_76,,,,,,,,
+Yield170,cluster_61_62_71_76,,,,,,,,
+LocalStart,cluster_61_62_71_76,,,,,,,,
+LocalYield,cluster_61_62_71_76,,,,,,,,
+LocalYield170,cluster_61_62_71_76,,,,,,,,
+ActGreen,cluster_61_62_71_76,,,,,,,,
+BRP,cluster_78_79,,111.0,211.0,212.0,,121.0,,
+MinGreen,cluster_78_79,0.0,12.0,12.0,8.0,0.0,12.0,0.0,0.0
+MaxGreen,cluster_78_79,0.0,75.0,33.9,11.3,0.0,75.0,0.0,0.0
+VehExt,cluster_78_79,0.0,5.0,4.0,3.0,0.0,5.0,0.0,0.0
+TimeBeforeReduce,cluster_78_79,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,cluster_78_79,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,cluster_78_79,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,cluster_78_79,0.0,4.0,3.2,3.7,0.0,4.0,0.0,0.0
+AllRed,cluster_78_79,0.0,3.0,2.9,3.0,0.0,3.0,0.0,0.0
+Recall,cluster_78_79,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,cluster_78_79,0.0,10.0,10.0,10.0,0.0,10.0,0.0,0.0
+DontWalk,cluster_78_79,0.0,20.0,22.0,24.0,0.0,20.0,0.0,0.0
+PedCalls,cluster_78_79,,0.0,0.0,0.0,,0.0,,
+MinSplit,cluster_78_79,,,,,,,,
+DualEntry,cluster_78_79,,,,,,,,
+InhibitMax,cluster_78_79,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,cluster_78_79,,,,,,,,
+End,cluster_78_79,,,,,,,,
+Yield,cluster_78_79,,,,,,,,
+Yield170,cluster_78_79,,,,,,,,
+LocalStart,cluster_78_79,,,,,,,,
+LocalYield,cluster_78_79,,,,,,,,
+LocalYield170,cluster_78_79,,,,,,,,
+ActGreen,cluster_78_79,,,,,,,,
+BRP,cluster_87_90,,111.0,,211.0,121.0,122.0,,
+MinGreen,cluster_87_90,0.0,15.0,0.0,8.0,5.0,15.0,0.0,0.0
+MaxGreen,cluster_87_90,0.0,78.8,0.0,49.4,13.8,58.8,0.0,0.0
+VehExt,cluster_87_90,0.0,5.0,0.0,3.0,2.0,5.0,0.0,0.0
+TimeBeforeReduce,cluster_87_90,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+TimeToReduce,cluster_87_90,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+MinGap,cluster_87_90,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Yellow,cluster_87_90,0.0,3.7,0.0,3.0,3.2,3.7,0.0,0.0
+AllRed,cluster_87_90,0.0,2.5,0.0,2.6,3.0,2.5,0.0,0.0
+Recall,cluster_87_90,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Walk,cluster_87_90,0.0,0.0,0.0,7.0,0.0,7.0,0.0,0.0
+DontWalk,cluster_87_90,0.0,0.0,0.0,20.0,0.0,10.0,0.0,0.0
+PedCalls,cluster_87_90,,,,0.0,,0.0,,
+MinSplit,cluster_87_90,,,,,,,,
+DualEntry,cluster_87_90,,,,,,,,
+InhibitMax,cluster_87_90,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+Start,cluster_87_90,,,,,,,,
+End,cluster_87_90,,,,,,,,
+Yield,cluster_87_90,,,,,,,,
+Yield170,cluster_87_90,,,,,,,,
+LocalStart,cluster_87_90,,,,,,,,
+LocalYield,cluster_87_90,,,,,,,,
+LocalYield170,cluster_87_90,,,,,,,,
+ActGreen,cluster_87_90,,,,,,,,

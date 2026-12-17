@@ -1,0 +1,2 @@
+workbook,junction_id,traffic_turn,issue,positive_intervals,veh_count,detail
+288.xls,288,NBT,unmatched_turn,56,59,No connected SUMO edge pair matched this turn label.
