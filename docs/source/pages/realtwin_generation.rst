@@ -2,78 +2,107 @@
 Scenario Generation
 =============================
 
-The current Real-Twin package supports Windows only. Use the class for your
-simulator and complete :doc:`realtwin_prepare` first.
-The repository scripts share the
-:download:`tutorial YAML <../../../tutorials/realtwin_config.yaml>`.
-It uses ``datasets/example1`` for observations and
-``datasets/example1/output`` for generated files. The SUMO and Vissim scripts
-separately import ``datasets/example2/updated.net.xml``.
-
-Calibration supports genetic algorithm (GA), simulated annealing (SA), tabu
-search (TS), and Bayesian optimization (BO). The current scripts select BO
-for enabled stages.
+The repository tutorials match one Shallowford Road scenario and reuse it for
+SUMO, Aimsun and Vissim. Follow :doc:`install` and :doc:`realtwin_prepare`
+on Windows. The :download:`tutorial YAML <../../../tutorials/realtwin_config.yaml>`
+selects the reviewed network, counts and signals from ``datasets/example1``.
+The scripts write working copies and exports under ``tutorials/output/``.
 
 .. contents:: On this page
    :depth: 2
    :local:
 
-SUMO workflow
--------------
+Build the shared scenario
+-------------------------
 
-Run from the repository root:
+Each script and notebook includes the complete matching steps. Run the
+example from the repository root with ``sumo`` and ``netconvert`` on ``PATH``.
+The reviewed workbook uses SUMO link IDs, so all three tutorials use
+``RealTwinSUMO`` for matching. Each exporter can then use the live scenario.
 
-.. code-block:: text
+.. code-block:: python
 
-    python tutorials/tutorial_realtwin_SUMO.py
+    import shutil
+    from pathlib import Path
 
-For interactive inspection, use
-``python -m jupyter notebook tutorials/tutorial_realtwin_SUMO.ipynb``.
-The script's main stages are:
+    import realtwin as rt
+
+    CONFIG_FILE = Path("tutorials/realtwin_config.yaml")
+    SUMO_NET = Path("datasets/example1/updated.net.xml").resolve()
+    OUTPUT_DIR = Path("tutorials/output").resolve()
+    # 1. Read the original YAML and check the network conversion tools.
+    if not SUMO_NET.is_file():
+        raise FileNotFoundError(f"Check SUMO_NET: {SUMO_NET}")
+    twin = rt.RealTwinSUMO(input_config_file=str(CONFIG_FILE), verbose=True, input_confirm=False)
+    twin.env_setup()
+
+    # 2. Generate MatchupTable.xlsx on working copies. The example workbook is already reviewed.
+    source = Path(twin.input_config["input_dir"])
+    inputs = OUTPUT_DIR / "inputs"
+    inputs.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(source / "MatchupTable_updated.xlsx", inputs / "MatchupTable_updated.xlsx")
+    shutil.copytree(source / "Traffic", inputs / "Traffic", dirs_exist_ok=True)
+    if (twin.input_config.get("SUMO") or {}).get("is_control_data", True):
+        shutil.copytree(source / "Control", inputs / "Control", dirs_exist_ok=True)
+    twin.input_config.update(input_dir=str(inputs), output_dir=str(OUTPUT_DIR))
+    twin.generate_inputs(incl_sumo_net=str(SUMO_NET))
+
+    # 3. Match GridSmart counts and Synchro signals, then keep the concrete scenario in memory.
+    twin.generate_abstract_scenario()
+    twin.generate_concrete_scenario(save=False)
+    scenario = twin.concrete_scenario
+    print(scenario.validate())
+    prep = rt.SimPrep()
+    settings = dict(start_time=28800, end_time=32400, seed=812, step_length=0.1)
+
+The supplied ``MatchupTable_updated.xlsx`` has already been reviewed. For a
+new project use ``input_confirm=True`` and check the generated workbook before
+continuing. The example has 59 links, 104 movements, 4,061 requested vehicle
+entries and six signal plans. The scripts use the full observation window,
+08:00-09:00 for this example. For a shorter export choose complete,
+contiguous 900-second intervals.
+
+Save or resume a scenario
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The tutorials default to ``SAVE_SCENARIO = False`` and ``LOAD_SCENARIO = False``.
+With both switches off, continue directly to the simulator steps below.
+Working networks and simulator outputs still go to ``tutorials/output/``.
+Set ``SAVE_SCENARIO = True`` to keep a portable copy of a fresh build.
+The equivalent Python call works at any point while the scenario is in memory.
+
+.. code-block:: python
+
+    folder = twin.save_concrete_scenario(OUTPUT_DIR / "ConcreteScenario")
+
+The package still saves automatically if you omit ``save=False`` from
+``generate_concrete_scenario()``. Copy the entire scenario folder, including
+the manifest, tables and network assets. Set ``LOAD_SCENARIO = True`` and
+choose ``SCENARIO_DIR`` to replay that folder without the source YAML or
+workbooks. The standalone Python equivalent is
 
 .. code-block:: python
 
     import realtwin as rt
 
-    twin = rt.RealTwinSUMO(
-        input_config_file="./tutorials/realtwin_config.yaml",
-        verbose=True,
-    )
-    twin.env_setup(sel_sim=["SUMO"])
-    twin.generate_inputs(incl_sumo_net="./datasets/example2/updated.net.xml")
+    scenario = rt.ConcreteScenario.load("tutorials/output/ConcreteScenario", output_dir="replay")
+    prep = rt.SimPrep()
+    settings = dict(start_time=28800, end_time=32400, seed=812, step_length=0.1)
 
-    # Fill datasets/example1/MatchupTable.xlsx at the preparation prompt.
-    twin.generate_abstract_scenario()
-    twin.generate_concrete_scenario()
-    twin.prepare_simulation()
+SUMO workflow
+-------------
 
-    sel_behavior_routes = {
-        "route_1": {
-            "time": 100,
-            "route_list": ["-90", "-96", "-103", "-105", "-106", "-99", "-94"],
-        },
-        "route_2": {
-            "time": 150,
-            "route_list": ["-97", "-95", "-100", "-107", "-104", "-102", "-93"],
-        },
-    }
-    twin.calibrate(
-        sel_algo={"turn_inflow": "BO", "behavior": "BO"},
-        sel_behavior_routes=sel_behavior_routes,
-    )
+Run ``python tutorials/tutorial_realtwin_SUMO.py`` to create
+``tutorials/output/SUMO/chatt.sumocfg``, its network, flows, turning
+probabilities, routes and ``network_mapping.csv``. SUMO then runs and writes
+``statistics.xml``. Set ``RUN_SUMO = False`` to stop after preparation. The notebook
+``tutorials/tutorial_realtwin_SUMO.ipynb`` traces one movement from a
+GridSmart count to its exported probability. To prepare SUMO in Python,
+reuse the scenario and settings above.
 
-Put demand workbooks in ``<input_dir>/Traffic`` and optional Synchro signal
-CSVs in ``<input_dir>/Control``. Complete the generated matchup table and check
-the observation movements against the network bearings before continuing.
-Replace the example routes and travel times (seconds) with your observations.
-The tutorial YAML enables behavior and disables turn/inflow calibration, so
-only behavior runs despite selecting algorithms for both stages.
+.. code-block:: python
 
-SUMO's no-argument ``prepare_simulation()`` prepares 08:00-10:00. To match the
-tutorial's 08:00-09:00 calibration window, pass
-``start_time=28800, end_time=32400``. Generated SUMO preparation files are
-under ``<output_dir>/SUMO/``. The script's ``post_process()`` and
-``visualize()`` calls remain ongoing hooks.
+    prep.create_sumo_sim(scenario, **settings)
 
 Set ``SUMO.is_control_data: false`` in the YAML configuration to skip external
 SUMO signal loading. Control CSVs are optional in this mode; traffic data and
@@ -115,25 +144,37 @@ and importable ``sumolib``.
 Aimsun preparation
 ------------------
 
-Before running Aimsun, replace the machine-specific ``AIMSUN.model_fname``,
-``model_xdor``, ``site_packages``, and ``aimsun_exe_path`` settings in the YAML.
-Use a copy of the model because preparation saves changes to it. The Aimsun
-runtime's Python packages must match its Python version; ``sel_dir`` alone does
-not replace the configured console path.
+Run ``python tutorials/tutorial_realtwin_Aimsun.py`` with a licensed Console.
+To create an offline job without a license, set ``RUN_NATIVE = False`` or
+open ``tutorials/tutorial_realtwin_Aimsun.ipynb``. The job uses OpenDRIVE,
+entry rates in vehicles/hour, turn percentages and signal plans. The
+notebook compares the four traffic states with the observed counts.
 
-The checked-in ``tutorials/tutorial_realtwin_Aimsun.py`` currently checks the
-environment and calibrates an already prepared model. Its generation and
-simulation-preparation calls are commented out. For a new model, enable those
-calls or run:
+.. code-block:: python
+
+    job = prep.create_aimsun_sim(scenario, run_native=False, **settings)
+
+Keep ``scenario.json``, ``chatt.xodr``, ``road_mapping.csv`` and
+``import_scenario.py`` together under ``tutorials/output/AIMSUN/``.
+Set ``RUN_NATIVE = True`` to create ``chatt.ang`` and ``network_mapping.json``
+with a licensed Console. Set ``ACONSOLE_PATH`` and ``TEMPLATE_PATH`` to override
+discovery. The empty template must include a vehicle type named ``Car``.
+The native run reads ``replication_id`` from the mapping and executes that
+replication in Console.
+
+Existing Aimsun projects
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+For a project with its own native workbook, configure ``AIMSUN.model_fname``,
+``model_xdor``, ``site_packages`` and ``aimsun_exe_path`` in a separate
+project YAML. Use a copy of the model because preparation saves changes to it.
+The following example assumes this project has behavior calibration enabled.
 
 .. code-block:: python
 
     import realtwin as rt
 
-    twin = rt.RealTwinAimsun(
-        input_config_file="./tutorials/realtwin_config.yaml",
-        verbose=True,
-    )
+    twin = rt.RealTwinAimsun(input_config_file="aimsun_project.yaml", verbose=True)
     twin.env_setup(sel_sim=["AIMSUN"])
     twin.generate_inputs()
     # Complete MatchupTable.xlsx beside the model at the preparation prompt.
@@ -169,8 +210,12 @@ abstract and concrete scenarios.
 Calibration algorithms and independent stages
 ---------------------------------------------
 
-All three scenario classes support GA (default), SA, TS, and BO and accept
-``sel_algo={"turn_inflow": "BO", "behavior": "BO"}`` at the calibration step.
+The SUMO tutorial offers ``RUN_CALIBRATION = True`` after a fresh build.
+Replace its illustrative travel times with field measurements first.
+Calibration uses a configured project, measured data and simulator-specific
+mappings. The three project classes support genetic algorithms (GA, default),
+simulated annealing (SA), tabu search (TS) and Bayesian optimization (BO).
+Select algorithms with ``sel_algo={"turn_inflow": "BO", "behavior": "BO"}``.
 Install the optional dependencies with ``python -m pip install -e ".[bo]"``
 from the checkout, in the Python environment used by the tutorial. SUMO and
 ``jtrrouter`` must be on ``PATH`` and ``SUMO_HOME`` must be configured.
@@ -195,8 +240,8 @@ that stage's SUMO directory, or beside the Aimsun model with CSV filenames
 prefixed by ``aimsun_bayesopt``. GA remains the default.
 
 Enable ``Calibration.turn_inflow.is_calibration`` and
-``Calibration.behavior.is_calibration`` independently. The packaged starter
-disables both; the repository tutorial enables behavior only. Disabled stages
+``Calibration.behavior.is_calibration`` independently. The repository tutorial
+YAML selects behavior only. The script defaults to skipping calibration. Disabled stages
 can be omitted from ``sel_algo``. Algorithm selection does not enable a stage,
 and both flags false make ``calibrate()`` return ``False`` without optimizing.
 SUMO behavior-only calibration can
@@ -227,21 +272,37 @@ an enabled stage without its required inputs reports a failure.
 Vissim preparation
 ------------------
 
-Install ``pywin32`` in the environment running Real-Twin, make SUMO's
-``netconvert`` available, and verify your Vissim COM license. Run
-``python tutorials/tutorial_realtwin_Vissim.py`` from the repository root, or
-follow the stages interactively:
+Install ``pywin32`` in the Real-Twin environment, verify your COM license
+and close open Vissim sessions. Run ``python tutorials/tutorial_realtwin_Vissim.py``.
+Set ``VISSIM_PROGID`` to select a specific installed COM version. The Python call
+uses the same matched scenario as the other exporters.
+
+.. code-block:: python
+
+    model = prep.create_vissim_sim(scenario, **settings)
+
+The exporter reads the bundled OpenDRIVE network and writes
+``tutorials/output/VISSIM/chatt_demand_signals.inpx`` or
+``chatt_demand.inpx`` for demand-only preparation. Keep the controller
+``.prbc`` files beside the model. Review ``network_mapping.csv``,
+``links.csv`` and the assumptions and warnings in ``scenario.json``.
+The script runs the model over COM. Set ``RUN_SIMULATION = False`` to stop
+after export.
+
+Existing Vissim projects
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+For a project with a native Vissim workbook, use its own configuration and
+the project stages below. The example assumes that the project points to the
+matching example1 observations and that calibration inputs are configured.
 
 .. code-block:: python
 
     import realtwin as rt
 
-    twin = rt.RealTwinVISSIM(
-        input_config_file="./tutorials/realtwin_config.yaml",
-        verbose=True,
-    )
+    twin = rt.RealTwinVISSIM(input_config_file="vissim_project.yaml", verbose=True)
     twin.env_setup(sel_sim=["VISSIM"])
-    twin.generate_inputs(incl_sumo_net="./datasets/example2/updated.net.xml")
+    twin.generate_inputs(incl_sumo_net="./datasets/example1/updated.net.xml")
     # Complete <output_dir>/VISSIM/MatchupTable.xlsx at the prompt.
     twin.generate_abstract_scenario()
     twin.generate_concrete_scenario()
@@ -257,9 +318,9 @@ this table, even if its column headings are renamed.
 
 For this non-demo workflow, ``incl_sumo_net`` takes precedence over
 ``VISSIM.sumo_xml_file``. If the argument is omitted, set that configuration
-path to a valid SUMO network; its checked-in value is machine-specific. The
-import exports native link, movement, and junction CSVs alongside the Vissim
-network. Preserve ``FromLinkNo_Vissim``, ``ToLinkNo_Vissim``, and
+path to a valid SUMO network. The import exports native link, movement and
+junction CSVs alongside the Vissim network. Preserve ``FromLinkNo_Vissim``,
+``ToLinkNo_Vissim``, and
 ``InternalLinks_Vissim`` in the workbook and enter ``File_GridSmart`` for each
 surveyed junction, plus ``File_Synchro`` and ``IntersectionID_Synchro`` when
 control is enabled.
@@ -375,12 +436,13 @@ connectors can divert vehicles before they reach the full link length. Actual
 marker positions are recorded in the summary.
 An optional ``reference_source`` mapping is also recorded, to distinguish
 simulated tutorial references from field observations.
-The Vissim tutorial uses westbound links 9 to 15, with markers at 0.0 and 0.5
-metres. Its 39.198670-second reference is the simulated mean of 162 completed
-vehicles during 08:00-09:00 with seed 42. The checksummed reference record is
-saved in the generated VISSIM ``behavior_reference`` folder. This demonstrates
-calibration execution; replace the target and ``reference_source`` metadata
-with field observations for real calibration.
+The optional calibration settings in the tutorial YAML use westbound links
+9 to 15 from an earlier model, with markers at 0.0 and 0.5 metres.
+The 39.198670-second reference is the simulated mean of 162 completed vehicles
+during 08:00-09:00 with seed 42. The reference record is in
+``datasets/example1/output/VISSIM/behavior_reference/``. Verify the native
+links for a new model and replace the target and ``reference_source`` metadata
+with field observations for empirical calibration.
 The objective is route travel-time MAE in seconds. Missing measurements receive
 ``missing_route_penalty + observed_seconds`` (default penalty: 10,000 seconds).
 A best candidate with missing routes raises an error before saving the model.

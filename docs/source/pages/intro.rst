@@ -8,18 +8,18 @@ The current Real-Twin package supports Windows only. Prepare the Python
 environment, simulator installations, and licenses on Windows before running
 the scenario or autonomous-vehicle workflows.
 
-The package exposes separate SUMO, Vissim, and Aimsun scenario classes.
-Each workflow prepares a network/model, maps observed traffic to its native
-movements, generates demand and optional external signals, and calibrates the
-enabled stages. Existing source/model control is retained when external signal
-loading is disabled. Genetic algorithm (GA), simulated annealing (SA), tabu
-search (TS), and Bayesian optimization (BO) are available for calibration.
+The tutorials match network movements, traffic counts and optional signal
+data once. Use the concrete scenario in memory or save it as a portable
+``ConcreteScenario`` directory. Either path lets you prepare SUMO, Vissim
+and Aimsun from the same observations. Separate simulator projects also support
+calibration using genetic algorithms (GA), simulated annealing (SA), tabu
+search (TS) and Bayesian optimization (BO).
 
 See :doc:`realtwin_simulator` for platform requirements,
 :doc:`realtwin_prepare` for configuration and data preparation, and
-:doc:`realtwin_generation` for the current repository examples. The Vissim
-tutorial's travel-time reference is simulated; replace it with field
-observations when calibrating against measured conditions.
+:doc:`realtwin_generation` for the current repository examples. The optional
+Vissim calibration settings use a simulated travel-time reference.
+Replace it with field observations for empirical calibration.
 
 Real-Twin Framework
 ===================

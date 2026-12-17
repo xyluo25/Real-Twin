@@ -1,9 +1,9 @@
 Preparation
 ===========
 
-Real-Twin currently supports Windows only. Prepare the YAML configuration,
-traffic observations, and the simulator's
-matchup table before generating scenarios. External signal data is optional.
+The Windows tutorials include the network, observations and reviewed matchup
+table for the first build. Once saved, a ``ConcreteScenario`` directory
+can be loaded directly for all three simulator exports.
 See :doc:`install` for Python dependencies and
 :doc:`realtwin_simulator` for simulator requirements.
 
@@ -31,8 +31,8 @@ You can also copy the packaged configuration into an existing directory:
 This creates ``realtwin_config.yaml``; it does not prepare traffic observations
 or simulator models. The packaged starter and repository tutorial configuration
 are different examples. Review their paths, stage switches, and simulator
-settings before use. The packaged starter disables both calibration stages;
-the current tutorial enables behavior only.
+settings before use. The tutorial skips calibration unless you enable
+``RUN_CALIBRATION`` after a fresh SUMO build.
 
 .. _Update Configuration File:
 
@@ -57,17 +57,24 @@ Input directories and network
 * ``Network.ElevationMap``: an optional elevation raster; see
   :ref:`How To Prepare Elevation Map In TIFF Format`.
 
-The tutorial currently uses ``input_dir: datasets/example1`` and an unset
-``output_dir``, giving ``datasets/example1/output``. Its SUMO and Vissim
-scripts separately import ``datasets/example2/updated.net.xml``. Keep network
-paths and observation paths distinct when changing datasets.
+The tutorial uses ``input_dir: datasets/example1``. Each script or notebook
+copies ``MatchupTable_updated.xlsx``, ``Traffic/`` and enabled ``Control/``
+inputs to ``tutorials/output/inputs/``. It supplies ``updated.net.xml``
+directly and sets the working paths on the project in memory. After editing
+the original inputs, rerun with ``LOAD_SCENARIO = False``.
 
 Traffic and matchup tables
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The tutorial uses ``Traffic: GridSmart`` and
 ``Control: Synchro_signal.csv``. Actual observations are linked to network
-movements through ``MatchupTable.xlsx``.
+movements through ``MatchupTable.xlsx``. When ``MatchupTable_updated.xlsx``
+exists, abstract generation copies it over the working SUMO workbook.
+Use a project without this override when filling in a new workbook manually.
+
+The following locations apply to simulator-specific projects. The shared
+scenario uses the SUMO row for matching and needs no additional workbooks
+for the Aimsun and Vissim exports.
 
 .. list-table:: Input locations
    :header-rows: 1
@@ -102,7 +109,9 @@ option to translate its observation references. See :doc:`realtwin_generation`.
 Optional external signal control
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Set the flag in the relevant simulator section while keeping its other settings:
+For the shared example, set ``SUMO.is_control_data`` before building.
+That choice determines the external plans available to all three exporters.
+Separate projects use their own simulator flag.
 
 .. code-block:: yaml
 
@@ -146,10 +155,10 @@ Use ``"SUMO"`` or ``"AIMSUN"`` for the corresponding class.
 Simulator-specific paths
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
-For Vissim, ``VISSIM.sumo_xml_file`` identifies the SUMO network to import.
+These paths apply to separate projects with native workbooks. For Vissim,
+``VISSIM.sumo_xml_file`` identifies the SUMO network to import.
 In the non-demo workflow, passing ``incl_sumo_net`` to ``generate_inputs()``
-takes precedence. Replace the checked-in machine-specific path if using the
-configuration directly.
+takes precedence.
 
 For Aimsun, configure:
 
@@ -163,7 +172,8 @@ For Aimsun, configure:
 Calibration switches, times, and algorithms
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Enable stages independently in the existing Calibration section:
+The tutorial uses the scenario time bounds for matching even when you skip
+calibration. The YAML selects behavior calibration only when called.
 
 .. code-block:: yaml
 
@@ -191,7 +201,8 @@ and ``bo_config``. GA uses ``model_selection``, ``epoch``, ``pop_size``,
 ``pc``, and ``pm``; SA uses ``model_selection``, ``epoch``,
 ``temp_init``, ``cooling_rate``, ``step_size``, and ``scale``;
 TS uses ``epoch``, ``tabu_size``, ``neighbour_size``, and
-``perturbation_scale``. The tutorial selects BO with:
+``perturbation_scale``. The tutorial YAML includes the following settings
+for projects that select BO in ``calibrate()``.
 
 .. code-block:: yaml
 

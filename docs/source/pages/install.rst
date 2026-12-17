@@ -48,9 +48,9 @@ if you already maintain one for Real-Twin.
 Optional calibration and simulator dependencies
 -----------------------------------------------
 
-The current SUMO, Vissim, and Aimsun scenario scripts select Bayesian
-optimization (BO). Install its Gaussian-process dependencies in the same
-environment:
+The tutorials run with calibration disabled. For a separate calibration
+project using Bayesian optimization (BO), install its Gaussian-process
+dependencies in the same environment.
 
 .. code-block:: text
 
@@ -70,17 +70,19 @@ also requires:
 
     python -m pip install pywin32
 
-For the interactive SUMO notebook:
+For the interactive notebooks, install Jupyter in the same environment.
 
 .. code-block:: text
 
     python -m pip install notebook
     python -m jupyter notebook tutorials/tutorial_realtwin_SUMO.ipynb
+    python -m jupyter notebook tutorials/tutorial_realtwin_Aimsun.ipynb
 
-Aimsun uses its own compatible Python runtime. Set
-``AIMSUN.site_packages`` to packages installed for that runtime, and set
-``AIMSUN.aimsun_exe_path`` to the licensed console executable. See
-:doc:`realtwin_prepare` before running the Aimsun example.
+The Aimsun notebook starts in offline mode. The script defaults to a native
+run with a licensed Console and an empty template. Set ``RUN_NATIVE = False``
+to generate only the offline job. For separate Aimsun
+projects using a native workbook, configure ``AIMSUN.site_packages`` and
+``AIMSUN.aimsun_exe_path`` as described in :doc:`realtwin_prepare`.
 
 Build the documentation
 -----------------------

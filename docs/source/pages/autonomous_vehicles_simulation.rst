@@ -39,23 +39,25 @@ To prepare the configuration data for AV simulation, realtwin provides a script 
 
 This copies ``config_av.yaml`` into the destination directory. It does not
 generate a network or traffic observations. Edit its input paths and vehicle
-settings before passing it to ``SimAV``. The repository example uses:
+settings before passing it to ``SimAV``. To try the checked-in example,
+run the following command from the repository root with ``jtrrouter`` and
+``sumo-gui`` on ``PATH``.
 
-.. code-block:: python
+.. code-block:: text
 
-    import realtwin as rt
+    python tutorials/tutorial_autonomous_vehicle.py
 
-    sim = rt.SimAV(
-        path_config="./tutorials/realtwin_av_config.yaml",
-        verbose=True,
-    )
-    sim.run_simulation()
+The script reads ``tutorials/realtwin_av_config.yaml`` and copies
+``chatt.net.xml``, ``chatt.flow.xml`` and ``chatt.turn.xml`` from
+``datasets/autonomous_veh/`` into ``tutorials/output/AV/``. It calls
+``SimAV.run_simulation(av_config=config)`` with that working directory.
+Each run recreates ``tutorials/output/AV/output_AV/``. Save previous results
+elsewhere before rerunning. This example works independently of the shared
+``ConcreteScenario`` tutorials.
 
-Run from the repository root with SUMO available. The example reads
-``datasets/autonomous_veh/chatt.net.xml``, ``chatt.flow.xml``, and
-``chatt.turn.xml``. Generated files and results are written to
-``datasets/autonomous_veh/output_AV/``. This workflow does not use a matchup
-table or the scenario classes' abstract/concrete generation methods.
+The tutorial simulates one hour using Krauss car following and LC2013 lane
+changing. It requests a mix of 40% Human, 30% AVnormal and 30% CAV.
+Set ``sim_time: 60`` in the YAML for a short test.
 
 
 .. _Update AV Simulation Configuration Data:
@@ -114,7 +116,8 @@ To update the AV simulation configuration data, you can modify the generated SUM
 
 - :orange:`sim_time`:
 
-  The total duration of the simulation in seconds. Default is 3600 (1 hour).
+    The total duration of the simulation in seconds. The tutorial sets 60.
+    The package default of 3600 (one hour) produces larger XML outputs.
 
 - :orange:`Default Parameters for car-following and lane-changing models`:
 
