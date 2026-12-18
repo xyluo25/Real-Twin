@@ -12,7 +12,7 @@
     "Route.TurningRatio": 1056,
     "TrafficControl.SignalPlan": 22,
     "TrafficControl.Phase": 116,
-    "TrafficControl.MovementControl": 399,
+    "TrafficControl.MovementControl": 276,
     "TrafficControl.Detector": 143
   },
   "unmeasured_movements": 175

@@ -268,8 +268,8 @@ def signal_plans(scenario: ConcreteScenario) -> list[SignalPlan]:
             rules.loc[
                 (rules.SignalID == row.SignalID)
                 & rules.MovementID.isin(through)
-                & (rules.ControlMode == "protected"),
-                "PhaseID",
+                & rules.phase_no_protected.ne(""),
+                "phase_no_protected",
             ]
         )
         groups = []
@@ -320,26 +320,22 @@ def lane_controls(scenario: ConcreteScenario, moves: pd.DataFrame, links: dict, 
     outgoing = heads._outgoing(links)
     exits = heads._exit_index(links, outgoing)
     rules = scenario.TrafficControl.MovementControl
-    if rules.duplicated(["MovementID", "ControlMode"]).any():
+    if rules.MovementID.duplicated().any():
         raise ValueError("Vissim supports one protected and one permitted group per movement.")
-    phases = rules.pivot(index="MovementID", columns="ControlMode", values="PhaseID").fillna("")
-    stop_only = set(rules.loc[(rules.ControlMode == "rtor") & (rules.AllowRTOR == "1"), "MovementID"])
+    phases = rules.set_index("MovementID")
     per_lane, allowed = {}, {}
     for move in moves.itertuples():
         if move.MovementID not in phases.index:
             continue
         plan = by_node[move.JunctionID_OpenDrive]
         assignment = phases.loc[move.MovementID]
-        protected = int(assignment.get("protected") or 0) or None
-        permitted = int(assignment.get("permitted") or 0) or None
-        if not (protected or permitted) and not (
-            move.MovementID in stop_only and move.Turn_Synchro.endswith("R")
-        ):
+        protected = int(assignment.phase_no_protected or 0) or None
+        permitted = int(assignment.phase_no_permitted or 0) or None
+        rtor = assignment.rtor_allowed == "1"
+        if not (protected or permitted) and not (rtor and move.Turn_Synchro.endswith("R")):
             raise ValueError(f"Missing Vissim signal group for {move.MovementID}.")
         code = move.Turn_Synchro
-        allowed[plan.junction_id, code] = (
-            rules.loc[rules.MovementID == move.MovementID, "AllowRTOR"].eq("1").any()
-        )
+        allowed[plan.junction_id, code] = rtor
         origin, connectors = heads._connectors_for(move, outgoing, exits)
         if not connectors:
             raise ValueError(f"No Vissim lane connector for {move.MovementID}.")

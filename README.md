@@ -99,11 +99,32 @@ to save a second copy.
 
 | Saved files | Contents |
 | --- | --- |
-| `README.md` | Beginner guide with file descriptions, column names, row counts, a worked example when counts are positive, and replay commands. Keep personal notes outside the generated section. |
+| `README.md` | Beginner guide with a table of field meanings and units for each CSV, descriptions of the JSON fields, row counts, a worked example and replay commands. Keep personal notes outside the generated section. |
 | `scenario.json`, `validation_report.json` | Schema version, units, time window, coordinates, relative paths, network checksums, validation and row counts |
 | `Network/` | Node, link, lane, movement and lane connection CSVs, the native SUMO network and available OpenDRIVE files |
 | `Demand/` | Turn observations, approach totals, boundary inflows and turning fractions |
 | `Signal/` | Signal plans, active phases, movement permissions and detector geometry |
+
+In version 2 of the saved scenario, `Signal/movement_control.csv` and
+`scenario.TrafficControl.MovementControl` use these five columns.
+
+| SignalID | MovementID | phase_no_protected | phase_no_permitted | rtor_allowed |
+| --- | --- | --- | --- | --- |
+| 12 | `12/-309/-293` | 1 | 8 | 1 |
+
+In this example from `datasets/example1`, the driver has priority in phase 1
+and must yield in phase 8. A blank phase cell means no assignment of that
+kind on this row. Look up each number with the same `SignalID` in
+`Signal/phase.csv`. The last column is independent. A 1 allows a right turn
+on red after stopping and yielding. A 0 disables it. Both phase cells can be
+blank for a stop-only right turn. If a movement has several phases of one
+kind, extra rows keep one phase number per cell.
+
+`ConcreteScenario.load()` reads earlier version 1 folders without modifying
+them. The next save writes version 2. To keep the original, save to a new
+folder. For code that needs one row per phase, use
+`scenario.TrafficControl.phase_permissions()`. RealTwin still uses shared
+lane information during matching. The CSV stores the resulting permissions.
 
 `MovementID` joins a junction and its directed link pair to demand and signal
 records. Signed link IDs and original workbook IDs are both preserved. SUMO

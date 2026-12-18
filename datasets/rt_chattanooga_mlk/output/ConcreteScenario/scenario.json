@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "network_name": "chattanooga_mlk",
   "location": {
     "netOffset": "-653566.02,-3878601.05",

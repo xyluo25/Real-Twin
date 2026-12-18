@@ -127,7 +127,7 @@ To see the original numbers, [save your scenario](#save-your-scenario) and open 
 | `Demand/inflow.csv` | Road `-309` has `EntryCount` of 9 and `FlowRate` of 36. |
 | `Demand/observation.csv` | Turn `12/-309/-293` has `Count` of 5. |
 | `Demand/turning_ratio.csv` | `TurnRatio` is about 0.556. SUMO uses this fraction. Aimsun uses 55.56%. |
-| `Signal/movement_control.csv` | In phase 1 the turn is protected. In phase 8 it is permitted, so the driver must yield to conflicting traffic. |
+| `Signal/movement_control.csv` | `phase_no_protected` is 1 and `phase_no_permitted` is 8. The driver has priority in phase 1 and yields in phase 8. A 1 in `rtor_allowed` allows a right turn on red after stopping and yielding. |
 
 **Missing measurements matter.** The example has 104 movements. For 24 of them, the model has no measured turning share. Real-Twin normally divides traffic equally among ordinary exits on an unmeasured approach. In Vissim, the available lane can limit that choice. In this example, four roads in `Demand/inflow.csv` have `NeedCalibration = Y`. They start at zero entries because counts are missing. Drivers may still use those roads in real life.
 
@@ -145,7 +145,7 @@ Real-Twin calls the combined roads, traffic counts and light timings a **concret
    ```
 
 3. Run the [same SUMO command](#run-the-example) again. This prepares the files without running another hour of traffic.
-4. Open `tutorials/output/ConcreteScenario/README.md`. It explains your saved files and how Real-Twin built them.
+4. Open `tutorials/output/ConcreteScenario/README.md`. It explains how Real-Twin built each file. The tables list every field in the same order as the CSV, with units and plain-language definitions.
 
 Keep the entire `ConcreteScenario` folder together. `Network/` contains the roads, `Demand/` contains the traffic counts and turns, and `Signal/` contains the traffic light plans. The two files `scenario.json` and `validation_report.json` list the contents and the checks Real-Twin performed.
 

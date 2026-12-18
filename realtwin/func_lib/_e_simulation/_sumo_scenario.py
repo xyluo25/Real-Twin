@@ -144,10 +144,11 @@ def signal_programs(scenario: ConcreteScenario, mapping: pd.DataFrame) -> dict:
     multi_lane = scenario.Supply.Lane.groupby("LinkID").size().gt(1)
     lane_links = scenario.Supply.Lane.set_index("LaneID").LinkID
     programs = {}
+    rules = control.phase_permissions()
     for plan in control.SignalPlan.itertuples():
         lanes = mapping[(mapping.JunctionID == plan.JunctionID) & mapping.TLSID.ne("")]
         tls = lanes.TLSID.iloc[0]
-        permissions = control.MovementControl[control.MovementControl.SignalID == plan.SignalID]
+        permissions = rules[rules.SignalID == plan.SignalID]
         assignments = permissions.merge(
             lanes[["MovementID", "FromLaneID", "SUMOLinkIndex"]], on="MovementID", how="left"
         )

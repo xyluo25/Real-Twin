@@ -6,6 +6,51 @@ ORNL’s Real-Twin project is a streamlined scenario generation tool that automa
 
 ## Change Log
 
+### 2026-12-18
+
+#### Show which saved files each simulator uses
+
+* Added a table to the File guide in `ConcreteScenario/README.md`. Each
+  file links to its saved copy. A checkmark shows which model uses its data.
+  Synchro supplies signal timings during matching and has no export here.
+  The table also distinguishes files used only for validation.
+* Updated `_d_concrete_scenario/_readme.py` and the six saved corridor
+  guides. The model data and simulator exporters are unchanged.
+* Four focused tests in `tests/test_func_sim/test_unified_scenario.py`
+  passed with `datasets/example1`, including disabled signals and a missing
+  OpenDRIVE network. Verified the rendered table and all 17 file links
+  in each of the six guides. Ruff checks passed.
+
+#### Read both signal phases on one movement row
+
+* In `Signal/movement_control.csv`, follow `SignalID` and `MovementID` with
+  `phase_no_protected`, `phase_no_permitted` and `rtor_allowed`. You can
+  now see when a driver has priority, when they must yield and whether a
+  right turn on red is allowed. Shared lanes are resolved during matching.
+  The saved table no longer needs `PhaseID`, `ControlMode`, `Shared` or
+  `AllowRTOR`. Additional phases of the same kind use additional rows.
+* Updated `_schema.py`, `_trafficControl.py`, `_concreteScenario.py` and the
+  SUMO, Aimsun and Vissim exporters. Loading a version 1 folder leaves it
+  intact. Saving writes version 2. Use `TrafficControl.phase_permissions()`
+  for one row per phase. Vissim still accepts at most one protected and
+  one permitted phase per movement.
+* Updated `_readme.py` to explain every column in the 13 CSV files and
+  the top-level fields in both JSON files. The generated guide includes
+  units, possible values and a worked example when counts are available.
+  Updated the project README, scenario generation guide, tutorial and
+  SUMO notebook. Refreshed the movement table, manifest, validation
+  report and README in all six saved corridor scenarios.
+* Expanded `tests/test_func_sim/test_unified_scenario.py`. All 179 targeted
+  tests passed, including the six corridor rebuilds. All 78 freshly
+  generated CSVs matched the upgraded copies byte for byte. The 1,229
+  movement rows preserved all 1,643 signal rules, including 285 movements
+  that allow a right turn on red. Offline comparisons across 89 controllers
+  found the same SUMO signal programs, Aimsun permissions and Vissim lane
+  controls. No licensed Aimsun or Vissim simulations were run for this change.
+* Ran the SUMO notebook with `datasets/example1`. Of 4,061 vehicles that
+  entered, 3,942 finished and 119 were on the road at 9 a.m. Ruff, the
+  Sphinx build with warnings treated as errors and `git diff --check` passed.
+
 ### 2026-12-17
 
 #### Walk first-time users through the Shallowford Road example

@@ -1,6 +1,7 @@
 """Round-trip real survey inputs without depending on previously generated outputs."""
 
 from collections import defaultdict
+import csv
 import json
 from pathlib import Path
 import shutil
@@ -80,6 +81,44 @@ def saved_example(tmp_path_factory) -> Path:
     return build_bundle(tmp_path_factory, EXAMPLE, "updated.net.xml", "sample")
 
 
+def test_concrete_file_guide_shows_simulator_inputs(saved_example):
+    """Check the table against all files saved by example1, including validation-only files."""
+    text = (saved_example / "README.md").read_text(encoding="utf-8")
+    guide = text.split("## File guide\n", 1)[1].split("\n### ", 1)[0]
+    header, _, *rows = [line for line in guide.splitlines() if line.startswith("|")]
+    assert header == "| file name | SUMO | VISSIM | AIMSUN | Synchro |"
+    metadata = json.loads((saved_example / "scenario.json").read_text(encoding="utf-8"))
+    paths = ["scenario.json", "validation_report.json", *metadata["assets"], *metadata["tables"].values()]
+    assert len(rows) == len(paths)
+    for path, row in zip(paths, rows):
+        link, sumo, vissim, aimsun, synchro = [cell.strip() for cell in row.strip("|").split("|")]
+        assert link == f"[{path}]({path})"
+        assert synchro == ""
+        if path in {"validation_report.json", "Network/node.csv"}:
+            assert (sumo, vissim, aimsun) == ("", "", "")
+        elif path == "Network/source.net.xml":
+            assert (sumo, vissim, aimsun) == ("✓", "", "✓")
+        elif path in {"Network/source.xodr", "Network/link.csv"}:
+            assert (sumo, vissim, aimsun) == ("", "✓", "✓")
+        elif path == "Demand/approach_volume.csv":
+            assert (sumo, vissim, aimsun) == ("", "✓", "")
+        else:
+            assert (sumo, vissim, aimsun) == ("✓", "✓", "✓"), path
+
+
+def test_concrete_file_guide_without_opendrive(saved_example, tmp_path):
+    """An optional elevation file cannot replace the network used by Vissim and Aimsun."""
+    scenario = rt.ConcreteScenario.load(saved_example)
+    scenario.Supply.NetworkWithElevation = scenario.Supply.Network
+    scenario.Supply.Network = None
+    scenario.save(tmp_path)
+    text = (tmp_path / "README.md").read_text(encoding="utf-8")
+    assert "| [Network/source.xodr]" not in text
+    assert "| [Network/elevation.xodr](Network/elevation.xodr) |  |  |  |  |" in text
+    assert "| [Network/source.net.xml](Network/source.net.xml) | ✓ |  |  |  |" in text
+    assert "| [Demand/inflow.csv](Demand/inflow.csv) | ✓ |  |  |  |" in text
+
+
 def test_concrete_readme_explains_saved_files_and_preserves_notes(saved_example, tmp_path):
     scenario = rt.ConcreteScenario.load(saved_example)
     guide = tmp_path / "README.md"
@@ -87,13 +126,18 @@ def test_concrete_readme_explains_saved_files_and_preserves_notes(saved_example,
     scenario.save(tmp_path)
     text = guide.read_text(encoding="utf-8")
     metadata = json.loads((tmp_path / "scenario.json").read_text(encoding="utf-8"))
-    for file in [
-        *metadata["tables"].values(),
-        *metadata["assets"],
-        "scenario.json",
-        "validation_report.json",
-    ]:
-        assert f"]({file})" in text
+    for filename in metadata["tables"].values():
+        with (tmp_path / filename).open(encoding="utf-8") as stream:
+            columns = next(csv.reader(stream))
+        section = (
+            text.split(f"#### [{filename}]({filename})", 1)[1].split("\n#### ", 1)[0].split("\n## ", 1)[0]
+        )
+        documented = [line.split("`")[1] for line in section.splitlines() if line.startswith("| `")]
+        assert documented == columns, filename
+    for filename in ("scenario.json", "validation_report.json"):
+        for field in json.loads((tmp_path / filename).read_text(encoding="utf-8")):
+            assert f"| `{field}` |" in text
+    assert "protected phase **1**, permitted phase **8** and `rtor_allowed = 1`" in text
     assert "08:00:00 to 09:00:00" in text
     assert "4,061 vehicles" in text and "4 entry links" in text
     assert "12/-309/-293" in text and "55.6%" in text
@@ -108,6 +152,85 @@ def test_concrete_readme_explains_saved_files_and_preserves_notes(saved_example,
     assert updated.count("# Concrete scenario for") == 1
     assert "# Concrete scenario for `revised`" in updated
     assert rt.ConcreteScenario.load(tmp_path).Supply.NetworkName == "revised"
+
+
+def test_movement_control_combines_both_phases_and_loads_legacy_files(saved_example, tmp_path):
+    """The same right turn uses protected phase 1 and permitted phase 8 in example1."""
+    path = "Signal/movement_control.csv"
+    rules = pd.read_csv(saved_example / path, dtype=str, keep_default_na=False)
+    assert list(rules) == [
+        "SignalID",
+        "MovementID",
+        "phase_no_protected",
+        "phase_no_permitted",
+        "rtor_allowed",
+    ]
+    assert rules.MovementID.is_unique
+    turn = rules.set_index("MovementID").loc["12/-309/-293"]
+    assert (turn.SignalID, turn.phase_no_protected, turn.phase_no_permitted) == ("12", "1", "8")
+    assert set(rules.rtor_allowed) <= {"0", "1"}
+    assert turn.rtor_allowed == "1"
+    assert len(rules) == 80
+    assert len(rules.loc[rules.phase_no_protected.ne("") & rules.phase_no_permitted.ne("")]) == 20
+
+    # Version 1 stored separate rows and a lane-sharing code. Loading must not rewrite the folder.
+    legacy = shutil.copytree(saved_example, tmp_path / "legacy")
+    metadata = json.loads((legacy / "scenario.json").read_text(encoding="utf-8"))
+    assert metadata["schema_version"] == 2
+    metadata["schema_version"] = 1
+    (legacy / "scenario.json").write_text(json.dumps(metadata), encoding="utf-8")
+    permissions = rt.ConcreteScenario.load(saved_example).TrafficControl.phase_permissions()
+    permissions.insert(4, "Shared", "0")
+    permissions.to_csv(legacy / path, index=False)
+    previous = (legacy / path).read_bytes()
+    upgraded = rt.ConcreteScenario.load(legacy)
+    assert (legacy / path).read_bytes() == previous
+    pd.testing.assert_frame_equal(upgraded.TrafficControl.MovementControl, rules)
+    saved = upgraded.save(tmp_path / "upgraded")
+    assert (saved / path).read_bytes() == (saved_example / path).read_bytes()
+    assert json.loads((saved / "scenario.json").read_text(encoding="utf-8"))["schema_version"] == 2
+
+
+def test_multiple_assignments_and_stop_only_right_turn(replay, tmp_path):
+    """Keep every phase on a multi-phase approach and allow a right turn on red with no green."""
+    control = replay.TrafficControl
+    turn = "12/-309/-293"
+    legacy = pd.DataFrame(
+        [
+            ("12", turn, "1", "protected", "0", "1"),
+            ("12", turn, "8", "permitted", "0", "1"),
+            ("12", turn, "8", "protected", "0", "1"),
+        ],
+        columns=["SignalID", "MovementID", "PhaseID", "ControlMode", "Shared", "AllowRTOR"],
+    )
+    control.MovementControl = control.from_legacy_permissions(legacy)
+    with pytest.raises(ValueError, match="Duplicate phase assignment"):
+        replay.validate()
+    legacy.loc[2, "AllowRTOR"] = "0"
+    with pytest.raises(ValueError, match="Conflicting"):
+        control.from_legacy_permissions(legacy)
+
+    control.MovementControl = control.from_legacy_permissions(legacy.iloc[[0, 2]].assign(AllowRTOR="1"))
+    assert control.phase_permissions().PhaseID.tolist() == ["1", "8"]
+    assert control.MovementControl.phase_no_permitted.eq("").all()
+    replay.save(tmp_path)
+    restored = rt.ConcreteScenario.load(tmp_path).TrafficControl.phase_permissions()
+    assert restored.loc[restored.MovementID == turn, "PhaseID"].tolist() == ["1", "8"]
+
+    stop = legacy.iloc[[0]].assign(PhaseID="", ControlMode="rtor")
+    control.MovementControl = control.from_legacy_permissions(stop)
+    replay.save(tmp_path)
+    restored = rt.ConcreteScenario.load(tmp_path).TrafficControl
+    rule = restored.MovementControl.iloc[0]
+    assert (rule.phase_no_protected, rule.phase_no_permitted, rule.rtor_allowed) == ("", "", "1")
+    permissions = restored.phase_permissions()
+    assert permissions.loc[permissions.MovementID == turn, "ControlMode"].tolist() == ["rtor"]
+    control.MovementControl.loc[0, "rtor_allowed"] = "0"
+    with pytest.raises(ValueError, match="without a phase"):
+        replay.validate()
+    control.MovementControl.loc[0, ["MovementID", "rtor_allowed"]] = ["12/-309/-296", "1"]
+    with pytest.raises(ValueError, match="requires a right turn"):
+        replay.validate()
 
 
 def test_example1_matched_tables(saved_example):
@@ -238,7 +361,9 @@ def test_project_api_uses_saved_tables_and_preserves_other_files(saved_example, 
         ("Demand/observation.csv", "MovementID", "bad", "Unknown MovementID"),
         ("Demand/inflow.csv", "EntryCount", "-1", "Invalid vehicle count"),
         ("Demand/turning_ratio.csv", "TurnRatio", "1.2", "Turn ratios"),
-        ("Signal/movement_control.csv", "PhaseID", "99", "Unknown signal phase"),
+        ("Signal/movement_control.csv", "phase_no_protected", "99", "Unknown signal phase"),
+        ("Signal/movement_control.csv", "phase_no_permitted", "99", "Unknown signal phase"),
+        ("Signal/movement_control.csv", "rtor_allowed", "2", "rtor_allowed"),
         ("Network/movement.csv", "FromLinkID", "bad", "Unknown FromLinkID"),
     ],
 )
@@ -290,6 +415,16 @@ def test_zero_counts_and_disabled_control_round_trip(saved_example, tmp_path):
     guide = (folder / "README.md").read_text(encoding="utf-8")
     assert "0 signal plans" in guide and "0 vehicles" in guide
     assert "The observed share is" not in guide
+    assert "| [Network/lane.csv](Network/lane.csv) |  | ✓ | ✓ |  |" in guide
+    for path in (
+        "Signal/signal_plan.csv",
+        "Signal/phase.csv",
+        "Signal/movement_control.csv",
+        "Signal/detector.csv",
+    ):
+        assert f"| [{path}]({path}) |  |  |  |  |" in guide
+    header = (folder / "Signal/movement_control.csv").read_text(encoding="utf-8").splitlines()
+    assert header == ["SignalID,MovementID,phase_no_protected,phase_no_permitted,rtor_allowed"]
     reloaded = rt.ConcreteScenario.load(folder)
     assert reloaded.TrafficControl.Signal == {}
     assert vissim.signal_plans(reloaded) == []
@@ -486,7 +621,10 @@ def test_sumo_supports_a_signal_without_permitted_turns(replay):
     from realtwin.func_lib._e_simulation._sumo_scenario import signal_programs
 
     control = replay.TrafficControl
-    control.MovementControl = control.MovementControl.loc[control.MovementControl.ControlMode == "protected"]
+    control.MovementControl = control.MovementControl.loc[
+        control.MovementControl.phase_no_protected.ne("")
+    ].copy()
+    control.MovementControl["phase_no_permitted"] = ""
     lanes = replay.Supply.LaneConnection.merge(replay.Supply.Movement[["MovementID", "JunctionID"]])
     lanes["SUMOLinkIndex"] = lanes.LinkIndex.astype("Int64")
     for program in signal_programs(replay, lanes).values():
@@ -589,9 +727,9 @@ def test_roosevelt_exports_from_one_saved_scenario(tmp_path_factory, tmp_path):
     control = scenario.TrafficControl
     assert len(control.Phase) == 52
     assert control.Phase[["MinGreen", "VehExt", "AllRed"]].notna().all().all()
-    protected = control.MovementControl.query("ControlMode == 'protected'").set_index("MovementID")
+    protected = control.MovementControl.set_index("MovementID").phase_no_protected
     assert len(control.Detector) == 53
-    assert control.Detector.MovementID.map(protected.PhaseID).equals(control.Detector.PhaseID)
+    assert control.Detector.MovementID.map(protected).equals(control.Detector.PhaseID)
 
     prep = rt.SimPrep()
     prep.create_sumo_sim(scenario)

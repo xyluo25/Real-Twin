@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "network_name": "nashville_murfreesboro_pike",
   "location": {
     "netOffset": "-520011.18,-3982450.32",

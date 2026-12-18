@@ -250,7 +250,7 @@ class ConcreteScenario:
         """
         folder = Path(directory).resolve()
         meta = json.loads((folder / "scenario.json").read_text(encoding="utf-8"))
-        if meta.get("schema_version") != SCHEMA_VERSION:
+        if meta.get("schema_version") not in (1, SCHEMA_VERSION):
             raise ValueError(f"Unsupported scenario schema version {meta.get('schema_version')!r}")
         scenario = cls()
         scenario.input_config = {
@@ -272,7 +272,10 @@ class ConcreteScenario:
             if meta["tables"].get(name) != filename:
                 raise ValueError(f"Invalid or missing table path for {name}.")
             frame = pd.read_csv(folder / filename, dtype=str, keep_default_na=False)
-            component, attribute = name.split(".")
-            setattr(getattr(scenario, component), attribute, table(name, frame))
+            if name == "TrafficControl.MovementControl" and meta["schema_version"] == 1:
+                scenario.TrafficControl.MovementControl = TrafficControl.from_legacy_permissions(frame)
+            else:
+                component, attribute = name.split(".")
+                setattr(getattr(scenario, component), attribute, table(name, frame))
         scenario._finish()
         return scenario

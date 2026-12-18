@@ -189,6 +189,7 @@ def export_aimsun(
     roads = export_opendrive(scenario, network)
     control = scenario.TrafficControl
     signals = []
+    permissions = control.phase_permissions()
     for plan in control.SignalPlan.itertuples(index=False):
         row = plan._asdict()
         if plan.ControlType == "3" and plan.ReferencedTo == "2":
@@ -196,7 +197,7 @@ def export_aimsun(
             row["ReferencedTo"] = "3"
         key = plan.SignalID
         phases = control.Phase[control.Phase.SignalID == key]
-        rules = control.MovementControl[control.MovementControl.SignalID == key]
+        rules = permissions[permissions.SignalID == key]
         detectors = control.Detector[control.Detector.SignalID == key]
         signals.append(
             {

@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "network_name": "university_california_irvine",
   "location": {
     "netOffset": "-420391.97,-3721651.11",

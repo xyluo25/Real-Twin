@@ -11,6 +11,7 @@
 ##############################################################################
 """Convert the matched UTDF tables to simulator-independent signal records."""
 
+from itertools import zip_longest
 import logging
 import xml.etree.ElementTree as ET
 
@@ -122,11 +123,13 @@ class TrafficControl:
                         protected.add(through["Phase1"])
                     if code.endswith("L") and shared in {"1", "3"}:
                         permitted.add(through["Phase1"])
-                for mode, assigned in (("protected", protected), ("permitted", permitted - protected)):
-                    for phase in sorted(assigned):
-                        controls.append((junction, move.MovementID, phase, mode, shared, rtor))
+                # Keep each phase number in its own cell, even for a multi-phase lane group.
+                for protected_phase, permitted_phase in zip_longest(
+                    sorted(protected), sorted(permitted - protected), fillvalue=""
+                ):
+                    controls.append((junction, move.MovementID, protected_phase, permitted_phase, rtor))
                 if rtor == "1" and not (protected or permitted):
-                    controls.append((junction, move.MovementID, "", "rtor", shared, rtor))
+                    controls.append((junction, move.MovementID, "", "", rtor))
 
                 # A U-turn reuses the left-turn detector. UTDF dimensions are in feet.
                 if turn.endswith("U"):
@@ -157,6 +160,56 @@ class TrafficControl:
         self.Phase = table("TrafficControl.Phase", phases)
         self.MovementControl = table("TrafficControl.MovementControl", controls)
         self.Detector = table("TrafficControl.Detector", detectors)
+
+    @staticmethod
+    def from_legacy_permissions(frame: pd.DataFrame) -> pd.DataFrame:
+        """Combine version 1 phase rows without rereading the original Synchro lane groups."""
+        required = {"SignalID", "MovementID", "ControlMode", "PhaseID", "AllowRTOR"}
+        missing = required - set(frame)
+        if missing:
+            raise ValueError(f"Version 1 movement_control.csv is missing fields {sorted(missing)}")
+        if not frame.ControlMode.isin(["protected", "permitted", "rtor"]).all():
+            raise ValueError("Unknown movement control mode.")
+        stop_only = frame.ControlMode.eq("rtor")
+        if (stop_only != frame.PhaseID.eq("")).any() or frame.loc[stop_only, "AllowRTOR"].ne("1").any():
+            raise ValueError("Invalid version 1 movement phase or right turn on red.")
+
+        rows = []
+        for (signal, movement), group in frame.groupby(["SignalID", "MovementID"], sort=False):
+            flags = group.AllowRTOR.unique()
+            if len(flags) != 1:
+                raise ValueError(f"Conflicting right-turn permissions for {movement}.")
+            if group.ControlMode.eq("rtor").any():
+                if len(group) != 1:
+                    raise ValueError(f"Stop-only movement {movement} has additional signal rules.")
+                rows.append((signal, movement, "", "", "1"))
+                continue
+            protected = group.loc[group.ControlMode == "protected", "PhaseID"]
+            permitted = group.loc[group.ControlMode == "permitted", "PhaseID"]
+            for protected_phase, permitted_phase in zip_longest(protected, permitted, fillvalue=""):
+                rows.append((signal, movement, protected_phase, permitted_phase, flags[0]))
+        return table("TrafficControl.MovementControl", rows)
+
+    def phase_permissions(self) -> pd.DataFrame:
+        """Expand the signal columns into individual rules for SUMO and Aimsun.
+
+        Returns:
+            A row per assigned phase with the signal ID, movement ID, phase ID,
+            control mode and right-on-red flag. Stop-only turns have a blank phase.
+        """
+        rows = []
+        for row in self.MovementControl.itertuples(index=False):
+            if row.phase_no_protected:
+                rows.append(
+                    (row.SignalID, row.MovementID, row.phase_no_protected, "protected", row.rtor_allowed)
+                )
+            if row.phase_no_permitted:
+                rows.append(
+                    (row.SignalID, row.MovementID, row.phase_no_permitted, "permitted", row.rtor_allowed)
+                )
+            if not row.phase_no_protected and not row.phase_no_permitted:
+                rows.append((row.SignalID, row.MovementID, "", "rtor", row.rtor_allowed))
+        return pd.DataFrame(rows, columns=["SignalID", "MovementID", "PhaseID", "ControlMode", "AllowRTOR"])
 
     def complete_timings(self, supply) -> None:
         """Fill missing timings and U-turn indications only from a matching NEMA program."""
@@ -212,7 +265,6 @@ class TrafficControl:
                         plan.SignalID,
                         movement,
                         greens[0],
-                        "protected",
                         "",
                         "0",
                     ]
@@ -232,12 +284,27 @@ class TrafficControl:
         if self.Phase.duplicated(phase_keys).any():
             raise ValueError("Duplicate phase for the same signal.")
         phase_ids = pd.MultiIndex.from_frame(self.Phase[phase_keys])
-        for frame in (self.MovementControl, self.Detector):
+        rules = self.MovementControl
+        if not rules.rtor_allowed.isin(["0", "1"]).all():
+            raise ValueError("rtor_allowed must be 0 or 1.")
+        on_red = rules.loc[rules.rtor_allowed == "1", "MovementID"]
+        right_turns = moves.Turn_Synchro.str.endswith("R") | moves.Turn.eq("right")
+        if not on_red.isin(moves.index[right_turns]).all():
+            raise ValueError("rtor_allowed = 1 requires a right turn.")
+        no_phase = rules.phase_no_protected.eq("") & rules.phase_no_permitted.eq("")
+        if (no_phase & rules.rtor_allowed.ne("1")).any():
+            raise ValueError("A movement without a phase requires rtor_allowed = 1.")
+        if (no_phase & rules.MovementID.duplicated(keep=False)).any():
+            raise ValueError("A stop-only movement cannot have additional signal rules.")
+        if rules.groupby("MovementID").rtor_allowed.nunique().gt(1).any():
+            raise ValueError("Conflicting right-turn permissions for the same movement.")
+        permissions = self.phase_permissions()
+        if permissions.duplicated(["MovementID", "PhaseID"]).any():
+            raise ValueError("Duplicate phase assignment for the same movement.")
+        for frame in (permissions, self.Detector):
             assigned = frame.loc[frame.PhaseID.ne(""), phase_keys]
             if not pd.MultiIndex.from_frame(assigned).isin(phase_ids).all():
                 raise ValueError("Unknown signal phase in movement control or detector.")
-        if not self.MovementControl.ControlMode.isin(["protected", "permitted", "rtor"]).all():
-            raise ValueError("Unknown movement control mode.")
         if (self.SignalPlan.CycleLength.fillna(0) <= 0).any():
             raise ValueError("Signal cycle length must be positive.")
         if not set(self.SignalPlan.SignalID).issubset(self.Phase.SignalID):

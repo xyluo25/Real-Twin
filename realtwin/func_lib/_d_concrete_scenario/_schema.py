@@ -13,7 +13,7 @@
 
 import pandas as pd
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 
 # Attribute, relative path, columns. Identifiers and source codes always stay
 # strings, including signed edge IDs, leading zeroes and literal "NA" values.
@@ -64,7 +64,7 @@ TABLES = {
     ),
     "TrafficControl.MovementControl": (
         "Signal/movement_control.csv",
-        "SignalID MovementID PhaseID ControlMode Shared AllowRTOR",
+        "SignalID MovementID phase_no_protected phase_no_permitted rtor_allowed",
     ),
     "TrafficControl.Detector": (
         "Signal/detector.csv",

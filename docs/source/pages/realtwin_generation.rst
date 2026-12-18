@@ -79,7 +79,21 @@ The package still saves automatically if you omit ``save=False`` from
 ``generate_concrete_scenario()``. Copy the entire scenario folder, including
 the manifest, tables and network assets. Set ``LOAD_SCENARIO = True`` and
 choose ``SCENARIO_DIR`` to replay that folder without the source YAML or
-workbooks. The standalone Python equivalent is
+workbooks.
+
+Open the generated ``ConcreteScenario/README.md`` for field tables, units
+and a worked example. In version 2, ``Signal/movement_control.csv`` gives
+the ``SignalID`` and ``MovementID`` followed by ``phase_no_protected``,
+``phase_no_permitted`` and ``rtor_allowed``. For each nonblank phase number,
+find the same ``SignalID`` and ``PhaseID`` in ``Signal/phase.csv``. Drivers
+have priority in the protected phase and must yield in the permitted phase.
+A 1 in ``rtor_allowed`` allows a right turn on red after stopping and
+yielding. A 0 disables that turn on red. Both phase cells may be blank
+for a stop-only right turn.
+
+RealTwin reads version 1 folders without changing them. Saving writes
+version 2. To preserve the original folder, save to a different location.
+The following example prepares two simulators from a saved folder.
 
 .. code-block:: python
 
