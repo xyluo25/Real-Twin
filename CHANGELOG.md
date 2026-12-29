@@ -8,6 +8,26 @@ ORNL’s Real-Twin project is a streamlined scenario generation tool that automa
 
 ### 2026-12-29
 
+#### Align the ConcreteScenario proposal and development guidance
+
+* Organized `docs/redesign/ConcreteScenario_Redesign.md` around the 13
+  original recommendations. Added v2 field mappings and acceptance checks
+  for the nine phases. Updated `AGENTS.md` and
+  `.agents/skills/realtwin-redesign/SKILL.md` to use the same phase numbers.
+* Checked the skill, links, diagrams and v2 field coverage. All 48 scenario
+  tests passed. Replayed a copied example1 folder for SUMO and the offline
+  Aimsun import job. Matched 5,468 observations against local RTDB exports.
+  These checks cover v2, with no live database or licensed simulation runs.
+
+#### Guide Codex through the ConcreteScenario redesign
+
+* Added `AGENTS.md` and `.agents/skills/realtwin-redesign/SKILL.md` to
+  explain how to work on the proposed v3 schema while preserving existing
+  saved scenarios and simulator workflows. The package still writes v2.
+* Validated the skill and its documentation links. All 48 tests in
+  `tests/test_func_sim/test_unified_scenario.py` passed, including the
+  example1 checks and six corridor cases.
+
 #### Document the proposed ConcreteScenario redesign
 
 * Added `docs/redesign/ConcreteScenario_Redesign.md`, one seven-page
@@ -17,6 +37,9 @@ ORNL’s Real-Twin project is a streamlined scenario generation tool that automa
 * Verified the local links, headings, field names and draw.io connectors.
   Each embedded diagram matches its source page. This documentation update
   leaves the package and saved v2 scenarios unchanged.
+* Saved the original 13 recommendations in
+  `docs/redesign/ConcreteScenario_Redesign_Recommendations.txt` with a note
+  on the later field names. Verified all sections and 11 local references.
 
 ### 2026-12-18
 

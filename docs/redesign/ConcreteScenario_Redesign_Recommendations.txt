@@ -1,0 +1,1248 @@
+RealTwin ConcreteScenario redesign recommendations
+==================================================
+
+These are the original recommendations from December 29, 2026.
+The later proposal in ConcreteScenario_Redesign.md uses link_id_from,
+link_id_to, lane_id_from and lane_id_to for RealTwin fields. Sections 7
+and 8 below retain the original ib_ and ob_ names for reference.
+
+# 1. What should a ConcreteScenario be?
+
+I recommend the following definition for the RealTwin documentation.
+
+> A ConcreteScenario is a validated, reusable snapshot of a transportation network, traffic demand and traffic control conditions for a specified geographic area and time period. It contains the information needed to prepare simulation models consistently across supported simulators.
+
+A ConcreteScenario should answer four simple questions.
+
+| Question | Component | Example |
+|---|---|---|
+| Where do vehicles travel? | Network | Roads, intersections, lanes and connections |
+| How many vehicles travel, and where do they go? | Demand | Traffic counts, entry flows and turning proportions |
+| How is traffic controlled? | Signal | Signal timing, phases, detectors and movement permissions |
+| When and under what conditions? | Scenario metadata | Date, time period, coordinate system and data sources |
+
+This definition should remain the same regardless of whether the original data comes from OpenStreetMap, GRIDSMART, Synchro, RealTwin Database or another source.
+
+## Recommended overall architecture
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ffffff','primaryTextColor':'#000000','primaryBorderColor':'#000000','lineColor':'#000000','secondaryColor':'#f4f4f4','tertiaryColor':'#ffffff','clusterBkg':'#f5f5f5','clusterBorder':'#555555'}}}%%
+flowchart TB
+    subgraph SRC["Data sources"]
+        A["OSM / GMNS / SUMO"]
+        B["GRIDSMART / Other counts"]
+        C["Synchro / Other signal data"]
+        D[("RealTwin Database")]
+    end
+
+    A --> E
+    B --> E
+    C --> E
+    D --> F
+
+    E["Data preparation and matching"]
+    F["Database query and mapping"]
+
+    E --> G
+    F --> G
+
+    G["Normalize IDs, units and time<br/>Validate relationships"]
+
+    subgraph CS["Unified ConcreteScenario"]
+        H["Network<br/>Nodes, links, lanes, movements"]
+        I["Demand<br/>Turning flows and entry flows"]
+        J["Signal<br/>Plans, phases, permissions, detectors"]
+        K["Metadata<br/>Location, time, units, provenance"]
+    end
+
+    G --> CS
+    H --- I
+    H --- J
+    K --- H
+
+    CS --> L["Save / Load ConcreteScenario"]
+
+    L --> M["SUMO exporter"]
+    L --> N["Aimsun exporter"]
+    L --> O["Vissim exporter"]
+    L -.-> P["Future Synchro / GMNS exporter"]
+
+    M --> Q["Simulation and calibration"]
+    N --> Q
+    O --> Q
+
+    Q -.-> R["Calibrated scenario revision"]
+```
+
+The most important improvement is that **database users should be able to create a ConcreteScenario directly without generating MatchupTable.xlsx, GRIDSMART workbooks or Synchro UTDF files as intermediate steps.**
+
+The existing file-based workflow should remain supported.
+
+---
+
+# 2. Review of the current ConcreteScenario
+
+The current implementation is defined primarily in these files.
+
+| Source code | Responsibility |
+|---|---|
+| [_concreteScenario.py](<../../realtwin/func_lib/_d_concrete_scenario/_concreteScenario.py>) | Scenario generation, validation, saving and loading |
+| [_schema.py](<../../realtwin/func_lib/_d_concrete_scenario/_schema.py>) | Table and field definitions |
+| [_supply.py](<../../realtwin/func_lib/_d_concrete_scenario/_supply.py>) | Network and movement generation |
+| [_demand.py](<../../realtwin/func_lib/_d_concrete_scenario/_demand.py>) | Observations, entry flows and turning proportions |
+| [_trafficControl.py](<../../realtwin/func_lib/_d_concrete_scenario/_trafficControl.py>) | Signal plans, permissions and detectors |
+
+## 2.1 Current Python object
+
+```text
+ConcreteScenario
+│
+├── Supply
+│   ├── Node
+│   ├── Link
+│   ├── Lane
+│   ├── Movement
+│   ├── LaneConnection
+│   ├── SumoNetwork
+│   └── Network
+│
+├── Demand
+│   ├── Observation
+│   ├── ApproachVolume
+│   └── Inflow
+│
+├── Route
+│   └── TurningRatio
+│
+├── TrafficControl
+│   ├── SignalPlan
+│   ├── Phase
+│   ├── MovementControl
+│   └── Detector
+│
+└── Behavior
+```
+
+## 2.2 Current saved files
+
+The six existing scenarios each contain **18 files**, including 13 CSV tables with 101 columns in total.
+
+```text
+ConcreteScenario/
+│
+├── README.md
+├── scenario.json
+├── validation_report.json
+│
+├── Network/
+│   ├── node.csv
+│   ├── link.csv
+│   ├── lane.csv
+│   ├── movement.csv
+│   ├── lane_connection.csv
+│   ├── source.net.xml
+│   └── source.xodr
+│
+├── Demand/
+│   ├── observation.csv
+│   ├── approach_volume.csv
+│   ├── inflow.csv
+│   └── turning_ratio.csv
+│
+└── Signal/
+    ├── signal_plan.csv
+    ├── phase.csv
+    ├── movement_control.csv
+    └── detector.csv
+```
+
+## 2.3 What is already good?
+
+I would preserve the following features.
+
+- Matching is performed once.
+- All three simulators use the same saved scenario.
+- Simulator preparation works without rereading the original input files.
+- Network, demand and signal data are explicitly connected.
+- The scenario contains validation results and network checksums.
+- Existing scenario versions can be loaded.
+- Generated README files explain the saved data.
+
+These provide a strong foundation for the next redesign.
+
+## 2.4 What needs improvement?
+
+| Current issue | Why it matters | Recommendation |
+|---|---|---|
+| 18 separate files | Users must understand and maintain many relationships | Introduce a consolidated storage format |
+| PascalCase field names | Database and GMNS mostly use snake_case | Standardize field names |
+| GRIDSMART and Synchro fields inside movement records | Makes alternative data sources harder to support | Separate source mapping information |
+| Several calculated demand tables | Values can become inconsistent after editing | Calculate derived values from authoritative records |
+| Movement-level signal permissions | Database stores permissions at lane-connection level | Support lane-specific permissions |
+| SignalID currently uses the junction ID | Database distinguishes controllers from network nodes | Separate controller and node identities |
+| Limited time information | Difficult to combine multiple dates or vehicle classes | Introduce explicit date, time and vehicle type |
+| External SUMO and OpenDRIVE assets | Scenario still depends on particular network representations | Isolate native network assets from common data |
+| Supply, Route and Behavior terminology | More difficult for beginners to understand | Align the public structure with Network, Demand and Signal |
+
+---
+
+# 3. What I learned from the six datasets
+
+Before recommending which files to remove, I checked whether their contents could be reconstructed from the remaining information.
+
+## 3.1 Network and demand analysis
+
+| Dataset | Movements | Lane connections | Movements with multiple connections | Turning observations |
+|---|---:|---:|---:|---:|
+| Atlanta | 439 | 581 | 106 | 1,056 |
+| Chattanooga | 279 | 311 | 29 | 584 |
+| Chicago | 162 | 218 | 38 | 416 |
+| Nashville | 249 | 303 | 48 | 780 |
+| Phoenix | 764 | 933 | 126 | 768 |
+| UC Irvine | 836 | 1,018 | 153 | 1,864 |
+| **Total** | **2,729** | **3,364** | **500** | **5,468** |
+
+The most important findings are below.
+
+### Finding 1. Movement and lane connection should remain distinct
+
+Among 2,729 movements, **500 movements have multiple lane connections**.
+
+Consider the following actual example from `datasets/example1`.
+
+```text
+Intersection 12
+
+Incoming road             Outgoing road
+     -309                      -295
+
+     Lane 1 ────────────────► Lane 0
+            └───────────────► Lane 1
+
+One left-turn movement
+Two lane connections
+```
+
+During 08:00–08:15, this movement has two observed vehicles.
+
+| Movement | Incoming lane | Outgoing lane | Observed vehicles |
+|---|---|---|---:|
+| `12/-309/-295` | `-309_1` | `-295_0` | |
+| `12/-309/-295` | `-309_1` | `-295_1` | |
+| **Movement total** | | | **2** |
+
+If those two vehicles were assigned independently to both lane connections, the resulting demand would incorrectly become four vehicles.
+
+I tested this potential issue across the six datasets.
+
+| Calculation | Total observed turn counts |
+|---|---:|
+| Correct movement-level aggregation | 214,056 |
+| Incorrect aggregation after duplicating counts across lane connections | 436,536 |
+
+This is why I strongly recommend preserving both concepts.
+
+### Finding 2. Three existing demand files contain overlapping information
+
+I reconstructed the approach volumes and turning ratios using the observations and movement relationships in an in-memory SQLite database.
+
+| Validation | Result |
+|---|---:|
+| Approach-volume records reproduced | 1,524 / 1,524 |
+| Turning-ratio records reproduced | 5,468 / 5,468 |
+| Zero-volume approach intervals correctly preserved | 69 |
+| Differences | **0** |
+
+Therefore, `approach_volume.csv` and the initial observed values in `turning_ratio.csv` do not need to be independent authoritative files.
+
+Their information can be calculated automatically.
+
+### Finding 3. RealTwin demand already aligns well with RealTwin Database
+
+I compared all six saved scenarios with the corresponding `traffic_counts.csv` exports in the Real-Twin-DBMS repository.
+
+I matched the incoming link, outgoing link, date, interval start, interval end and vehicle count.
+
+| Dataset | Records compared | Exact matches |
+|---|---:|---:|
+| Atlanta | 1,056 | 1,056 |
+| Chattanooga | 584 | 584 |
+| Chicago | 416 | 416 |
+| Nashville | 780 | 780 |
+| Phoenix | 768 | 768 |
+| UC Irvine | 1,864 | 1,864 |
+| **Total** | **5,468** | **5,468** |
+
+This provides good evidence that `demand.turning_flow` should become the foundation of ConcreteScenario demand.
+
+These comparisons used the local database-export files. I did not query the live PostgreSQL database.
+
+---
+
+# 4. How RealTwin Database and GMNS should influence the design
+
+I reviewed the following database definitions.
+
+- [Network table definitions](<../../../Real-Twin-DBMS/sql/step2_create_network_tables.sql>)
+- [Signal table definitions](<../../../Real-Twin-DBMS/sql/step3_create_traffic_signal_tables.sql>)
+- [Demand table definitions](<../../../Real-Twin-DBMS/sql/step4_create_demand_tables.sql>)
+- [Django database models](<../../../Real-Twin-DBMS/api/models.py>)
+- [Database integration documentation](<../../../Real-Twin-DBMS/DATABASE_INTEGRATION.md>)
+
+I also reviewed the official [General Modeling Network Specification](https://zephyr-data-specs.github.io/GMNS/).
+
+These three systems have different responsibilities.
+
+| Aspect | RealTwin Database | GMNS | ConcreteScenario |
+|---|---|---|---|
+| Primary purpose | Long-term data management | Standardized network exchange | Reproducible simulation preparation |
+| Geographic scope | Potentially many networks | Selected network | Selected study area |
+| Time scope | Historical and future records | Network and time-dependent definitions | Selected simulation period |
+| Network representation | Relational database | Standardized transportation tables | Matched network ready for simulation |
+| Demand | Turning flows, OD and trips | Primarily network-oriented specification | Selected and processed simulation demand |
+| Signal | Detailed controller configuration | Standard signal relationships | Selected operating plans |
+| Simulator dependency | Independent | Independent | Common model with simulator exporters |
+| Data storage | PostgreSQL/PostGIS | CSV or database representation | Portable scenario package |
+
+**My recommendation is to adopt GMNS concepts and RealTwin Database relationships while keeping ConcreteScenario smaller than the complete database schema.**
+
+For example, ConcreteScenario usually needs the signal timing program operating during the simulation. It does not need every historical signal program, cabinet manufacturer or annual scheduling record.
+
+---
+
+# 5. Recommended new ConcreteScenario definition
+
+I recommend organizing the Python object into four understandable components.
+
+```text
+ConcreteScenario
+│
+├── Metadata
+│   ├── Scenario identity
+│   ├── Study area
+│   ├── Simulation period
+│   ├── Coordinate system
+│   ├── Units
+│   └── Data sources
+│
+├── Network
+│   ├── Node
+│   ├── Link
+│   ├── Lane
+│   ├── Movement
+│   └── LaneConnection
+│
+├── Demand
+│   ├── TurningFlow
+│   ├── EntryFlow
+│   ├── ApproachVolume      [calculated]
+│   └── TurningRatio        [calculated]
+│
+└── Signal
+    ├── TimingPlan
+    ├── TimingPhase
+    ├── MovementControl
+    └── Detector
+```
+
+## Recommended naming changes
+
+| Current object | Recommended object | Reason |
+|---|---|---|
+| `Supply` | `Network` | Easier to understand |
+| `Demand.Observation` | `Demand.TurningFlow` | Matches RealTwin Database terminology |
+| `Demand.Inflow` | `Demand.EntryFlow` | Explicitly describes vehicles entering the network |
+| `Demand.ApproachVolume` | `Demand.ApproachVolume` | Calculated property |
+| `Route.TurningRatio` | `Demand.TurningRatio` | Turning proportions are part of demand |
+| `TrafficControl` | `Signal` | Consistent with the database schema |
+| `TrafficControl.SignalPlan` | `Signal.TimingPlan` | Aligns with GMNS |
+| `TrafficControl.Phase` | `Signal.TimingPhase` | Clarifies the relationship to signal timing |
+| `Behavior` | Optional simulation configuration | Driver behavior depends on the simulator and calibration |
+
+I would preserve existing object names as backward-compatible aliases.
+
+---
+
+# 6. Recommended file structure
+
+There are two reasonable designs.
+
+## Option A. Simplified CSV structure
+
+This option requires fewer changes to the current package.
+
+```text
+ConcreteScenario/
+│
+├── README.md
+├── scenario.json
+│
+├── Network/
+│   ├── node.csv
+│   ├── link.csv
+│   ├── lane.csv
+│   ├── movement.csv
+│   └── lane_connection.csv
+│
+├── Demand/
+│   ├── turning_flow.csv
+│   └── entry_flow.csv
+│
+├── Signal/
+│   ├── timing_plan.csv
+│   ├── timing_phase.csv
+│   ├── movement_control.csv
+│   └── detector.csv
+│
+└── Assets/
+    ├── source.net.xml
+    └── source.xodr
+```
+
+**Total of 15 files.**
+
+Advantages include easy inspection in Excel, familiar workflows and relatively small implementation changes.
+
+The disadvantage is that many files still have to be maintained together.
+
+## Option B. Consolidated SQLite structure — Recommended
+
+```text
+ConcreteScenario/
+│
+├── README.md
+├── scenario.sqlite
+│
+└── Assets/
+    ├── source.net.xml
+    └── source.xodr
+```
+
+**Total of four files for the current three-simulator workflow.**
+
+All network, demand, signal, metadata, mapping and validation tables would be stored inside `scenario.sqlite`.
+
+The GMNS project also provides optional [SQLite database templates](https://zephyr-data-specs.github.io/GMNS/changelog/) for exchanging network information.
+
+### Why I recommend SQLite
+
+- One portable database file.
+- Relationships between tables can be validated.
+- Users can query the scenario using SQL.
+- Python already provides the `sqlite3` module.
+- No separate database server is required.
+- RealTwin Database integration becomes more straightforward.
+- Individual tables can still be exported to CSV for inspection.
+- Calculated values can be implemented using database views.
+- All related records can be saved together in one transaction.
+
+### Comparison
+
+| Feature | Current design | Simplified CSV | SQLite |
+|---|---:|---:|---:|
+| Typical saved files | 18 | 15 | **4** |
+| Authoritative transportation tables | 13 | 11 | 11 |
+| Excel inspection | Easy | Easy | Requires CSV export |
+| Database integration | Moderate | Good | Excellent |
+| Foreign key enforcement | Python | Python | Database and Python |
+| Calculated tables | Separate CSVs | Python | SQL views or Python |
+| Portability | Good | Good | Excellent |
+| Git row-level comparison | Easy | Easy | Limited |
+| Implementation effort | Existing | Low | Moderate |
+
+SQLite would reduce the number of saved files by approximately **78%**.
+
+For beginners, RealTwin should provide a simple method to export the SQLite tables to CSV whenever needed. CSV should also remain a supported save format.
+
+---
+
+# 7. Detailed recommended table definitions
+
+The following field definitions are proposed for the next version. They combine GMNS terminology with the requirements of RealTwin Database and the three simulators.
+
+## 7.1 Network tables
+
+### Table 1. `node`
+
+One row represents one intersection or network endpoint.
+
+| Recommended field | RealTwin Database | GMNS | Description |
+|---|---|---|---|
+| `node_id` | `node_id` | `node_id` | Unique node identifier |
+| `node_name` | — | `name` | Intersection name |
+| `node_type` | `node_type` | `node_type` | Intersection or endpoint type |
+| `x_coord` | `lon` | `x_coord` | Longitude or projected X |
+| `y_coord` | `lat` | `y_coord` | Latitude or projected Y |
+| `z_coord` | — | `z_coord` | Elevation |
+| `ctrl_type` | Derived from controller | `ctrl_type` | Signal, stop, yield or other control |
+
+The [GMNS node definition](https://zephyr-data-specs.github.io/GMNS/spec/node/) provides a suitable starting point.
+
+I recommend geographic coordinates in WGS84 for the common exchange representation, while retaining the original SUMO projection and network offset in metadata.
+
+### Table 2. `link`
+
+One row represents one directed road segment.
+
+| Recommended field | RealTwin Database | GMNS |
+|---|---|---|
+| `link_id` | `link_id` | `link_id` |
+| `from_node_id` | `node_id_from` | `from_node_id` |
+| `to_node_id` | `node_id_to` | `to_node_id` |
+| `name` | `link_name` | `name` |
+| `facility_type` | `link_type` | `facility_type` |
+| `length` | `length` | `length` |
+| `free_speed` | `free_speed` | `free_speed` |
+| `lanes` | `num_lanes` | `lanes` |
+| `capacity` | `capacity` | `capacity` |
+| `grade` | `grade_percent` | `grade` |
+| `directed` | Implied by direction | `directed` |
+| `geometry` | `geom` | `geometry` |
+
+I recommend using the [GMNS link field names](https://zephyr-data-specs.github.io/GMNS/spec/link/) where they already express the same meaning.
+
+For speed, free-flow speed and posted speed limit should remain distinguishable whenever both are available.
+
+### Table 3. `lane`
+
+One row represents one physical lane.
+
+| Recommended field | RealTwin Database | GMNS |
+|---|---|---|
+| `lane_id` | `lane_id` | `lane_id` |
+| `link_id` | `link_id` | `link_id` |
+| `lane_index` | `lane_index` | Convert to `lane_num` |
+| `lane_type` | `lane_type` | RealTwin extension |
+| `width` | `width` | `width` |
+| `speed_limit` | `speed` | RealTwin extension |
+| `length` | Derived or extended | RealTwin extension |
+| `allowed_uses` | Derived from lane restrictions | `allowed_uses` |
+| `disallowed_uses` | RealTwin extension | RealTwin extension |
+| `geometry` | `geom` | RealTwin extension |
+
+**Lane numbering needs special attention.**
+
+The current SUMO-based scenario uses lane index zero for the rightmost lane. [GMNS lane numbering](https://zephyr-data-specs.github.io/GMNS/spec/lane/) generally progresses from left to right, with special numbering for certain turn lanes.
+
+I also found conflicting descriptions in the RealTwin Database SQL comments and its lane import implementation.
+
+For a typical three-lane through road, the mapping could look like this.
+
+| Physical position | Current SUMO index | GMNS through-lane number |
+|---|---:|---:|
+| Left | 2 | 1 |
+| Middle | 1 | 2 |
+| Right | 0 | 3 |
+
+RealTwin should explicitly record the lane-numbering convention and convert it through the appropriate adapter.
+
+### Table 4. `movement`
+
+One row represents one logical turning movement between two directed links.
+
+| Recommended field | Current RealTwin | GMNS |
+|---|---|---|
+| `mvmt_id` | `MovementID` | `mvmt_id` |
+| `node_id` | `JunctionID` | `node_id` |
+| `ib_link_id` | `FromLinkID` | `ib_link_id` |
+| `ob_link_id` | `ToLinkID` | `ob_link_id` |
+| `type` | `Turn` | `type` |
+| `mvmt_code` | Matched movement code | `mvmt_code` |
+| `bearing` | `Bearing` | RealTwin extension |
+| `need_calibration` | `NeedCalibration` | RealTwin extension |
+
+`ib` means inbound and `ob` means outbound.
+
+This follows the [GMNS movement definition](https://zephyr-data-specs.github.io/GMNS/spec/movement/).
+
+I recommend moving the following existing fields into a separate source-mapping table within SQLite.
+
+```text
+FromRoadID_OpenDrive
+ToRoadID_OpenDrive
+File_GridSmart
+Date_GridSmart
+IntersectionName_GridSmart
+Turn_GridSmart
+File_Synchro
+IntersectionID_Synchro
+Turn_Synchro
+```
+
+These fields remain valuable for traceability and calibration. Removing them from the common movement definition makes it easier to introduce other traffic and signal providers.
+
+### Table 5. `lane_connection`
+
+One row represents one exact connection between an incoming and outgoing lane.
+
+| Recommended field | RealTwin Database mapping |
+|---|---|
+| `connection_id` | `network.movement.id` through ID mapping |
+| `mvmt_id` | Associated logical movement |
+| `ib_lane_id` | Resolve from `link_id_from` and `lane_index_from` |
+| `ob_lane_id` | Resolve from `link_id_to` and `lane_index_to` |
+| `controller_id` | Associated signal controller when applicable |
+| `source_connection_index` | Original SUMO link index when applicable |
+
+This table is especially important for microsimulation.
+
+GMNS supports movement lane ranges. RealTwin additionally needs exact lane-to-lane connections because a range can include gaps or connections that do not physically exist.
+
+### Important database relationship
+
+RealTwin Database currently stores individual lane connections in `network.movement`.
+
+The package should reconstruct two related tables when importing.
+
+```text
+RealTwin Database
+network.movement
+       │
+       ├── Group by node and directed link pair
+       │          │
+       │          ▼
+       │      movement
+       │
+       └── Preserve individual database rows
+                  │
+                  ▼
+            lane_connection
+```
+
+I checked the stored Chicago database export. Its 457 movement records contain 457 distinct primary keys but only 25 distinct values in the `movement_id` column.
+
+Therefore, **using the database `movement_id` directly as the ConcreteScenario movement primary key would be unsafe.**
+
+Use `network.movement.id` to identify individual database connections, and construct logical movements from validated network relationships.
+
+---
+
+## 7.2 Demand tables
+
+This is where I recommend the greatest simplification.
+
+### Table 6. `turning_flow`
+
+One row represents an observed vehicle count for one movement, vehicle class and time interval.
+
+| Recommended field | RealTwin Database | Description |
+|---|---|---|
+| `turning_flow_id` | `id` through mapping | Unique observation |
+| `mvmt_id` | Resolve from directed link pair | Counted movement |
+| `veh_type` | `veh_type` | Car, truck, bus or aggregate class |
+| `veh_count` | `veh_count` | Vehicles during the interval |
+| `time_from` | `time_from` | Start date and time |
+| `time_to` | `time_to` | End date and time |
+| `source_id` | Source mapping | Origin of the observation |
+| `turn_ratio_override` | RealTwin extension | Optional calibrated turning proportion |
+
+Example from `example1`.
+
+| mvmt_id | veh_count | time_from | time_to |
+|---|---:|---|---|
+| `12/-309/-293` | 5 | 2023-07-11 08:00 | 2023-07-11 08:15 |
+| `12/-309/-296` | 2 | 2023-07-11 08:00 | 2023-07-11 08:15 |
+| `12/-309/-295` | 2 | 2023-07-11 08:00 | 2023-07-11 08:15 |
+| `12/-309/-294` | 0 | 2023-07-11 08:00 | 2023-07-11 08:15 |
+
+The database-to-scenario adapter would resolve `link_id_from` and `link_id_to` into `mvmt_id`.
+
+The observation table should keep the original measurements intact throughout calibration.
+
+### Automatically calculated approach volume
+
+| Incoming link | Calculation | Approach volume |
+|---|---|---:|
+| `-309` | 5 + 2 + 2 + 0 | 9 |
+
+### Automatically calculated turning ratio
+
+| Movement | Vehicles | Calculation | Turning ratio |
+|---|---:|---|---:|
+| Right | 5 | 5 / 9 | 55.56% |
+| Through | 2 | 2 / 9 | 22.22% |
+| Left | 2 | 2 / 9 | 22.22% |
+| U-turn | 0 | 0 / 9 | 0.00% |
+| **Total** | **9** | | **100%** |
+
+These calculations can be provided through two SQLite views or Python properties.
+
+```text
+turning_flow
+     │
+     ├── SUM(veh_count)
+     │       └── approach_volume
+     │
+     └── veh_count / approach_volume
+             └── turning_ratio
+```
+
+The effective simulation ratio would use a calibrated override when available. Otherwise, it would use the observed ratio.
+
+A zero approach total should produce an undefined observed ratio. The simulator exporter can then apply its documented fallback.
+
+### Table 7. `entry_flow`
+
+One row represents vehicles entering the study network during a time interval.
+
+| Recommended field | Description |
+|---|---|
+| `entry_link_id` | Link where vehicles enter |
+| `veh_type` | Vehicle class |
+| `veh_count` | Initial or measured entry volume |
+| `time_from` | Interval start |
+| `time_to` | Interval end |
+| `source_type` | Measured, derived, estimated or missing |
+| `need_calibration` | Whether the entry volume requires calibration |
+| `calibrated_count` | Optional calibrated entry volume |
+
+The hourly flow rate can be calculated automatically.
+
+\[
+\text{Flow rate}=
+\frac{\text{Vehicle count}\times3600}
+{\text{Interval duration in seconds}}
+\]
+
+For example, 100 vehicles observed over 15 minutes represent a rate of 400 vehicles per hour.
+
+### Why keep entry_flow separately?
+
+Entry demand can change during calibration, and some boundary roads have no observed demand.
+
+I found **588 entry-flow interval records requiring calibration** across the six datasets.
+
+Consequently, entry flow should remain an explicit table even when it initially comes from measured turning counts.
+
+### Future demand types
+
+The existing RealTwin Database also contains `origin_destination` and `vehicle_trip`.
+
+I recommend supporting these as optional future scenario components.
+
+```text
+Demand
+├── TurningFlow
+├── EntryFlow
+├── OriginDestination      [optional]
+└── VehicleTrip            [optional]
+```
+
+A scenario using turning counts alone should not need empty OD and vehicle-trip files.
+
+---
+
+## 7.3 Signal tables
+
+RealTwin Database has eleven signal tables. ConcreteScenario generally needs only the controller settings relevant to the selected simulation period.
+
+### Recommended relationship
+
+```text
+RealTwin Database
+
+schedule
+    ↓
+day_plan
+    ↓
+action
+    ↓
+pattern ────────────────┐
+    │                   │
+    ├── phase_plan      │
+    ├── sequence        │
+    ├── split           │
+    └── veh_detector    │
+                        ▼
+                 ConcreteScenario
+                 ├── timing_plan
+                 ├── timing_phase
+                 ├── movement_control
+                 └── detector
+```
+
+### Table 8. `timing_plan`
+
+One row represents an active controller program and its applicable time period.
+
+| Recommended field | RealTwin Database | GMNS |
+|---|---|---|
+| `timing_plan_id` | Constructed from controller and pattern | `timing_plan_id` |
+| `controller_id` | `controller.controller_id` | `controller_id` |
+| `node_id` | `controller.node_id` | Controller-to-node relationship |
+| `pattern_no` | `pattern.pattern_no` | RealTwin extension |
+| `cycle_length` | `pattern.cycle_time` | `cycle_length` |
+| `offset` | `pattern.offset_time` | RealTwin extension |
+| `offset_reference` | `pattern.offset_reference` | RealTwin extension |
+| `control_type` | Resolved from program settings | RealTwin extension |
+| `time_from` | Resolved from schedule | Time applicability |
+| `time_to` | Resolved from schedule | Time applicability |
+
+The [GMNS timing plan definition](https://zephyr-data-specs.github.io/GMNS/spec/signal_timing_plan/) also distinguishes the controller from its timing program.
+
+This would allow RealTwin to support different morning, midday and afternoon signal programs without changing the road network.
+
+### Table 9. `timing_phase`
+
+One row represents one phase within a selected timing plan.
+
+| Recommended field | RealTwin Database |
+|---|---|
+| `timing_phase_id` | Stable scenario phase identifier |
+| `timing_plan_id` | Associated timing plan |
+| `signal_phase_num` | `phase_plan.phase_no` |
+| `ring` | `sequence.ring` |
+| `barrier` | `sequence.barrier` |
+| `position` | `sequence.position` |
+| `min_green` | Selected `phase_plan.min_green_1` or alternative |
+| `max_green` | Selected `phase_plan.max_1`, `max_2` or `max_3` |
+| `yellow` | `phase_plan.yellow` |
+| `red_clear` | `phase_plan.red_clear` |
+| `extension` | `phase_plan.extension_seconds` |
+| `min_gap` | `phase_plan.min_gap_seconds` |
+| `split_time` | `split.split_time` |
+| `coordinated_phase` | `split.coordinated_phase` |
+| `inhibit_max` | `phase_plan.inhibit_max` |
+| `recall` | Resolved recall settings |
+
+Retain additional timing fields required by the existing exporters, including gap reduction timings.
+
+The DBMS adapter must use the controller ID together with the appropriate phase-plan, sequence and split numbers when joining these tables.
+
+GMNS defines a combined clearance duration. RealTwin should preserve yellow and red clearance separately because simulator preparation requires that detail. Their sum can be exposed in the [GMNS timing phase](https://zephyr-data-specs.github.io/GMNS/spec/signal_timing_phase/) export.
+
+### Table 10. `movement_control`
+
+I recommend retaining the phase fields we recently introduced.
+
+| Recommended field | Description |
+|---|---|
+| `controller_id` | Traffic signal controller |
+| `mvmt_id` | Logical turning movement |
+| `connection_id` | Optional lane-specific connection |
+| `phase_no_protected` | Phase providing protected service |
+| `phase_no_permitted` | Phase providing permitted service |
+| `rtor_allowed` | Right turn on red allowed |
+
+For example, the existing movement in `example1` becomes:
+
+| controller_id | mvmt_id | connection_id | phase_no_protected | phase_no_permitted | rtor_allowed |
+|---|---|---|---:|---:|---:|
+| 12 | `12/-309/-293` | | 1 | 8 | 1 |
+
+When `connection_id` is blank, the rule applies to the entire movement. When lane connections have different permissions, store the specific connection IDs and their individual rules.
+
+The database adapter should import these fields from `network.movement`.
+
+GMNS represents equivalent relationships using [`signal_phase_mvmt`](https://zephyr-data-specs.github.io/GMNS/spec/signal_phase_mvmt/). RealTwin can generate that representation automatically for GMNS export.
+
+I would also preserve support for multiple phase assignments of the same type and validate their compatibility with each target simulator.
+
+**Right-turn-on-red permission must remain independent of phase assignment.** The Nashville scenario contains a real example of a right turn without either a protected or permitted phase.
+
+### Table 11. `detector`
+
+One row represents one physical detector.
+
+| Recommended field | RealTwin Database |
+|---|---|
+| `detector_id` | Detector record identity |
+| `controller_id` | `veh_detector.controller_id` |
+| `detector_no` | `veh_detector.detector_no` |
+| `mvmt_id` | Associated movement |
+| `link_id` | Associated approach |
+| `start_lane` | Lane coverage |
+| `end_lane` | Lane coverage |
+| `call_phase` | `veh_detector.call_phase` |
+| `length` | Detector geometry |
+| `position` | Distance from stop line |
+| `delay` | `veh_detector.delay` |
+| `extend` | `veh_detector.extend` |
+
+There is currently a database integration gap here.
+
+The database vehicle detector table contains controller settings, but it lacks several physical detector-location fields used by the simulator exporters.
+
+Those fields should eventually be added to the database or provided through a related detector-geometry table. Existing source geometry must be preserved until that information is available.
+
+---
+
+# 8. Recommended relationships between tables
+
+The following diagram summarizes the proposed common data model.
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ffffff','primaryTextColor':'#000000','primaryBorderColor':'#000000','lineColor':'#000000','secondaryColor':'#f4f4f4','tertiaryColor':'#ffffff','attributeBackgroundColorOdd':'#ffffff','attributeBackgroundColorEven':'#eeeeee'}}}%%
+erDiagram
+    NODE ||--o{ LINK : "starts or ends"
+    LINK ||--o{ LANE : contains
+    NODE ||--o{ MOVEMENT : hosts
+    LINK ||--o{ MOVEMENT : "inbound or outbound"
+    MOVEMENT ||--o{ LANE_CONNECTION : contains
+    LANE ||--o{ LANE_CONNECTION : connects
+
+    MOVEMENT ||--o{ TURNING_FLOW : measured
+    LINK ||--o{ ENTRY_FLOW : receives
+
+    NODE ||--o{ TIMING_PLAN : operates
+    TIMING_PLAN ||--|{ TIMING_PHASE : defines
+    MOVEMENT ||--o{ MOVEMENT_CONTROL : controlled
+    LANE_CONNECTION o|--o{ MOVEMENT_CONTROL : specifies
+    MOVEMENT ||--o{ DETECTOR : detected
+
+    NODE {
+        string node_id PK
+        float x_coord
+        float y_coord
+    }
+
+    LINK {
+        string link_id PK
+        string from_node_id FK
+        string to_node_id FK
+    }
+
+    LANE {
+        string lane_id PK
+        string link_id FK
+        int lane_index
+    }
+
+    MOVEMENT {
+        string mvmt_id PK
+        string node_id FK
+        string ib_link_id FK
+        string ob_link_id FK
+    }
+
+    LANE_CONNECTION {
+        string connection_id PK
+        string mvmt_id FK
+        string ib_lane_id FK
+        string ob_lane_id FK
+    }
+
+    TURNING_FLOW {
+        string mvmt_id FK
+        datetime time_from
+        datetime time_to
+        float veh_count
+    }
+
+    ENTRY_FLOW {
+        string entry_link_id FK
+        datetime time_from
+        float veh_count
+    }
+
+    TIMING_PLAN {
+        string timing_plan_id PK
+        string controller_id
+        string node_id FK
+        float cycle_length
+    }
+
+    TIMING_PHASE {
+        string timing_phase_id PK
+        string timing_plan_id FK
+        int signal_phase_num
+    }
+
+    MOVEMENT_CONTROL {
+        string mvmt_id FK
+        string connection_id FK
+        int phase_no_protected
+        int phase_no_permitted
+        bool rtor_allowed
+    }
+
+    DETECTOR {
+        string detector_id PK
+        string mvmt_id FK
+        int call_phase
+    }
+```
+
+The main connecting object is **Movement**.
+
+It connects the physical road network, observed traffic demand, lane connectivity and signal permissions.
+
+---
+
+# 9. How to connect directly with RealTwin Database
+
+I recommend introducing a database adapter within the RealTwin package.
+
+The proposed workflow would be:
+
+```text
+RealTwin Database
+        │
+        ├── Select study area
+        ├── Select date
+        ├── Select time period
+        ├── Select vehicle classes
+        └── Select signal programs
+        │
+        ▼
+Read network tables
+        │
+        ▼
+Resolve database IDs and lane connections
+        │
+        ▼
+Read turning flows
+        │
+        ▼
+Resolve active signal plans and phases
+        │
+        ▼
+Build and validate ConcreteScenario
+        │
+        ▼
+Save scenario.sqlite
+        │
+        ├── SUMO
+        ├── Aimsun
+        └── Vissim
+```
+
+## 9.1 Proposed public API
+
+The following is a conceptual API example for discussion. It has not been implemented.
+
+```python
+import realtwin as rt
+
+scenario = rt.ConcreteScenario.from_database(
+    connection=db_connection,
+    study_area=study_area,
+    date="2025-03-11",
+    start_time="08:00:00",
+    end_time="09:00:00",
+)
+
+scenario.validate()
+scenario.save("output/ConcreteScenario")
+```
+
+The existing simulator preparation API can remain unchanged.
+
+```python
+scenario = rt.ConcreteScenario.load(
+    "output/ConcreteScenario"
+)
+
+prep = rt.SimPrep()
+
+prep.create_sumo_sim(scenario)
+prep.create_aimsun_sim(scenario)
+prep.create_vissim_sim(scenario)
+```
+
+## 9.2 Database mapping summary
+
+| RealTwin Database | ConcreteScenario | Processing |
+|---|---|---|
+| `network.node` | `node` | Coordinate and ID conversion |
+| `network.link` | `link` | Direction, geometry and unit conversion |
+| `network.lane` | `lane` | Lane ordering and attributes |
+| `network.movement` | `movement` | Group logical movements |
+| `network.movement` | `lane_connection` | Preserve exact lane pairs |
+| `network.movement` | `movement_control` | Preserve phase permissions |
+| `demand.turning_flow` | `turning_flow` | Select period and resolve movements |
+| Derived network boundary | `entry_flow` | Calculate and flag uncertain inflows |
+| `signal.controller` | `timing_plan` | Identify controller and node |
+| `signal.pattern` | `timing_plan` | Select active program |
+| `signal.phase_plan` | `timing_phase` | Phase timings |
+| `signal.sequence` | `timing_phase` | Ring, barrier and position |
+| `signal.split` | `timing_phase` | Allocated time and coordination |
+| `signal.veh_detector` | `detector` | Detector settings |
+| `signal.schedule` | Program selection | Resolve applicable day |
+| `signal.day_plan` | Program selection | Resolve applicable time |
+| `signal.action` | Program selection | Resolve pattern |
+
+Pedestrian detectors, overlaps and additional controller features should be preserved when relevant. The importer should report unsupported features explicitly.
+
+---
+
+# 10. Important issues to resolve before database integration
+
+I identified five specific integration issues that deserve attention.
+
+## 10.1 Database IDs and simulator IDs
+
+The RealTwin Database uses UUIDs for nodes, links and lanes.
+
+The current RealTwin scenarios use identifiers such as:
+
+```text
+-309
+-309_0
+D4405
+12/-309/-293
+```
+
+I recommend adding a source-mapping table inside SQLite.
+
+| entity_type | scenario_id | source_system | source_id |
+|---|---|---|---|
+| node | `12` | SUMO | `12` |
+| node | `12` | Synchro | `4` |
+| link | `-309` | SUMO | `-309` |
+| movement | `12/-309/-293` | GRIDSMART | `NBR` |
+
+The actual mapping should include the source dataset and intersection context because codes such as `NBR` can repeat.
+
+This table would preserve database UUIDs, original network identifiers and provider-specific IDs without mixing them into every transportation table.
+
+## 10.2 Speed units
+
+The database documentation describes speeds in km/h. The current ConcreteScenario uses m/s.
+
+I also found that the Chicago database repository's exported link and lane records contain the same numerical speeds as the SUMO-based scenario, including values such as `27.78`.
+
+This suggests a potential inconsistency between documented units and some existing imported datasets.
+
+I recommend verifying the ingestion convention before implementing automatic conversion.
+
+| Quantity | Recommended internal unit |
+|---|---|
+| Distance | metres |
+| Speed | metres per second |
+| Time duration | seconds |
+| Vehicle count | vehicles per interval |
+| Flow rate | vehicles per hour |
+| Turning ratio | fraction between 0 and 1 |
+| Geographic coordinates | WGS84 longitude and latitude |
+| Bearing | degrees clockwise from north |
+
+GMNS export should explicitly declare its units through the [GMNS configuration table](https://zephyr-data-specs.github.io/GMNS/spec/config/).
+
+## 10.3 Demand timestamps
+
+The SQL definition of `demand.turning_flow` contains `time_from` and `time_to`.
+
+However, the current [Django TurningFlow model](<../../../Real-Twin-DBMS/api/models.py#L547>) does not expose those two fields.
+
+This means the standard model-based API currently lacks information required to reconstruct a time-dependent scenario reliably.
+
+I recommend supporting a read-only SQL query or database view initially, then aligning the Django model and API.
+
+## 10.4 Signal controller relationships
+
+The package currently assigns the junction identifier as the signal identifier during matching.
+
+The database distinguishes between:
+
+- Network node ID
+- Controller ID
+- Pattern number
+- Phase-plan number
+- Sequence number
+- Split number
+
+These identities need to remain distinguishable.
+
+Otherwise, RealTwin will encounter problems when supporting multiple timing programs at the same intersection.
+
+## 10.5 Native network geometry
+
+The current common network tables are insufficient to recreate every geometric and connection detail required by all three simulators.
+
+For example, SUMO uses its original network XML, while Aimsun and Vissim depend on OpenDRIVE. Aimsun also consults the SUMO network for certain lane connections.
+
+I recommend retaining both native assets during the next redesign.
+
+A later development phase can investigate generating them completely from the common network tables. That step should require demonstrated network and simulation equivalence.
+
+---
+
+# 11. How calibration should fit into ConcreteScenario
+
+I recommend preserving three different concepts.
+
+| Data category | Description | Example |
+|---|---|---|
+| Observed | Original field measurement | 100 observed vehicles |
+| Estimated | Value generated during scenario preparation | 120 estimated entry vehicles |
+| Calibrated | Value adjusted through optimization | 115 calibrated entry vehicles |
+
+The existing measurements must remain available after calibration.
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ffffff','primaryTextColor':'#000000','primaryBorderColor':'#000000','lineColor':'#000000','secondaryColor':'#f5f5f5','tertiaryColor':'#ffffff'}}}%%
+flowchart LR
+    A["Original<br/>ConcreteScenario"] --> B["Simulation"]
+    B --> C["Compare with<br/>observations"]
+    C --> D["Calibration"]
+    D --> E["Updated entry flows<br/>and turning ratios"]
+    E --> B
+    D --> F["Calibrated<br/>scenario revision"]
+    A --> G["Preserved<br/>measurements"]
+```
+
+Common calibration parameters can be shared across simulators.
+
+- Entry flow
+- Turning proportions
+- Signal timing adjustments, where applicable
+
+Simulator-specific parameters should remain in separate calibration configurations.
+
+- SUMO car-following parameters
+- Vissim driving behavior parameters
+- Aimsun vehicle behavior parameters
+
+The current calibration workflows would need additional development before all calibration operations could run exclusively from a saved scenario.
+
+---
+
+# 12. Recommended implementation roadmap
+
+| Phase | Work | Priority |
+|---|---|---|
+| **1** | Finalize common table definitions, names, relationships and units | Highest |
+| **2** | Separate source-specific mappings from the common network and demand tables | Highest |
+| **3** | Consolidate demand tables and implement calculated approach volumes and turning ratios | Highest |
+| **4** | Support separate controller identities and lane-specific signal permissions | Highest |
+| **5** | Introduce SQLite saving and loading with optional CSV export | High |
+| **6** | Implement direct RealTwin Database ingestion | High |
+| **7** | Implement explicit GMNS import and export adapters | High |
+| **8** | Extend scenario-based calibration and preserve calibrated revisions | Medium |
+| **9** | Investigate independent generation of SUMO and OpenDRIVE network assets | Future |
+
+For backward compatibility, I would introduce this as **ConcreteScenario schema version 3**, with loading support for versions 1 and 2.
+
+Each phase should use `example1` for development and all six corridor datasets for regression testing.
+
+---
+
+# 13. My final recommendation
+
+I would prioritize the following design decisions.
+
+| Decision | Recommendation |
+|---|---|
+| Main scenario components | Metadata, Network, Demand and Signal |
+| Common network terminology | GMNS-aligned |
+| Database relationships | RealTwin Database-aligned |
+| Field naming convention | `snake_case` |
+| Primary storage | SQLite |
+| Human-readable exchange | Optional CSV export |
+| Number of core transportation tables | 11 |
+| Typical saved files | 4 |
+| Original data source information | Separate mapping table |
+| Approach volume | Calculated |
+| Turning ratio | Calculated with optional calibration override |
+| Entry flow | Explicitly saved |
+| Movement and lane connection | Separate but linked |
+| Signal movement permissions | Support both movement and lane-specific rules |
+| Native network assets | Preserve during the transition |
+| Existing public APIs | Maintain backward compatibility |
+
+**The principle I would follow is to store each piece of information once, calculate what can be calculated, and preserve every relationship needed to reproduce the simulation.**
+
+This approach would make RealTwin easier for beginners to understand, easier to integrate with RealTwin Database, more compatible with GMNS, and more adaptable to future data providers and simulators.
+
+The analysis was read-only. I verified the existing schema and database definitions, compared the six datasets, and tested the proposed demand calculations in memory. The proposed redesign has not been implemented or validated through native simulator runs.
