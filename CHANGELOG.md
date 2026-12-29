@@ -6,6 +6,18 @@ ORNL’s Real-Twin project is a streamlined scenario generation tool that automa
 
 ## Change Log
 
+### 2026-12-29
+
+#### Document the proposed ConcreteScenario redesign
+
+* Added `docs/redesign/ConcreteScenario_Redesign.md`, one seven-page
+  `ConcreteScenario_Redesign.drawio` file and editable previews in
+  `docs/redesign/figures/`. The proposal uses matching `_from` and `_to`
+  names for road and lane relationships and explains the database mapping.
+* Verified the local links, headings, field names and draw.io connectors.
+  Each embedded diagram matches its source page. This documentation update
+  leaves the package and saved v2 scenarios unchanged.
+
 ### 2026-12-18
 
 #### Show which saved files each simulator uses
